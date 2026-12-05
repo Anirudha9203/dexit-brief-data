@@ -1,14 +1,14 @@
-# Scrape 04 Dec 2026 17:07 IST
+# Scrape 05 Dec 2026 10:06 IST
  (compact digest; full file: data/latest.md)
 
 ## Fetch status
-- ET Education News: 200 (45 items)
+- ET Education News: 200 (44 items)
 - ET Government Policies: 200 (36 items)
 - ET Edutech: 200 (31 items)
 - ET Industry: 200 (35 items)
 - ET Partnerships: 200 (34 items)
 - ET International: 200 (32 items)
-- ET Emerging Tech: 200 (26 items)
+- ET Emerging Tech: 200 (25 items)
 - HT Education: 200 (60 items)
 - HT Competitive Exams: 200 (30 items)
 - HT Employment News: 200 (30 items)
@@ -19,18 +19,18 @@
 - Careers360 Exam News: 200 (10 items)
 - Free Press Journal Education: 200 (20 items)
 - Medical Dialogues Admissions: 200 (20 items)
-- TenderDetail CBT Delhi: 200 (22 items)
-- TenderDetail End-to-end Exam: 200 (17 items)
+- TenderDetail CBT Delhi: 200 (23 items)
+- TenderDetail End-to-end Exam: 200 (16 items)
 - TenderDetail On-screen Marking: 200 (5 items)
 - NTA Tenders: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) (0 items)
 - SEAB-link Singapore: 200 (2 items)
 - Entrepreneur India business news: 200 (30 items)
 - Inc42 buzz: 200 (18 items)
 - e-Assessment Association news: 200 (33 items)
-- The South First Keralam: 200 (46 items)
-- The Hans India Mumbai: 200 (17 items)
+- The South First Keralam: 200 (45 items)
+- The Hans India Mumbai: 200 (12 items)
 - ThePrint India: 200 (0 items)
-- Patrika Patna news: 200 (23 items)
+- Patrika Patna news: 200 (20 items)
 - World Assessment Council M&A: 200 (25 items)
 - Elets digitalLEARNING: 200 (43 items)
 - Kerala Kaumudi Kerala general: 403 (0 items)
@@ -38,17 +38,17 @@
 - Edtech Innovation Hub news: 200 (33 items)
 - IT Brief UK: 406 (0 items)
 - RSS: Indian Express Education: 403 (0 items)
-- RSS: HT Education RSS: 200 (27 items)
+- RSS: HT Education RSS: 200 (25 items)
 - RSS: TOI Education: 200 (20 items)
 - RSS: The Hindu Education: 200 (60 items)
 - News search: CBT exam agency contract India: 200 (0 items)
 - News search: computer based test vendor tender India: 200 (0 items)
-- News search: on-screen marking tender: 200 (0 items)
+- News search: on-screen marking tender: 200 (1 items)
 - News search: digital evaluation answer sheets university India: 200 (0 items)
-- News search: remote proctoring exam India: 200 (2 items)
+- News search: remote proctoring exam India: 200 (4 items)
 - News search: exam agency blacklisted paper leak: 200 (2 items)
 - News search: NTA CBT NEET 2027: 200 (15 items)
-- News search: SSC exam agency CBT: 200 (11 items)
+- News search: SSC exam agency CBT: 200 (14 items)
 - News search: recruitment exam CBT centre glitch: 200 (0 items)
 - News search: TCS iON exam: 200 (0 items)
 - News search: Eduquity exam: 200 (1 items)
@@ -59,33 +59,33 @@
 - News search: Mettl assessment: 200 (1 items)
 - News search: Sanskriti Enterprises exam: 200 (1 items)
 - News search: BSSC CBT agency: 200 (0 items)
-- News search: state public service commission CBT agency selected: 429 (0 items)
+- News search: state public service commission CBT agency selected: 200 (0 items)
 - News search: online exam proctoring Middle East ministry of education: 200 (1 items)
 - News search: Saudi Arabia digital exam platform: 200 (5 items)
 - News search: UAE online assessment national exam: 200 (0 items)
-- News search: Singapore digital assessment exam: 200 (2 items)
-- News search: UK on-screen assessment exam board: 429 (0 items)
+- News search: Singapore digital assessment exam: 200 (0 items)
+- News search: UK on-screen assessment exam board: 200 (2 items)
 - News search: Africa computer based testing exam board: 200 (15 items)
 - News search: Prometric OR "Pearson VUE" OR PSI OR Meazure: 200 (15 items)
 - News search: Inspera OR Cirrus OR Surpass assessment: 200 (15 items)
 - News search: RM Assessment ITTS collaboration: 200 (0 items)
 - News search: Imarticus IPO: 200 (1 items)
-- News search: Sify Technologies results exam: 200 (1 items)
+- News search: Sify Technologies results exam: 200 (0 items)
 - News search: Hiring of technology consultants for CBT exams: 200 (2 items)
 - News search: SEAB e-Examinations: 200 (0 items)
 - News search: CBSE on-screen marking Coempt penalty: 200 (0 items)
 - News search: Bihar daroga exam leak EOU: 200 (0 items)
 - News search: Kerala PSC exam irregularities Crime Branch: 200 (7 items)
-- News search: WAEC computer-based testing: 200 (5 items)
+- News search: WAEC computer-based testing: 200 (6 items)
 - News search: Excelsoft Saras proctoring: 200 (0 items)
 - News search: Learning Spiral AI proctoring: 200 (0 items)
-- News search: MPSC commission of inquiry: 200 (6 items)
+- News search: MPSC commission of inquiry: 200 (3 items)
 - News search: ED attaches paper leak recruitment: 200 (0 items)
 - News search: Unstop PerspectAI acquisition: 200 (0 items)
 - News search: RM plc digital assessment Eduviva TTS: 200 (0 items)
 - News search: Nilekani task force extension: 200 (0 items)
 - News search: National CBT centre network NEET: 200 (0 items)
-- News search: Kerala PSC onscreen marking SIT: 200 (0 items)
+- News search: Kerala PSC onscreen marking SIT: 200 (1 items)
 - News search: NBEMS answer key disclosure Supreme Court: 200 (1 items)
 - News search: Jharkhand pre-examination IT services tender: 200 (0 items)
 - News search: QverLabs Qdemy exam evaluation: 200 (0 items)
@@ -101,69 +101,83 @@
 
 
 ## Publishers seen in keyword search (candidates for new sources)
-- Shiksha.com: 8
-- Careers360: 6
+- Shiksha.com: 10
+- The Times of India: 6
 - PW: 5
-- Jagran Josh: 4
-- Adda247: 4
-- The Times of India: 4
-- Investing.com India: 4
-- Career Power: 3
+- Careers360: 5
+- Jagran Josh: 5
+- Adda247: 5
+- Investing.com India: 5
+- Galaxy Television: 3
 - Punch Newspapers: 3
 - Kalkine Media: 3
 - TheWire.in: 2
-- Greater Kashmir: 2
-- Legit News: 2
+- Career Power: 2
 - Rappler: 2
-- Galaxy Television: 2
 - BigGo Finance: 2
 - The Hindu: 2
-- India Today NE: 2
-- EdexLive: 2
+- TheRadar: 2
+- شبكة تواصل الإخبارية: 1
 - ThePrint: 1
+- Business Wire India: 1
+- Greater Kashmir: 1
 - India Education Diary: 1
 - Inventiva: 1
 - Sanskriti IAS: 1
 - India's News.Net: 1
+- vatcalc.com: 1
 - Gulf Business: 1
-- www.daily-sun.com: 1
-- The Straits Times: 1
-- SETHLUI.com: 1
-- NDTV Profit: 1
+- Wisevoter: 1
+- Legit News: 1
+- Gibraltar Chronicle: 1
+- The Mirror: 1
 - Tribune Online: 1
 - Realnews Magazine: 1
 - Per Second News: 1
+- Vanguard News: 1
 - Independent Newspaper Nigeria: 1
-- The Boss Newspaper: 1
 - Chronicle NG: 1
 - Blueprint Newspapers: 1
 - Voice of Nigeria: 1
 - Pulse Nigeria: 1
 - safety4sea: 1
-- Kashmir Observer: 1
-- Education Times: 1
 - autoX: 1
+- digitalgoa: 1
+- Education Times: 1
 - Public Services International: 1
+- Brazil Energy Insight: 1
 - CASRAI: 1
-- Quantum Zeitgeist: 1
 - YouTube: 1
-- Deccan Herald: 1
+- Investing.com: 1
 - CricTracker: 1
 - RAPS: 1
 - AzerNews: 1
-- Renewable Energy Magazine: 1
-- Yahoo Sports: 1
-- Báo VietNamNet: 1
-- Bioengineer.org: 1
-- 조선일보: 1
+- afm.aero: 1
 - Sharecafe: 1
-- 파이낸셜뉴스: 1
+- Blavity News: 1
 - KLSE Screener: 1
 - 헤럴드경제: 1
-- Inc42: 1
+- New Era: 1
+- The Sun Malaysia: 1
+- TipRanks: 1
+- The Namibian: 1
 
 
 ## Carried over from scrapes of the previous 3 days (no longer on the pages today; covers weekends)
+- [0 6 Yogi Adityanath meets Nandan Nilekani-led task force, reviews UP exam reforms](https://education.economictimes.indiatimes.com/news/government-policies/yogi-adityanath-meets-nandan-nilekani-led-task-force-reviews-up-exam-reforms/136210679) (2026-12-04, ET Government Policies)
+- [UPPSC appeals HC verdicts quashing 3 exam results](https://inshorts.com/en/news/uppsc-appeals-hc-verdicts-quashing-3-exam-results-1796285010177) (2026-12-04, Inshorts Education)
+- [400,000 Malaysian students to retake exams after paper leak](https://inshorts.com/en/news/400-000-malaysian-students-to-retake-exams-after-paper-leak-1796280579154) (2026-12-04, Inshorts Education)
+- [NEET UG 2026 Cut-off: Supreme Court refuses to reduce qualifying percentile, rejects interim relief SC has refused to reduce NEET UG 2026 qualifying percentile after six students sought marginal relaxation to fill vacant MBBS seats.](https://news.careers360.com/neet-ug-2026-cut-off-supreme-court-
+- [UPPSC PCS 2026 prelims not postponed; Allahabad HC refuses to stay Dec 6 exam amid reservation row UPPSC PCS 2026 prelims will be conducted in two shifts across all 75 districts of UP. Aspirants have been protesting in Prayagraj, demanding clarity on reservation rules before fresh recruitment exa
+- [SSC CHSL admit card 2026 out; check download link, exam city and reporting time SSC CHSL Tier 1 examination will be conducted in computer-based mode from Dec 3 to 31. Candidates must carry a printed admit card and valid photo identity proof to the exam centre.](https://news.careers360.com/ssc-chs
+- [NSUI chief Vinod Jakhar detained at Prayagraj airport amid UPPSC aspirants' protest NSUI alleged that UP Police detained its national president Vinod Jakhar and several party members at Prayagraj airport when they arrived to meet protesting UPPSC aspirants.](https://news.careers360.com/up-police-
+- [Live IBPS Clerk Prelims Result 2026 LIVE: CSA scorecard likely today at ibps.in; qualifying status, merit list Candidates who appeared for the IBPS preliminary examination can check their qualifying status, scorecard and category-wise cut-off through the official IBPS website.](https://news.caree
+- [NEET PG 2026: Check medical colleges offering management quota seats under Rs 25 Lakh per year](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-2026-check-medical-colleges-offering-management-quota-seats-under-rs-25-lakh-per-year-184447) (2026-12-04, Medical Dialogues Admiss
+- [Punjab NEET PG 2026: BFUHS Opens Round 3 Counselling Registration, Check Key Dates, eligibility, FAQs](https://medicaldialogues.in/news/education/medical-admissions/punjab-neet-pg-2026-bfuhs-opens-round-3-counselling-registration-check-key-dates-eligibility-faqs-184446) (2026-12-04, Medical Dialo
+- [Over 31,000 Seats still Vacant- Will cut-off be reduced for NEET PG counselling 2026?](https://medicaldialogues.in/news/education/medical-admissions/over-31000-seats-still-vacant-will-cut-off-be-reduced-for-neet-pg-counselling-2026-184431) (2026-12-04, Medical Dialogues Admissions)
+- [Bids Are invited for Spares For Mine Line Make Lighting Transformer And Tsu](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58496936/0587e739cd376971f600374a531bf242) (2026-12-04, TenderDetail CBT Delhi)
+- [Corrigendum : ...Feeding Tube, Tube Shall Be Manufactured From Medical Grade, Non Toxic, Soft, Flexible Pvc Or Polyurethane Material. , Examination Gloves, Latex, Non Sterile, Disposable, Small Size, Box 100 Pieces Com087-Rc15 - Examination Gloves, Single Use...](https://www.tenderdetail.com/Indi
+- [CBT, question vault, and GenAI for NEET: solutions or new risks?](https://www.thehindu.com/education/cbt-question-vault-and-genai-for-neet-modernisation-or-new-risks/article71619357.ece) (2026-12-04, RSS: The Hindu Education)
 - [UPSC Chairman Ajay Kumar on AI in education, India's talent ambitions and the future of jobs](https://education.economictimes.indiatimes.com/news/higher-education/upsc-chairman-ajay-kumar-on-ai-in-education-indias-talent-ambitions-and-the-future-of-jobs/135998508?utm_source=latest_news&utm_medium
 - [0 4 PhysicsWallah enters higher education; Punjab notifies Digital University in Patiala](https://education.economictimes.indiatimes.com/news/higher-education/physicswallah-enters-higher-education-punjab-notifies-digital-university-in-patiala/136132451) (2026-12-03, ET Education News)
 - [Aakash ownership battle ends as Manipal, Byju’s parent and GLAS Trust reach settlement NCLT approves compromise backed by over 99% of Think & Learn's creditors, ending prolonged litigation over the test-preparation company's ownership and governance](https://education.economictimes.indiatimes.com
@@ -188,7 +202,6 @@
 - [CENTAC Extends NEET PG 2026 Round 2 counselling Registration Deadline to December 2](https://medicaldialogues.in/news/education/medical-admissions/centac-extends-neet-pg-2026-round-2-counselling-registration-deadline-to-december-2-184359) (2026-12-03, Medical Dialogues Admissions)
 - [Rajasthan Announces NEET PG 2026 Round 3 Counselling Schedule](https://medicaldialogues.in/news/education/medical-admissions/rajasthan-announces-neet-pg-2026-round-3-counselling-schedule-184342) (2026-12-03, Medical Dialogues Admissions)
 - [Supply Of procurement of uvr, avr, cbt m6 & cts 25u for dg set , alternator volt relay,model-avr 3p,pic. make: minilec/pic/gic ] , connector cts 25u 110 a terminal box mak connectwell/schneider/phoenix ] , connector 8/10mm cbt m-6 45a...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/5
-- [...self fusing rubber tape black , class b , 31 kv die electric strength , size 2.5 cm x 10 mtr., connector elmex cst type- cbt 110 35 mm, elmexterminal connector 16mm sq type-cst-16, connector `elmex` cst type-10 ., copper tube terminals light duty...](https://www.tenderdetail.com/Indian-Tenders
 - [..., First Year Service – Da Control Panel For Re/Pe Class – Removal Of Connections At All Sensors, Solenoids And Switches End And Securing Of End Connections , First Year Service – Da Control Panel For Re/Pe Class – Degutting & Removal Of Panel &...](https://www.tenderdetail.com/Indian-Tenders/T
 - [...220V, 50 Hz , Hb A1c Analyser (High-Throughout Fully Automated Hplc (High-Performance Liquid Chromatography) Systems) , Examination Table - Examination Couch Of Size (Mm): 1830 L X 500 W X 820 H Three Drawers Three Cabinets With Separate Doors...](https://www.tenderdetail.com/Indian-Tenders/Te
 - [Corrigendum : ...- Specification Given Specification Documents , Iv Stands - Specification Given Specification Documents , Gynaec Examination Table With Foot Steps - Specification Given Specification Documents , Examination Table With Foot Steps -...](https://www.tenderdetail.com/Indian-Tenders/T
@@ -212,62 +225,12 @@
 - [NTA Scribe Empanelment 2026: Registration begins for CBT and pen-and-paper examinations, apply by December 29](https://timesofindia.indiatimes.com/education/news/nta-scribe-empanelment-2026-registration-begins-for-cbt-and-pen-and-paper-examinations-apply-by-december-29/articleshow/136365300.cms) 
 - [RRB NTPC Graduate exam dates 2026 announced, CBT 1 from December 23 to 31; check details](https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-exam-dates-2026-announced-cbt-1-from-december-23-to-31-check-details/articleshow/136362722.cms) (2026-12-03, RSS: TOI Education)
 - [Are UGC regulations becoming a barrier for foreign university campuses in India?](https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece) (2026-12-03, RSS: The Hindu Education)
-- [UPPSC PCS-2024 result cancelled: Allahabad HC finds reservation error, orders fresh selection The Allahabad High Court has cancelled the UPPSC PCS-2024 final result and ordered a fresh selection process, observing that reserved-category candidates securing qualifying marks without relaxation must
-- [Physicswallah shares fall 5% as IPO lock-in expiry frees up Rs 2,949 crore worth of shares Physicswallah shares had made a healthy market debut in November last year, listing with a premium of 33% over the IPO price at Rs 145 apiece on NSE. This came after the Rs 3,481 crore IPO was subscribed ne
-- [CBSE says on screen marking improved accuracy and transparency ​This year, Central Board of Secondary Education introduced the on-screen marking (OSM) system for evaluating Class XII answer sheets, replacing the traditional physical checking process with a digital assessment platform.](https://ed
-- [NEET SS 2026: Last date today to apply at nbe.edu.in, exam to be held in December](https://www.hindustantimes.com/education/competitive-exams/neet-ss-2026-last-date-today-to-apply-at-nbe-edu-in-exam-to-be-held-in-december-101794980766287.html) (2026-12-01, HT Competitive Exams)
-- [RIMCEE Exam City Slip 2026 released at exams.nta.nic.in/RIMCEE/, download link here](https://www.hindustantimes.com/education/competitive-exams/rimcee-exam-city-slip-2026-released-at-exams-nta-nic-in-rimcee-download-link-here-101794978216242.html) (2026-12-01, HT Competitive Exams)
-- [UPSC Civil Services Exam 2026: Interview schedule released, check personality test dates here](https://www.hindustantimes.com/education/competitive-exams/upsc-civil-services-exam-2026-interview-schedule-released-at-upsc-gov-in-check-personality-test-dates-here-101794976939235.html) (2026-12-01, H
-- [DMA moves Delhi HC over 6,308 excess NEET-PG 2026 seat holdings](https://inshorts.com/en/news/dma-moves-delhi-hc-over-6-308-excess-neet-pg-2026-seat-holdings-1796094534906) (2026-12-01, Inshorts Education)
-- [UPSC revamps website, adds AI translation for 22 Indian languages Union Public Service Commission's newly-launched website offers improved accessibility, easier navigation, stronger security, and a smoother overall user experience.](https://news.careers360.com/upsc-new-website-launch-ai-translati
-- [Students launch protest in Prayagraj, seek cancellation of PCS-2026 preliminary exam The protest comes after the Allahabad High Court quashed the results of three examinations conducted by the commission within a week over discrepancies in the application of reservation rules.](https://news.caree
-- [UGC NET December 2026: NTA opens scribe registration for PwD, PwBD candidates; deadline Dec 3 Eligible UGC NET December 2026 candidates can log in to ugcnet.nta.nic.in and select the 'Register Scribe Details' option on their candidate homepage to submit the required information.](https://news.car
-- [MCC Releases NEET PG 2026 counselling Round 3 Seat Matrix with 10,382 Clear, 21,095 Virtual Vacancies, 11 New Seats](https://medicaldialogues.in/news/education/medical-admissions/mcc-releases-neet-pg-2026-counselling-round-3-seat-matrix-with-10382-clear-21095-virtual-vacancies-11-new-seats-184327
-- [NEET PG counselling 2026: Doctors' body moves Delhi HC over 9,198 alleged excess seat holdings, seeks seat reconciliation](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-counselling-2026-doctors-body-moves-delhi-hc-over-9198-alleged-excess-seat-holdings-seeks-seat-reconcili
-- [NEET SS 2026- Check 3 feeder qualifications for MCh, DrNB Neurosurgery course](https://medicaldialogues.in/news/education/medical-admissions/neet-ss-2026-check-3-feeder-qualifications-for-mch-drnb-neurosurgery-course-184296) (2026-12-01, Medical Dialogues Admissions)
-- [NEET SS counselling 2025: Doctors' body urges MCC to reopen resignation portal, additional round](https://medicaldialogues.in/news/education/medical-admissions/neet-ss-counselling-2025-doctors-body-urges-mcc-to-reopen-resignation-portal-additional-round-184299) (2026-12-01, Medical Dialogues Admi
-- [NEET SS 2026 exam city intimation slip released](https://medicaldialogues.in/news/education/medical-admissions/neet-ss-2026-exam-city-intimation-slip-released-184295) (2026-12-01, Medical Dialogues Admissions)
-- [Tender for Hyderabad Division: 1) Signalling Arrangement In Connection With Interlocking Of Lc Gate Nos. 57, 95 &174 On Dtp-Mbnr, Srnr-Gwd & Kek-Dab Section Over Hyderabad Division 2) Zrti/Mly: Development Of Cbt Lab - Electrical Arrangements](https://www.tenderdetail.com/Indian-Tenders/TenderNot
-- [Bids Are invited for Custom Bid For Services - Onscreen Marking Question Paper Delivery System](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58552677/b43d567aced045e9220b07dc2b40ff9c) (2026-12-01, TenderDetail On-screen Marking)
-- [Accessible by design: creating fairer digital assessment experiences](https://e-assessment.com/news/sponsor/accessible-by-design-creating-fairer-digital-assessment-experiences) (2026-12-01, e-Assessment Association news)
-- [Building Trust Together: Reflections on IAEA 2026](https://e-assessment.com/news/building-trust-together-reflections-on-iaea-2026) (2026-12-01, e-Assessment Association news)
-- [Thirteen Going on Seven: What's New in Assessible's Exam Player](https://e-assessment.com/news/thirteen-going-on-seven-whats-new-in-assessibles-exam-player) (2026-12-01, e-Assessment Association news)
-- [With AI or Without AI: The Construct Decision That Defines Your Credential](https://e-assessment.com/news/sponsor/with-ai-or-without-ai-the-construct-decision-that-defines-your-credential) (2026-12-01, e-Assessment Association news)
-- [Sustaining Performance at Scale: How PSI and ABRSM Keep a Global Partnership Delivering](https://e-assessment.com/news/sponsor/sustaining-performance-at-scale-how-psi-and-abrsm-keep-a-global-partnership-delivering) (2026-12-01, e-Assessment Association news)
-- [Choosing Question Bank Software: Six things to consider](https://e-assessment.com/news/sponsor/choosing-question-bank-software-six-things-to-consider) (2026-12-01, e-Assessment Association news)
-- [ExamOnline Becomes the First Online Examination and AI Proctoring Platform to Feature on the Forbes India Select 200 List](https://e-assessment.com/news/sponsor/examonline-becomes-the-first-online-examination-and-ai-proctoring-platform-to-feature-on-the-forbes-india-select-200-list) (2026-12-01, 
-- [The e-Assessment Association welcomes Ofqual's focus on AI and assessment security](https://e-assessment.com/news/press-release-news/the-e-assessment-association-welcomes-ofquals-focus-on-ai-and-assessment-security) (2026-12-01, e-Assessment Association news)
-- [From OCR to AI Evaluation: How a UK Awarding Body Transformed Handwritten Script Processing](https://e-assessment.com/news/sponsor/from-ocr-to-ai-evaluation) (2026-12-01, e-Assessment Association news)
-- [Volunteers: at the heart of the eAA](https://e-assessment.com/news/volunteers-at-the-heart-of-the-eaa) (2026-12-01, e-Assessment Association news)
-- [Is our assessment system fit for the AI age? Why returning to pen and paper is not the answer](https://e-assessment.com/news/press-release-news/is-our-assessment-system-fit-for-the-ai-age-why-returning-to-pen-and-paper-is-not-the-answer) (2026-12-01, e-Assessment Association news)
-- [AI-Based Marking: Automation to Accountability](https://e-assessment.com/news/sponsor/-ai-based-marking-automation-to-accountability) (2026-12-01, e-Assessment Association news)
-- [Susquehanna launches global PhD fellowship with $200,000 U.S. awards](https://www.edtechinnovationhub.com/news/susquehanna-launches-global-phd-fellowship-with-200000-us-awards) (2026-12-01, Edtech Innovation Hub news)
-- [Sidney Anderson to lead AI in business education at Texas State’s McCoy College](https://www.edtechinnovationhub.com/news/sidney-anderson-to-lead-ai-in-business-education-at-texas-states-mccoy-college) (2026-12-01, Edtech Innovation Hub news)
-- [OpenAI chief scientist proposes shared limits on frontier AI development](https://www.edtechinnovationhub.com/news/openai-chief-scientist-proposes-shared-limits-on-frontier-ai-development) (2026-12-01, Edtech Innovation Hub news)
-- [Google DeepMind researcher maps four routes to AI superintelligence](https://www.edtechinnovationhub.com/news/google-deepmind-researcher-maps-four-routes-to-ai-superintelligence) (2026-12-01, Edtech Innovation Hub news)
-- [Devon expands Live Longer Better’s online classes for older adults](https://www.edtechinnovationhub.com/news/devon-expands-live-longer-betters-online-classes-for-older-adults) (2026-12-01, Edtech Innovation Hub news)
-- [OpenAI’s MedChemBench finds GPT-6 Astra struggles to choose which compounds to test](https://www.edtechinnovationhub.com/news/openais-medchembench-finds-gpt-6-astra-struggles-to-choose-which-compounds-to-test) (2026-12-01, Edtech Innovation Hub news)
-- [Indiana links state test results to classroom software through Cambium’s ClearFrame](https://www.edtechinnovationhub.com/news/indiana-links-state-test-results-to-classroom-software-through-cambiums-clearframe) (2026-12-01, Edtech Innovation Hub news)
-- [UPPCS 2026: Aspirants protest outside UPPSC headquarters, demand deferment of December 6 prelims amid court orders](https://timesofindia.indiatimes.com/education/news/uppcs-2026-aspirants-protest-outside-uppsc-headquarters-demand-deferment-of-december-6-prelims-amid-court-orders/articleshow/13633
-- [KPSC Audit Officer hall ticket 2026 released at kpsc.karnataka.gov.in: Direct link to download admit card here](https://timesofindia.indiatimes.com/education/news/kpsc-audit-officer-hall-ticket-2026-released-at-kpsc-karnataka-gov-in-direct-link-to-download-admit-card-here/articleshow/136338153.cm
-- [GNC Result 2026 released for GNM, ANM and Post Basic Diploma courses; reassessment results also out: Check direct link to download here](https://timesofindia.indiatimes.com/education/news/gnc-result-2026-released-for-gnm-anm-and-post-basic-diploma-courses-reassessment-results-also-out-check-direc
-- [RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall tickets here](https://timesofindia.indiatimes.com/education/news/rimc-december-2026-admit-card-released-at-exams-nta-nic-in-entrance-exam-on-december-6-check-hall-tickets-here/articleshow/136324852
-- [IBPS Clerk prelims result 2026 expected today at ibps.in: Check steps to download scorecard, one released](https://timesofindia.indiatimes.com/education/news/ibps-clerk-prelims-result-2026-expected-today-at-ibps-in-check-steps-to-download-scorecard-one-released/articleshow/136325684.cms) (2026-12
-- [UGC NET December 2026: NTA opens scribe registration portal for PwD, PwBD candidates; check details](https://timesofindia.indiatimes.com/education/news/ugc-net-december-2026-nta-opens-scribe-registration-portal-for-pwd-pwbd-candidates-check-details/articleshow/136321094.cms) (2026-12-01, RSS: TOI
-- [RPSC SSO answer key 2026 released for DNA, Biology, Serology and Ballistics; objection window opens December 2: Check details here](https://timesofindia.indiatimes.com/education/news/rpsc-sso-answer-key-2026-released-for-dna-biology-serology-and-ballistics-objection-window-opens-december-2-check-
-- [UPPSC PCS admit card 2026 releasing today at uppsc.up.nic.in: Check steps to download hall ticket](https://timesofindia.indiatimes.com/education/news/uppsc-pcs-admit-card-2026-releasing-today-at-uppsc-up-nic-in-check-steps-to-download-hall-ticket/articleshow/136320314.cms) (2026-12-01, RSS: TOI E
-- [Mizoram student body to shut MPSC office from December 1, demands chairman’s resignation over recruitment errors](https://timesofindia.indiatimes.com/education/news/mizoram-student-body-to-shut-mpsc-office-from-december-1-demands-chairmans-resignation-over-recruitment-errors/articleshow/136320488
-- [NIFTEE 2027 application correction window opens at exams.nta.nic.in: Check editable fields, direct link to edit your form](https://timesofindia.indiatimes.com/education/news/niftee-2027-application-correction-window-opens-at-exams-nta-nic-in-check-editable-fields-direct-link-to-edit-your-form/art
-- [TS SSC Exam 2027 timetable released: Telangana Class 10 board exams from March 18, check complete subject-wise schedule](https://timesofindia.indiatimes.com/education/news/ts-ssc-exam-2027-timetable-released-telangana-class-10-board-exams-from-march-18-check-complete-subject-wise-schedule/article
-- [RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here](https://timesofindia.indiatimes.com/education/news/rimc-entrance-exam-2026-admit-card-released-at-exams-nta-nic-in-direct-link-to-download-hall-ticket-here/articleshow/136313970.cms) (2026-1
-- [Joint CSIR-UGC NET December 2026: NTA opens scribe registration window for PwD, PwBD candidates; check details](https://timesofindia.indiatimes.com/education/news/joint-csir-ugc-net-december-2026-nta-opens-scribe-registration-window-for-pwd-pwbd-candidates-check-details/articleshow/136313580.cms)
-- [MCC NEET PG counselling 2026: 11 new MD, MS seats added to round 3 seat matrix; check details](https://timesofindia.indiatimes.com/education/news/mcc-neet-pg-counselling-2026-11-new-md-ms-seats-added-to-round-3-seat-matrix-check-details/articleshow/136311283.cms) (2026-12-01, RSS: TOI Education)
-- [Private universities continue to flout UGC rules on fee refund](https://www.thehindu.com/education/private-universities-continue-to-flout-ugc-rules-on-fee-refund/article71607000.ece) (2026-12-01, RSS: The Hindu Education)
 
 ## ET Education News
-- [0 6 UPPSC PCS-2024 result cancelled: Allahabad HC finds reservation error, orders fresh selection](https://education.economictimes.indiatimes.com/news/industry/uppsc-pcs-2024-result-cancelled-allahabad-hc-finds-reservation-error-orders-fresh-selection/136294010)
+- [0 4 UPPSC PCS-2024 result cancelled: Allahabad HC finds reservation error, orders fresh selection](https://education.economictimes.indiatimes.com/news/industry/uppsc-pcs-2024-result-cancelled-allahabad-hc-finds-reservation-error-orders-fresh-selection/136294010)
 - [Great India School Summit 2027 India’s next education transformation will not be defined by how many classrooms become digital. It will be defined by what happens inside them. As schools navigate artificial intelligence, changing skill requirements, new models of assessment and rising expectation
 - [TechEdu India Awards 2027 As technology reshapes the way India teaches, learns, and delivers education, the need to recognise those leading this transformation has never been greater. The TechEdu India Awards celebrate institutions, educators, leaders, and EdTech innovators drivi Nominations till
+- [UPPSC PCS-2026: Allahabad High Court refuses to stay Dec 6 prelims exam The Allahabad High Court has refused to stay the UPPSC PCS-2026 preliminary examination scheduled for December 6. The decision comes amid protests over reservation rules and recent court orders quashing results of three Commi
 - [Govt launches ‘Exam Prep Karo’ portal: Free crash courses, mock tests for JEE, NEET and UGC-NET The Ministry of Education has developed the Exam Prep Karo portal, offering free preparation resources for JEE, NEET and UGC-NET aspirants. Features include crash courses, mock tests, personalised stud
 - [SSC, Intermediate exams may come under one board as Telangana discusses education reforms Telangana is considering integrating Intermediate education into the school system and creating a common board for SSC and Intermediate exams. At a stakeholder meeting, participants discussed infrastructure 
 - [Karnataka HC: DTE cannot overrule UGC equivalence certificate for foreign degrees The Karnataka High Court has ruled that the state technical education department cannot sit in appeal over UGC-issued equivalence certificates for foreign degrees. It directed VTU to consider the certificate while p
@@ -276,9 +239,8 @@
 - [Jharkhand to identify teachers' skill gaps through three-day assessment Jharkhand has launched a three-day Teacher Needs Assessment for 1,07,950 government school educators. Conducted by JEPC, the exercise will identify gaps in subject knowledge and teaching skills, with results guiding customise
 
 ## ET Government Policies
-- [Govt launches ‘Exam Prep Karo’ portal: Free crash courses, mock tests for JEE, NEET and UGC-NET The Ministry of Education has developed the Exam Prep Karo portal, offering free preparation resources for JEE, NEET and UGC-NET aspirants. Features include crash courses, mock tests, personalised stud
+- [Govt launches ‘Exam Prep Karo’ portal: Free crash courses, mock tests for JEE, NEET and UGC-NET](https://education.economictimes.indiatimes.com/news/government-policies/govt-launches-exam-prep-karo-portal-free-crash-courses-mock-tests-for-jee-neet-and-ugc-net/136447932?utm_source=latest_news&utm_
 - [SSC, Intermediate exams may come under one board as Telangana discusses education reforms](https://education.economictimes.indiatimes.com/news/government-policies/ssc-intermediate-exams-may-come-under-one-board-as-telangana-discusses-education-reforms/136447308?utm_source=latest_news&utm_medium=s
-- [0 6 Yogi Adityanath meets Nandan Nilekani-led task force, reviews UP exam reforms](https://education.economictimes.indiatimes.com/news/government-policies/yogi-adityanath-meets-nandan-nilekani-led-task-force-reviews-up-exam-reforms/136210679)
 - [Keralam plans village-level UPSC coaching for disadvantaged students Keralam plans to take civil services examination coaching to rural areas under its proposed ‘Civil Services to Villages’ initiative. The programme aims to improve access for socially and economically disadvantaged students, with
 - [Yogi Adityanath meets Nandan Nilekani-led task force, reviews UP exam reforms Uttar Pradesh Chief Minister Yogi Adityanath met Nandan Nilekani-led High Powered Task Force to discuss recruitment and examination reforms. He highlighted merit-based selections, enhanced exam security, monitoring of m
 
@@ -304,6 +266,7 @@
 - [Unacademy cofounder Sumit Jain exits ahead of upGrad deal The move was announced through LinkedIn posts by Jain and Unacademy CEO Gaurav Munjal on Monday. Munjal said Jain had helped build creator platform Graphy and played a key role in making the company’s offline business profitable. “Sumit jo
 
 ## ET Industry
+- [UPPSC PCS-2026: Allahabad High Court refuses to stay Dec 6 prelims exam](https://education.economictimes.indiatimes.com/news/industry/uppsc-pcs-2026-allahabad-high-court-refuses-to-stay-dec-6-prelims-exam/136457007?utm_source=latest_news&utm_medium=sectionListing)
 - [NAMTECH to support ITI upgradation as institutional partner under PM-SETU scheme](https://education.economictimes.indiatimes.com/news/industry/namtech-to-support-iti-upgradation-as-institutional-partner-under-pm-setu-scheme/136420375?utm_source=latest_news&utm_medium=sectionListing)
 
 ## ET Partnerships
@@ -373,31 +336,30 @@
 - [UPSC CAPF Result 2026 for written test declared, direct link here](https://www.hindustantimes.com/education/exam-results/upsc-capf-result-2026-for-written-test-declared-direct-link-to-check-roll-numbers-here-101787717344251.html)
 
 ## Inshorts Education
+- [Sambhal officials inspect 15 UPPCS exam centres ahead of Dec 6 test](https://inshorts.com/en/news/sambhal-officials-inspect-15-uppcs-exam-centres-ahead-of-dec-6-test-1796439807655)
 - [J'khand HC quashes State govt's order cancelling 11th to 13th JPSC exams](https://inshorts.com/en/news/j-khand-hc-quashes-state-govt-s-order-cancelling-11th-to-13th-jpsc-exams-1796365596407)
 - [SP MLA slams Yogi govt as UPPSC protest enters Day 3](https://inshorts.com/en/news/sp-mla-slams-yogi-govt-as-uppsc-protest-enters-day-3-1796359825905)
-- [UPPSC appeals HC verdicts quashing 3 exam results](https://inshorts.com/en/news/uppsc-appeals-hc-verdicts-quashing-3-exam-results-1796285010177)
-- [400,000 Malaysian students to retake exams after paper leak](https://inshorts.com/en/news/400-000-malaysian-students-to-retake-exams-after-paper-leak-1796280579154)
 
 ## Careers360 Exam News
+- [Live IBPS Clerk Prelims Result 2026 Date Time LIVE: Scores shortly at ibps.in; login details, mains exam pattern IBPS prelims 2026 scorecard will be accessed through login details such as registration number and date of birth. Updates on vacancy, posts, marking scheme, mains exam pattern.](https:
+- [NEET Exam 2027: Delhi govt explores two-stage medical entrance test, CBT mode to curb paper leaks Chief Minister Rekha Gupta suggests exploring a JEE Main-Advanced-like selection process for medical admissions and expanding computer-based exam infrastructure across Delhi-NCR.](https://news.career
+- [UPPSC 2026: SC, OBC aspirants say reservation, migration rules have ‘betrayed’ them, left them as ‘victims’ Aspirants say being kept in reserved lists despite scoring above general cut-offs unfair; demand clear migration rules, transparency; UPPCS 2026 preliminary exam is on December 6](https://n
+- [NEET UG Re-Exam 2026: Bihar MBBS student arrested in impersonation case The accused, identified as Rajan Kumar Prajapati was arrested for allegedly arranging a dummy candidate to appear in re-exam on behalf of an original candidate at an Khagaria test centre](https://news.careers360.com/neet-ug-2
+- [WBSSC 2nd SLST 2025: Revised final panel out; over 10,000 teacher vacancies available for Classes 11, 12 WBSSC SLST 2025: Candidates can check their roll numbers, merit ranks, OMR scores and interview marks in the revised selection panel.](https://news.careers360.com/wbssc-slst-2025-2nd-merit-lis
 - [Education ministry launches 'Exam Prep Karo' online facility for JEE Main, NEET, UGC NET preparation MoE's free online portal offers JEE crash course prepared by IIT Kanpur, UGC NET and NEET UG mock tests and NCERT aptitude test for school students](https://news.careers360.com/education-ministry-
-- [Live IBPS Clerk Prelims Result 2026 Date Time LIVE: Scorecard soon at ibps.in; mains exam dates, sectional-cut-offs IBPS prelims 2026 scorecard will be accessed through login details such as registration number and date of birth. Updates on vacancy, posts, marking scheme, mains exam pattern.](htt
-- [NEET UG 2026 Cut-off: Supreme Court refuses to reduce qualifying percentile, rejects interim relief SC has refused to reduce NEET UG 2026 qualifying percentile after six students sought marginal relaxation to fill vacant MBBS seats.](https://news.careers360.com/neet-ug-2026-cut-off-supreme-court-
-- [UPPSC PCS 2026 prelims not postponed; Allahabad HC refuses to stay Dec 6 exam amid reservation row UPPSC PCS 2026 prelims will be conducted in two shifts across all 75 districts of UP. Aspirants have been protesting in Prayagraj, demanding clarity on reservation rules before fresh recruitment exa
-- [SSC CHSL admit card 2026 out; check download link, exam city and reporting time SSC CHSL Tier 1 examination will be conducted in computer-based mode from Dec 3 to 31. Candidates must carry a printed admit card and valid photo identity proof to the exam centre.](https://news.careers360.com/ssc-chs
-- [NSUI chief Vinod Jakhar detained at Prayagraj airport amid UPPSC aspirants' protest NSUI alleged that UP Police detained its national president Vinod Jakhar and several party members at Prayagraj airport when they arrived to meet protesting UPPSC aspirants.](https://news.careers360.com/up-police-
-- [Live IBPS Clerk Prelims Result 2026 LIVE: CSA scorecard likely today at ibps.in; qualifying status, merit list Candidates who appeared for the IBPS preliminary examination can check their qualifying status, scorecard and category-wise cut-off through the official IBPS website.](https://news.caree
 
 ## Free Press Journal Education
+- [Allahabad HC Refuses To Stay UPPSC PCS-2026 Preliminary Exam Scheduled For December 6 Amid Reservation Row 04 December 2026, 05:54 PM](https://www.freepressjournal.in/education/allahabad-hc-refuses-to-stay-uppsc-pcs-2026-preliminary-exam-scheduled-for-december-6-amid-reservation-row)
 - [Maharashtra Cabinet Approves Tougher Law Against Exam Paper Leaks; Upto 10 Years’ Jail, ₹50 Lakh Fine 01 December 2026, 09:14 PM Maharashtra Cabinet approved tougher penalties for competitive examination fraud, proposing five to... Read More](https://www.freepressjournal.in/mumbai/maharashtra-cab
 
 ## Medical Dialogues Admissions
+- [UP NEET PG 2026 Round 3 Counselling Schedule Released, Registration open till December 7](https://medicaldialogues.in/news/education/medical-admissions/up-neet-pg-2026-round-3-counselling-schedule-released-registration-open-till-december-7-184606)
+- [High-Powered Committee on NEET Paper Leak Considered Suggestions by FAIMA: Centre tells Supreme Court](https://medicaldialogues.in/news/education/medical-admissions/high-powered-committee-on-neet-paper-leak-considered-suggestions-by-faima-centre-tells-supreme-court-184603)
+- [High fees or NEET PG cutoff? Vacant PG seats in UP private medical colleges spark debate- NMC, Health Ministry intervention sought](https://medicaldialogues.in/news/education/high-fees-or-neet-pg-cutoff-vacant-pg-seats-in-up-private-medical-colleges-spark-debate-nmc-health-ministry-intervention-s
 - [Supreme Court Refuses to reduce NEET 2026 Cut-off qualifying percentile to fill Vacant Seats](https://medicaldialogues.in/news/education/medical-admissions/supreme-court-refuses-to-reduce-neet-2026-cut-off-qualifying-percentile-to-fill-vacant-seats-184588)
 - [NEET PG 2026: KEA announces seat cancellation penalties, clinical seat withdrawal after round 3 to cost Rs 18 lakh- check all details](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-2026-kea-announces-seat-cancellation-penalties-clinical-seat-withdrawal-after-round-3-to-cos
 - [NEET PG seat blocking row: Delhi HC directs Health Ministry, MCC to decide before round 3 counselling](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-seat-blocking-row-delhi-hc-directs-health-ministry-mcc-to-decide-before-round-3-counselling-184536)
 - [MCC Extends NEET PG 2026 Round 3 Choice Filling Deadline Till December 7](https://medicaldialogues.in/news/education/medical-admissions/mcc-extends-neet-pg-2026-round-3-choice-filling-deadline-till-december-7-184533)
-- [NEET PG 2026: Check medical colleges offering management quota seats under Rs 25 Lakh per year](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-2026-check-medical-colleges-offering-management-quota-seats-under-rs-25-lakh-per-year-184447)
-- [Punjab NEET PG 2026: BFUHS Opens Round 3 Counselling Registration, Check Key Dates, eligibility, FAQs](https://medicaldialogues.in/news/education/medical-admissions/punjab-neet-pg-2026-bfuhs-opens-round-3-counselling-registration-check-key-dates-eligibility-faqs-184446)
-- [Over 31,000 Seats still Vacant- Will cut-off be reduced for NEET PG counselling 2026?](https://medicaldialogues.in/news/education/medical-admissions/over-31000-seats-still-vacant-will-cut-off-be-reduced-for-neet-pg-counselling-2026-184431)
 - [Optimising Periprocedural Success 3.0 in Dermo-Cosmetology: Energy-Based Non-Ablative Procedures- Dr...](https://medicaldialogues.in/dermatology/news/optimising-periprocedural-success-30-in-dermo-cosmetology-energy-based-non-ablative-procedures-dr-ameesha-mahajan-183777)
 
 ## TenderDetail CBT Delhi
@@ -416,19 +378,20 @@ https://www.tenderdetail.com/State-tenders/delhi-tenders/cbt-tenders
 - [...- Outsourcing The Job/Service , Outsourcing The Job/Service To Conduct Written Examination Through Computer Based Test ( Cbt ) For Filling Up Vacancy Of Non-Gd In Ssb Including All The Services As Mentioned In Tender Documents Under Scope Of...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58714130/88d3c9062626cf05d7c8c1d44410b646)
 - [...Of Sample Complete In All Respect , Chair Visitor - Chair Visitor Make Neelkamal Godrej Durian And Equivalent I L Of Chair Cbt Tp , Desk School Type A - Desk School Type A With Bench 1145 X 450 X 770 Make Methodex Godrej And Eqv Il Of Desk School...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58827410/f03a682c518832eee5af1b5c34d7eae7)
 - [...[ warranty period: 2 years, amc period: 13 years, rate of discounting : 10 % ] ] , cost of computer based training ( cbt ) facility for desktop simulator as per chapter 4 o f updated rdso frs annexure-ii to report no. rdso/2024/el/rm/0203 (rev....](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58403718/4a43fa7bc4921775e34afb7c3ae3e205)
+- [...self fusing rubber tape black , class b , 31 kv die electric strength , size 2.5 cm x 10 mtr., connector elmex cst type- cbt 110 35 mm, elmexterminal connector 16mm sq type-cst-16, connector `elmex` cst type-10 ., copper tube terminals light duty...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/57501187/3a145404a4032d38c89a741d81ec6a79)
 - [...Assy With Coil Flp Vcb 004 , Auxiliary Switch For Vcb Flp Vcb 013 , Vacuum Interrupter 400A Flp Vcb 006 , Epoxy Moulded Cbt 3 Point 3 Kv Flp Vcb 025 , Jones Plug 18 Pins Flp Vcb 044 , Solid State O L And S C R With Time Delay Flp Vcb 026 , Under...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58764076/3ab6cd3568566526855fd7811f776911)
 - [Supply Of CAPTEUR DE VITESSE ODO LANGUETTE.](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58838457/1b8f9e02c80d7f5534f7b58a9217d407)
 - [Supply Of Supply of ACSDVP-24V POWER SUPPLY BOARD](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58791134/ccf78dad8e66be69a4ff8f0485ed892e)
-- [Bids Are invited for Spares For Mine Line Make Lighting Transformer And Tsu](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58496936/0587e739cd376971f600374a531bf242)
 - [Tender for SUPPLY OF MECHANICAL SPARES FROM IMPORTED and INDEGENOUS ORIGINAL EQUIPMENT MANUFACTURES (OEM) LIKE ALFA LAVAL, CBIP, YKL, SUNLEE, DOLPHIN, REMI, EQUIP ENGINEERS, HIMGIRI, PERMONICS SPARE PARTS, RENOLD CHAINS, TRIVENI TURBINE SPARES, THERM](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58805985/8a07dc12899d60ea002de6c8ef8e9a45)
 - [Supply Of Supply of KMRC CC2-A1/B1 Cable](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58838479/73569d2f8777b455014d3edb4db87a42)
+- [Supply Of Supply of KMRC CC2-A2 Cable](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58839724/e97dd4c23a4cf19038a9183a9a9be339)
 - [Supply Of Supply of Power connector for BAT450-](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58679999/da21a3ecec8c3d64925ed5b825a8544e)
 - [Supply Of Supply of CVRE MOUNTED BOARD](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58804396/28c2de0235a43d72496cdd596e734a29)
 
 
 ## TenderDetail End-to-end Exam
 https://www.tenderdetail.com/Indian-tender/end-to-end-examination-tenders
-- [Tender Results 2608676 Awarded Tender Records](https://www.tenderdetail.com/Bid-Result/end-to-end-examination-tender-result)
+- [Tender Results 2609387 Awarded Tender Records](https://www.tenderdetail.com/Bid-Result/end-to-end-examination-tender-result)
 - [Analytics Click Here Tender Intelligence](https://www.tenderdetail.com/tendersanalytics/end-to-end-examination-tenders)
 - [Potential Bidders 0+ Verified Vendors](https://www.tenderdetail.com/Indian-tender/end-to-end-examination-tenders)
 - [Global Tenders 1 Live Opportunities Worldwide](https://www.tenderdetail.com/Global-tender/end-to-end-examination-tenders)
@@ -439,7 +402,6 @@ https://www.tenderdetail.com/Indian-tender/end-to-end-examination-tenders
 - [...Yes; Buyer Premises - Outer Bow Door Hydraulic Pipelines. Renew Hydraulic Pipeline (Working Pressure 250 Bar) Including End Fittings. Dia-12Mm, Cater For Per Meter Cost. , Flushing Of Renewed Pipelines. , Outer Bow Door Supporting Brackets Renew...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58772078/a06ba1ec71dd850ba1d7ce8a73bafd35)
 - [...Rails - 4, (Viii) Shaft Brackets - 2, (Ix) Sea Tubes And Gratings - 14. , 00003Underwater Structureoverhauling And Examination Of Uw Valves(B) Open Up And Remove Minimum 50% Of U/W Valves And Fittings For Examination And Also To Facilitate...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58513841/5b4eb12199f240faf0b2288c502c8d60)
 - [Corrigendum : ...Rubber Gloves Size 8 Inches,Powdered , Disposable Sterile Surgical Rubber Gloves Size 8 Inches,Powder Free , Rubber Examination Gloves,Size Medium (Details In Rc) , Pressure Monitoring Line / High Pressure Extension Line (Details In Rc) ,...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/57657353/d58462ee533c4c649a8dbf6c82e2d474)
-- [Corrigendum : ...Feeding Tube, Tube Shall Be Manufactured From Medical Grade, Non Toxic, Soft, Flexible Pvc Or Polyurethane Material. , Examination Gloves, Latex, Non Sterile, Disposable, Small Size, Box 100 Pieces Com087-Rc15 - Examination Gloves, Single Use...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58079381/19653669b7b362f9516caf64365c8fa6)
 - [Corrigendum : ...Penal Provisions Of The T&C Of The Tender. 2. Quality Of The Product Supplied, May Be Ascertained By Testing / Physical Examination By The Experts At Any Stage Of The Tender Period. 3. The Equipment Should Be Us Fda/ Ce/ Bis/ Cdsco Approved (Us Fda/...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58600302/50df2afb5e3a95bb555fb2d0d73e66a6)
 - [...layer) 15x 20 cm, elastic adhesive bandage bp 10cm, elastic adhesive bandage bp 8cm, endometrial biopsy curette, examination gloves, latex, non sterile large, examination gloves, latex, non sterile medium, examination gloves, latex, non...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58804991/526cc77acffdc25402db2ba8e7321fe2)
 - [...a4 size paper , colour print with spiral binding transported cover 100 gsm a4 size paper , ntep request (15a) form for examination of biological specimen for tb size-a/4 type of paper-70 gsm, printing black & white. both side, portrait binding: pad...](https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58773062/55073d625286776028ad3a56fdfd94ac)
@@ -449,7 +411,7 @@ https://www.tenderdetail.com/Indian-tender/end-to-end-examination-tenders
 
 ## TenderDetail On-screen Marking
 https://www.tenderdetail.com/Indian-tender/onscreen-marking-tenders
-- [Tender Results 17001 Awarded Tender Records](https://www.tenderdetail.com/Bid-Result/onscreen-marking-tender-result)
+- [Tender Results 17012 Awarded Tender Records](https://www.tenderdetail.com/Bid-Result/onscreen-marking-tender-result)
 - [Analytics Click Here Tender Intelligence](https://www.tenderdetail.com/tendersanalytics/onscreen-marking-tenders)
 - [Potential Bidders 0+ Verified Vendors](https://www.tenderdetail.com/Indian-tender/onscreen-marking-tenders)
 - [Global Tenders 0 Live Opportunities Worldwide](https://www.tenderdetail.com/Global-tender/onscreen-marking-tenders)
@@ -534,6 +496,8 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [Malaysia probes exam leak affecting 400,000 students](https://www.hindustantimes.com/education/news/malaysia-probes-exam-leak-affecting-400-000-students-101796291878038.html) (03 Dec 2026 15:27)
 
 ## RSS: TOI Education
+- [Exam Prep Karo portal offers free JEE Main, NEET and UGC NET mock tests, crash courses and live doubt-clearing sessions for students](https://timesofindia.indiatimes.com/education/news/exam-prep-karo-portal-offers-free-mock-tests-crash-courses-and-live-doubt-clearing-sessions-for-students/article
+- [IBPS Clerk Result 2026: Will prelims results be declared today, December 5? Check latest update](https://timesofindia.indiatimes.com/education/news/ibps-clerk-result-2026-will-prelims-results-be-declared-today-december-5-check-latest-update/articleshow/136469288.cms) (2026-12-05T08:12:40+05:30) -
 - [RBI Grade A recruitment 2026: Registration begins for 40 Officer posts; check eligibility, exam date and how to apply](https://timesofindia.indiatimes.com/education/news/rbi-grade-a-recruitment-2026-registration-begins-for-40-officer-posts-check-eligibility-exam-date-and-how-to-apply/articleshow/
 - [SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions](https://timesofindia.indiatimes.com/education/news/ssc-chsl-tier-1-admit-card-2026-released-at-ssc-gov-in-check-steps-to-download-and-exam-day-instructions/articleshow/136441746.cms) (2026-1
 - [NTA extends Army Cadet College January 2027 application deadline: Check key details](https://timesofindia.indiatimes.com/education/news/nta-extends-army-cadet-college-january-2027-application-deadline-check-key-details/articleshow/136439741.cms) (2026-12-04T09:36:59+05:30) - The National Testing 
@@ -542,7 +506,7 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now](https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-india
 
 ## RSS: The Hindu Education
-- [Supreme Court to hear plea seeking reduction in NEET-UG qualifying marks](https://www.thehindu.com/news/national/supreme-court-to-hear-plea-seeking-reduction-in-neet-ug-qualifying-marks/article71776529.ece) (04 Dec 2026 16:22) - The plea seeks an extension of the schedule for completing MBBS admi
+- [Supreme Court to hear plea seeking reduction in NEET-UG qualifying marks](https://www.thehindu.com/news/national/supreme-court-to-hear-plea-seeking-reduction-in-neet-ug-qualifying-marks/article71776529.ece) (04 Dec 2026 18:10) - The plea seeks an extension of the schedule for completing MBBS admi
 - [Why the right to access answer scripts matters for aspirants](https://www.thehindu.com/education/the-right-to-see-your-own-answer-scripts/article71769402.ece) (02 Dec 2026 22:02) - A senior secondary student can get his evaluated board answer script for ₹100, but civil services aspirants must fir
 - [1,626 posts reserved for people with disabilities in Keralam aided schools unfilled](https://www.thehindu.com/news/national/kerala/1626-posts-reserved-for-people-with-disabilities-in-keralam-aided-schools-unfilled/article71764344.ece) (02 Dec 2026 19:17) - Highest number of such posts is in Malap
 - [Beyond final exams: how NEP’s continuous assessment is reshaping teaching-learning experience](https://www.thehindu.com/education/beyond-final-exams-how-neps-continuous-assessment-is-reshaping-teaching-learning-experience/article71749449.ece) (30 Nov 2026 11:05) - Students warn of rising academic
@@ -551,31 +515,36 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [What led to the re-test of three UGC-NET papers? | Explained](https://www.thehindu.com/education/what-led-to-the-re-test-of-threeugc-netpapers-explained/article71372196.ece) (26 Nov 2026 13:05) - What were the errors in the question papers? Why are candidates concerned? What happens to candidates
 - [How AI-assisted MBA projects of students can be evaluated](https://www.thehindu.com/education/how-ai-assisted-mba-projects-of-students-can-be-evaluated/article71531718.ece) (26 Nov 2026 12:42) - Institutions must provide secure, campus-wide AI environments (similar to Harvard’s Sandbox or Wharton
 - [From paper leaks to policy failures: the academic cost of NTA’s bureaucracy](https://www.thehindu.com/education/the-academic-cost-of-ntas-bureaucracy/article71448477.ece) (26 Nov 2026 12:38) - The NTA has an unusual institutional character: it combines traditional bureaucracy with academic expert
-- [CBT, question vault, and GenAI for NEET: solutions or new risks?](https://www.thehindu.com/education/cbt-question-vault-and-genai-for-neet-modernisation-or-new-risks/article71619357.ece) (26 Nov 2026 12:38) - CBT also introduces digital risks related to question banks, software vendors, server ac
 
 ## News search: remote proctoring exam India
 - [ExamOnline Becomes the 1st Online Examination & AI Proctoring Platform on the Forbes India Select 200 List - TheWire.in] (30 Nov 2026 15:31, TheWire.in) - ExamOnline Becomes the 1st Online Examination & AI Proctoring Platform on the Forbes India Select 200 List &nbsp;&nbsp; TheWire.in
 - [ExamOnline Becomes the 1st Online Examination & AI Proctoring Platform on the Forbes India Select 200 List - ThePrint] (30 Nov 2026 12:00, ThePrint) - ExamOnline Becomes the 1st Online Examination & AI Proctoring Platform on the Forbes India Select 200 List &nbsp;&nbsp; ThePrint
+- [GRE Test Centres in India 2026: List of GRE Exam Centers (City-wise) in India - Shiksha.com] (02 Dec 2026 13:30, Shiksha.com) - GRE Test Centres in India 2026: List of GRE Exam Centers (City-wise) in India &nbsp;&nbsp; Shiksha.com
 
 ## News search: NTA CBT NEET 2027
 - [NEET UG to Move Online: NTA Chief Says CBT Is the Future, Nilekani Panel at Work - PW] (29 Nov 2026 13:30, PW) - NEET UG to Move Online: NTA Chief Says CBT Is the Future, Nilekani Panel at Work &nbsp;&nbsp; PW
+- [NTA Launches Free JEE Main 2027 Mock Test App - ExamPrepKaro; Download & Practice Link Here - Shiksha.com] (04 Dec 2026 18:16, Shiksha.com) - NTA Launches Free JEE Main 2027 Mock Test App - ExamPrepKaro; Download & Practice Link Here &nbsp;&nbsp; Shiksha.com
+- [NEET Exam 2027: Delhi govt explores two-stage medical entrance test, CBT mode to curb paper leaks - Careers360] (04 Dec 2026 21:26, Careers360) - NEET Exam 2027: Delhi govt explores two-stage medical entrance test, CBT mode to curb paper leaks &nbsp;&nbsp; Careers360
+- [NEET Exam 2027: Delhi Discusses two-stage Medical Entrance Exam, CBT Mode, Developing Infrastructure in Meeting with Task Force - Jagran Josh] (05 Dec 2026 09:44, Jagran Josh) - NEET Exam 2027: Delhi Discusses two-stage Medical Entrance Exam, CBT Mode, Developing Infrastructure in Meeting with Ta
 - [CUET UG 2027 Mode: NTA Withdraws Details After Hybrid v/s CBT Confusion at nta.gov.in/exams/cuet - Shiksha.com] (04 Dec 2026 09:33, Shiksha.com) - CUET UG 2027 Mode: NTA Withdraws Details After Hybrid v/s CBT Confusion at nta.gov.in/exams/cuet &nbsp;&nbsp; Shiksha.com
-- [JEE Main Correction Window 2027 LIVE: NTA JEE session 1 application edit closes today; BTech, BE cutoffs - Careers360] (29 Nov 2026 13:30, Careers360) - JEE Main Correction Window 2027 LIVE: NTA JEE session 1 application edit closes today; BTech, BE cutoffs &nbsp;&nbsp; Careers360
-- [CUET UG 2027 Exam Mode Changed? NTA Website Indicates Hybrid Mode - Shiksha.com] (03 Dec 2026 18:07, Shiksha.com) - CUET UG 2027 Exam Mode Changed? NTA Website Indicates Hybrid Mode &nbsp;&nbsp; Shiksha.com
-- [Joint CSIR-UGC NET December 2026: Scribe Registration Begins For PwD, PwBD Candidates, Apply Here - Jagran Josh] (01 Dec 2026 11:49, Jagran Josh) - Joint CSIR-UGC NET December 2026: Scribe Registration Begins For PwD, PwBD Candidates, Apply Here &nbsp;&nbsp; Jagran Josh
 - [CUET PG LLM Exam Date 2027, Check Subject-Wise Exam Schedule & Latest Updates - - Adda247] (30 Nov 2026 12:36, Adda247) - CUET PG LLM Exam Date 2027, Check Subject-Wise Exam Schedule & Latest Updates - &nbsp;&nbsp; Adda247
+- [CUET UG 2027 Exam Mode Changed? NTA Website Indicates Hybrid Mode - Shiksha.com] (03 Dec 2026 18:07, Shiksha.com) - CUET UG 2027 Exam Mode Changed? NTA Website Indicates Hybrid Mode &nbsp;&nbsp; Shiksha.com
 - [When Will the CUET 2027 Form Be Released? Updates & Exam Pattern - PW] (03 Dec 2026 16:26, PW) - When Will the CUET 2027 Form Be Released? Updates & Exam Pattern &nbsp;&nbsp; PW
-- [CUET UG Information Bulletin 2027: Download Notification PDF at nta.gov.in/exams/cuet/ - Shiksha.com] (04 Dec 2026 16:48, Shiksha.com) - CUET UG Information Bulletin 2027: Download Notification PDF at nta.gov.in/exams/cuet/ &nbsp;&nbsp; Shiksha.com
+- [Joint CSIR-UGC NET December 2026: Scribe Registration Begins For PwD, PwBD Candidates, Apply Here - Jagran Josh] (01 Dec 2026 11:49, Jagran Josh) - Joint CSIR-UGC NET December 2026: Scribe Registration Begins For PwD, PwBD Candidates, Apply Here &nbsp;&nbsp; Jagran Josh
+- [JEE Main Correction Window 2027 LIVE: NTA JEE session 1 application edit closes today; BTech, BE cutoffs - Careers360] (29 Nov 2026 13:30, Careers360) - JEE Main Correction Window 2027 LIVE: NTA JEE session 1 application edit closes today; BTech, BE cutoffs &nbsp;&nbsp; Careers360
 - [When will CUET UG 2027 Notification Release? Expected Date & Schedule - PW] (29 Nov 2026 13:30, PW) - When will CUET UG 2027 Notification Release? Expected Date & Schedule &nbsp;&nbsp; PW
-- [JEE Main 2027: Session 1 City Slip (Dec 30), Exam Date Out, Syllabus & Latest Updates - Shiksha.com] (30 Nov 2026 13:30, Shiksha.com) - JEE Main 2027: Session 1 City Slip (Dec 30), Exam Date Out, Syllabus & Latest Updates &nbsp;&nbsp; Shiksha.com
-- [NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8 - Careers360] (02 Dec 2026 07:42, Careers360) - NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8 &nbsp;&nbsp; Careers360
-- [NTA Launched CUET UG 2027 New Website; Check Official Link & Latest Information - Shiksha.com] (03 Dec 2026 17:24, Shiksha.com) - NTA Launched CUET UG 2027 New Website; Check Official Link & Latest Information &nbsp;&nbsp; Shiksha.com
+- [CUET UG Information Bulletin 2027: Download Notification PDF at nta.gov.in/exams/cuet/ - Shiksha.com] (03 Dec 2026 13:30, Shiksha.com) - CUET UG Information Bulletin 2027: Download Notification PDF at nta.gov.in/exams/cuet/ &nbsp;&nbsp; Shiksha.com
 
 ## News search: SSC exam agency CBT
 - [NTA Scribe Empanelment 2026: Registration begins for CBT and pen-and-paper examinations, apply by December 29 - The Times of India] (02 Dec 2026 13:41, The Times of India) - NTA Scribe Empanelment 2026: Registration begins for CBT and pen-and-paper examinations, apply by December 29 &nbsp;&nbsp; 
-- [NTA invites online applications to empanel scribes for CBT, PPT exams; registration closes December 29 - Careers360] (01 Dec 2026 12:50, Careers360) - NTA invites online applications to empanel scribes for CBT, PPT exams; registration closes December 29 &nbsp;&nbsp; Careers360
 - [Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip - Adda247] (28 Nov 2026 13:30, Adda247) - Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip &nbsp;&nbsp; Adda247
+- [NTA Launches Free JEE Main 2027 Mock Test App - ExamPerpKaro; Download & Practice Link Here - Shiksha.com] (04 Dec 2026 18:16, Shiksha.com) - NTA Launches Free JEE Main 2027 Mock Test App - ExamPerpKaro; Download & Practice Link Here &nbsp;&nbsp; Shiksha.com
 - [Allahabad High Court RO ARO Admit Card 2026 Out at allahabadhighcourt.in, AHO हॉल टिकट PDF डाउनलोड करें - Adda247] (04 Dec 2026 12:51, Adda247) - Allahabad High Court RO ARO Admit Card 2026 Out at allahabadhighcourt.in, AHO हॉल टिकट PDF डाउनलोड करें &nbsp;&nbsp; Adda247
+- [CUET 2027 Complete Roadmap: Syllabus & Study Plan - PW] (03 Dec 2026 16:26, PW) - CUET 2027 Complete Roadmap: Syllabus & Study Plan &nbsp;&nbsp; PW
+- [NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here - The Times of India] (02 Dec 2026 08:06, The Times of India) - NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here &nbsp;&nbsp; The Times of I
+- [NTA Launched CUET UG 2027 New Website; Check Official Link & Latest Information - Shiksha.com] (03 Dec 2026 17:24, Shiksha.com) - NTA Launched CUET UG 2027 New Website; Check Official Link & Latest Information &nbsp;&nbsp; Shiksha.com
+- [IBPS RRB Clerk Cut Off 2026, Check Office Assistant Previous Year Cut Off Marks - Adda247] (30 Nov 2026 13:30, Adda247) - IBPS RRB Clerk Cut Off 2026, Check Office Assistant Previous Year Cut Off Marks &nbsp;&nbsp; Adda247
+- [Joint CSIR-UGC NET December 2026: NTA opens scribe registration window for PwD, PwBD candidates; check de - The Times of India] (01 Dec 2026 09:59, The Times of India) - Joint CSIR-UGC NET December 2026: NTA opens scribe registration window for PwD, PwBD candidates; check de &nbsp;&nbsp; The Time
 
 ## News search: Eduquity exam
 - [Eduquity Unveils Seven Breakthrough Innovations for Candidates with Disabilities at Tec-Verse 2026 - India Education Diary] (28 Nov 2026 13:30, India Education Diary) - Eduquity Unveils Seven Breakthrough Innovations for Candidates with Disabilities at Tec-Verse 2026 &nbsp;&nbsp; India Education 
@@ -595,9 +564,7 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 
 ## News search: Inspera OR Cirrus OR Surpass assessment
 - [Recon: Ivonescimab surpasses Keytruda in head-to-head trial; FDA extends assessment of experimental Vertex kidney drug - RAPS] (30 Nov 2026 22:25, RAPS) - Recon: Ivonescimab surpasses Keytruda in head-to-head trial; FDA extends assessment of experimental Vertex kidney drug &nbsp;&nbsp; RAPS
-
-## News search: Sify Technologies results exam
-- [Sify Technologies H1 FY2027 Results: Revenue Up 23%, Returns to Profit - Minichart] (28 Nov 2026 11:48, Minichart) - Sify Technologies H1 FY2027 Results: Revenue Up 23%, Returns to Profit &nbsp;&nbsp; Minichart
+- [United Aviate Academy Surpasses 440 Graduates and Operates 75 Cirrus SR20 Aircraft Five Years After Launch - afm.aero] (02 Dec 2026 14:20, afm.aero) - United Aviate Academy Surpasses 440 Graduates and Operates 75 Cirrus SR20 Aircraft Five Years After Launch &nbsp;&nbsp; afm.aero
 
 ## News search: Kerala PSC exam irregularities Crime Branch
 - [Keralam govt. waiting for Crime Branch probe report on recruitment irregularities before revamping PSC: CM - The Hindu] (01 Dec 2026 18:08, The Hindu) - Keralam govt. waiting for Crime Branch probe report on recruitment irregularities before revamping PSC: CM &nbsp;&nbsp; The Hindu
@@ -612,10 +579,11 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [Akwa Ibom targets 279 schools with digital training clinic - Punch Newspapers] (04 Dec 2026 06:14, Punch Newspapers) - Akwa Ibom targets 279 schools with digital training clinic &nbsp;&nbsp; Punch Newspapers
 
 ## News search: MPSC commission of inquiry
-- [Mizo Students Union suspends hunger strike after Mizoram CM assures MPSC reforms - India Today NE] (01 Dec 2026 11:59, India Today NE) - Mizo Students Union suspends hunger strike after Mizoram CM assures MPSC reforms &nbsp;&nbsp; India Today NE
 - [Mizoram moves to overhaul MPSC after recruitment error affects 15 storekeeper posts - India Today NE] (02 Dec 2026 08:23, India Today NE) - Mizoram moves to overhaul MPSC after recruitment error affects 15 storekeeper posts &nbsp;&nbsp; India Today NE
-- [Mizoram students' union suspends hunger strike: Why was it protesting against the MPSC? | Explained - EdexLive] (01 Dec 2026 17:30, EdexLive) - Mizoram students' union suspends hunger strike: Why was it protesting against the MPSC? | Explained &nbsp;&nbsp; EdexLive
 - [Mizoram CM invites student groups to suggest MPSC reforms - EdexLive] (02 Dec 2026 13:30, EdexLive) - Mizoram CM invites student groups to suggest MPSC reforms &nbsp;&nbsp; EdexLive
+
+## News search: Kerala PSC onscreen marking SIT
+- [SIT to register three more cases against Kerala PSC, including over DySP recruitment - Kerala Kaumudi] (05 Dec 2026 00:16, Kerala Kaumudi) - SIT to register three more cases against Kerala PSC, including over DySP recruitment &nbsp;&nbsp; Kerala Kaumudi
 
 ## News search: Pearson Workera ITS acquisition assessment
 - [Is Pearson (LSE:PSON) Strengthening Its AI Skills Credentials After Its Latest Report With AWS? - Kalkine Media] (01 Dec 2026 12:48, Kalkine Media) - Is Pearson (LSE:PSON) Strengthening Its AI Skills Credentials After Its Latest Report With AWS? &nbsp;&nbsp; Kalkine Media
