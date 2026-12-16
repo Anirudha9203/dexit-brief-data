@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-16T15:44:40.833941+05:30",
+ "scraped_at": "2026-12-16T17:26:25.812097+05:30",
  "sources": [
   {
    "name": "ET Education News",
@@ -133,6 +133,21 @@
      "summary": ""
     },
     {
+     "title": "Hyderabad's GRIET becomes deemed-to-be university, plans courses in AI, quantum computing Hyderabad-based GRIET has received Deemed-to-be-University status under the Distinct Category and plans to offer 25 programmes across five schools from 2027–28. Its proposed courses include Generative AI, quant",
+     "url": "https://education.economictimes.indiatimes.com/news/higher-education/hyderabads-griet-becomes-deemed-to-be-university-plans-courses-in-ai-quantum-computing/136788104?utm_source=latest_news&utm_medium=latestNews",
+     "summary": ""
+    },
+    {
+     "title": "Classrooms to Careers: Can Indian Schools Bridge the Gap Between Learning and Work? On January 21, 2027, Hyderabad becomes a meeting point for school leaders at ETEducation’s third education summit. More than 50 speakers and 10 sessions will tackle evolving classroom needs, from artificial intellige",
+     "url": "https://education.economictimes.indiatimes.com/news/classrooms-to-careers-can-indian-schools-bridge-the-gap-between-learning-and-work/136785074?utm_source=latest_news&utm_medium=latestNews",
+     "summary": ""
+    },
+    {
+     "title": "DPU School of Science and Technology appoints Dr Shruti Patil as new Director Dr Shruti Patil has been appointed Professor and Director of the Dr. D. Y. Patil School of Science and Technology, Pune. A Stanford Top 2% Scientist, she brings over 14 years of experience in AI, machine learning and healt",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/dpu-school-of-science-and-technology-appoints-dr-shruti-patil-as-new-director/136787270?utm_source=latest_news&utm_medium=latestNews",
+     "summary": ""
+    },
+    {
      "title": "Delhi CM Shri Schools shine at National Robotics League; Team Argus wins Rs 50,000 Three teams from Delhi's CM Shri Schools reached the National Robotics League 2026 quarter-finals, while Team Argus won the Brand Builder Award and Rs 50,000. The national competition in Mumbai brought together over 4",
      "url": "https://education.economictimes.indiatimes.com/news/industry/delhi-cm-shri-schools-shine-at-national-robotics-league-team-argus-wins-rs-50000/136785602?utm_source=latest_news&utm_medium=latestNews",
      "summary": ""
@@ -210,21 +225,6 @@
     {
      "title": "Stanford Executive Programme: four Indian Stanford GSB alumni on lessons that stayed with them Dr. Sukhdeep Singh, Kunal Kalawatia, Vikas Khattar and Sumeet Mehra reflect on how the programme has influenced their approach to leadership, decision-making and professional relationships.",
      "url": "https://education.economictimes.indiatimes.com/news/industry/stanford-executive-programme-four-indian-stanford-gsb-alumni-on-lessons-that-stayed-with-them/136752638?utm_source=latest_news&utm_medium=latestNews",
-     "summary": ""
-    },
-    {
-     "title": "IIT Madras professor earns fellowship of US National Academy of Inventors IIT Madras Professor Thalappil Pradeep has been elected a Fellow of the US National Academy of Inventors, becoming the third Indian to receive the recognition. His research has advanced nanotechnology and affordable solutions ",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/iit-madras-professor-earns-fellowship-of-us-national-academy-of-inventors/136751901?utm_source=latest_news&utm_medium=latestNews",
-     "summary": ""
-    },
-    {
-     "title": "Queen’s University Belfast appoints Dr Vivek Ranga as Interim Dean of GIFT City campus Queen’s University Belfast has appointed Dr Vivek Ranga as Interim Dean of its GIFT City campus. With over 29 years of higher education experience, he will lead academic development and strengthen partnerships wit",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/queens-university-belfast-appoints-dr-vivek-ranga-as-interim-dean-of-gift-city-campus/136751126?utm_source=latest_news&utm_medium=latestNews",
-     "summary": ""
-    },
-    {
-     "title": "University of Houston integrates AI into design education to boost creativity The University of Houston is integrating AI into design education to strengthen creativity, research and critical thinking. Students are using AI-powered tools to analyse information and streamline research, while faculty ",
-     "url": "https://education.economictimes.indiatimes.com/news/international/university-of-houston-integrates-ai-into-design-education-to-boost-creativity/136750745?utm_source=latest_news&utm_medium=latestNews",
      "summary": ""
     }
    ]
@@ -582,7 +582,12 @@
    "error": null,
    "items": [
     {
-     "title": "Delhi CM Shri Schools shine at National Robotics League; Team Argus wins Rs 50,000 Three teams from Delhi's CM Shri Schools reached the National Robotics League 2026 quarter-finals, while Team Argus won the Brand Builder Award and Rs 50,000. The national competition in Mumbai brought together over 4",
+     "title": "DPU School of Science and Technology appoints Dr Shruti Patil as new Director Dr Shruti Patil has been appointed Professor and Director of the Dr. D. Y. Patil School of Science and Technology, Pune. A Stanford Top 2% Scientist, she brings over 14 years of experience in AI, machine learning and healt",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/dpu-school-of-science-and-technology-appoints-dr-shruti-patil-as-new-director/136787270?utm_source=latest_news&utm_medium=sectionListing",
+     "summary": ""
+    },
+    {
+     "title": "Delhi CM Shri Schools shine at National Robotics League; Team Argus wins Rs 50,000",
      "url": "https://education.economictimes.indiatimes.com/news/industry/delhi-cm-shri-schools-shine-at-national-robotics-league-team-argus-wins-rs-50000/136785602?utm_source=latest_news&utm_medium=sectionListing",
      "summary": ""
     },
@@ -619,11 +624,6 @@
     {
      "title": "Stanford Executive Programme: four Indian Stanford GSB alumni on lessons that stayed with them",
      "url": "https://education.economictimes.indiatimes.com/news/industry/stanford-executive-programme-four-indian-stanford-gsb-alumni-on-lessons-that-stayed-with-them/136752638?utm_source=latest_news&utm_medium=sectionListing",
-     "summary": ""
-    },
-    {
-     "title": "IIT Madras professor earns fellowship of US National Academy of Inventors",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/iit-madras-professor-earns-fellowship-of-us-national-academy-of-inventors/136751901?utm_source=latest_news&utm_medium=sectionListing",
      "summary": ""
     },
     {
@@ -707,6 +707,11 @@
      "summary": ""
     },
     {
+     "title": "IIT Madras professor earns fellowship of US National Academy of Inventors IIT Madras Professor Thalappil Pradeep has been elected a Fellow of the US National Academy of Inventors, becoming the third Indian to receive the recognition. His research has advanced nanotechnology and affordable solutions ",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/iit-madras-professor-earns-fellowship-of-us-national-academy-of-inventors/136751901?utm_source=latest_news&utm_medium=sectionListing",
+     "summary": ""
+    },
+    {
      "title": "Queen’s University Belfast appoints Dr Vivek Ranga as Interim Dean of GIFT City campus Queen’s University Belfast has appointed Dr Vivek Ranga as Interim Dean of its GIFT City campus. With over 29 years of higher education experience, he will lead academic development and strengthen partnerships wit",
      "url": "https://education.economictimes.indiatimes.com/news/industry/queens-university-belfast-appoints-dr-vivek-ranga-as-interim-dean-of-gift-city-campus/136751126?utm_source=latest_news&utm_medium=sectionListing",
      "summary": ""
@@ -754,11 +759,6 @@
     {
      "title": "IIM Indore plans student intake expansion with Rs 500-crore ABHYUDAYA campus project IIM Indore plans to increase PGP and IPM intake, supported by its Rs 500-crore ABHYUDAYA project. The campus expansion will add 15 classrooms and hostel capacity for 870 students by late 2027.",
      "url": "https://education.economictimes.indiatimes.com/news/industry/iim-indore-plans-student-intake-expansion-with-rs-500-crore-abhyudaya-campus-project/136698601?utm_source=latest_news&utm_medium=sectionListing",
-     "summary": ""
-    },
-    {
-     "title": "No more standalone BEd colleges in Bengal from next session: West Bengal Minister West Bengal's amended education law will end standalone BEd colleges from the next session, requiring institutions to adopt a multidisciplinary model or collaborate with degree colleges to offer integrated teacher educ",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/no-more-standalone-bed-colleges-in-bengal-from-next-session-west-bengal-minister/136698258?utm_source=latest_news&utm_medium=sectionListing",
      "summary": ""
     }
    ]
@@ -1224,6 +1224,11 @@
    "error": null,
    "items": [
     {
+     "title": "Road to IIT Delhi: How Lakhan Mahali overcame disability to secure admission to computer science",
+     "url": "https://www.hindustantimes.com/education/success-stories/from-rural-jharkhand-to-iit-delhi-how-lakhan-mahali-overcame-disability-to-secure-admission-to-computer-science-101797420001782.html",
+     "summary": ""
+    },
+    {
      "title": "COMEDK UGET 2027 exam date announced, to be held in May- check notice here",
      "url": "https://www.hindustantimes.com/education/competitive-exams/comedk-uget-2027-exam-date-announced-to-be-held-in-may-check-notice-here-101797412433231.html",
      "summary": ""
@@ -1246,11 +1251,6 @@
     {
      "title": "UBSE Datesheet 2027: Uttarakhand Board Class 10, 12 timetable released, check dates here",
      "url": "https://www.hindustantimes.com/education/board-exams/ubse-datesheet-2027-uttarakhand-board-class-10-12-timetable-released-at-ubse-uk-gov-in-check-dates-here-101797400347789.html",
-     "summary": ""
-    },
-    {
-     "title": "CLAT 2027 Result LIVE: UG, PG scorecard to be out likely soon",
-     "url": "https://www.hindustantimes.com/education/exam-results/clat-2027-result-live-updates-consortium-of-nlus-ug-pg-scorecard-final-answer-key-cutoff-link-consortiumofnlusacin-101797396779741.html",
      "summary": ""
     },
     {
@@ -1301,6 +1301,11 @@
     {
      "title": "CUET PG 2027 Registration Soon: NTA advises candidates to update aadhaar details at Digilocker",
      "url": "https://www.hindustantimes.com/education/competitive-exams/cuet-pg-2027-registration-soon-nta-advises-candidates-to-update-aadhaar-details-at-digilocker-101797316113408.html",
+     "summary": ""
+    },
+    {
+     "title": "CLAT 2027 Result LIVE: UG, PG scorecard to be out likely soon",
+     "url": "https://www.hindustantimes.com/education/exam-results/clat-2027-result-live-updates-consortium-of-nlus-ug-pg-scorecard-final-answer-key-cutoff-link-consortiumofnlusacin-101797396779741.html",
      "summary": ""
     },
     {
@@ -1516,11 +1521,6 @@
     {
      "title": "JEE Failure to ₹9 Crore Funding: IIT Madras student Kuldeep Rathore’s remarkable startup journey",
      "url": "https://www.hindustantimes.com/education/success-stories/jee-advanced-failure-to-9-crore-funding-iit-madras-student-kuldeep-rathore-s-remarkable-startup-journey-101793013338460.html",
-     "summary": ""
-    },
-    {
-     "title": "JEE Advanced aspirants seek increase in number of attempts from 2 to 3",
-     "url": "https://www.hindustantimes.com/cities/mumbai-news/increase-no-of-attempts-for-jee-advanced-from-2-to-3-iit-aspirants-101791917084744.html",
      "summary": ""
     }
    ]
@@ -2161,6 +2161,11 @@
    "error": null,
    "items": [
     {
+     "title": "SC: General TET not mandatory for special educators",
+     "url": "https://inshorts.com/en/news/sc--general-tet-not-mandatory-for-special-educators-1797422055432",
+     "summary": ""
+    },
+    {
      "title": "Voice AI in education must prioritise security over chatbots: Report",
      "url": "https://inshorts.com/en/news/voice-ai-in-education-must-prioritise-security-over-chatbots--report-1797333011474",
      "summary": ""
@@ -2196,11 +2201,6 @@
      "summary": ""
     },
     {
-     "title": "TN refuses JNV land unless schools follow its two-language policy",
-     "url": "https://inshorts.com/en/news/tn-won-t-allot-land-for-jnv-schools-unless-2-language-law-followed-1797315920674",
-     "summary": ""
-    },
-    {
      "title": "Earth's magnetic equator shields planet from space radiation",
      "url": "https://inshorts.com/en/news/earth-s-magnetic-equator-shields-planet-from-space-radiation-1797315447948",
      "summary": ""
@@ -2222,6 +2222,11 @@
      "title": "Live IBPS Clerk Prelims Result 2026 LIVE: Prelims scorecard soon; qualifying criteria, mains exam dates, pattern IBPS will conduct the IBPS Main 2026 examination on December 27 to fill a total of 11,663 CSA posts. Updates on marking scheme, mains exam pattern, steps to download scorecard, other deta",
      "url": "https://news.careers360.com/ibps-clerk-prelims-result-2026-out-live-official-website-link-ibps-in-download-merit-list-vacancy-mains-exam-date-updates",
      "summary": "IBPS will conduct the IBPS Main 2026 examination on December 27 to fill a total of 11,663 CSA posts. Updates on marking scheme, mains exam pattern, steps to download scorecard, other details."
+    },
+    {
+     "title": "Jamia Millia: HC lets BA student detained over attendance shortage sit exam; result to be kept in sealed cover JMI New Delhi’s BA Persian student cites typhoid, cricket tournament as reasons; Delhi HC says denying him the chance can cause ‘irreparable academic loss’",
+     "url": "https://news.careers360.com/jamia-millia-islamia-jmi-university-new-delhi-ba-hons-student-delhi-hc-relief-5th-semester-exam-attendance-shortage-nep-entry-exit",
+     "summary": "JMI New Delhi’s BA Persian student cites typhoid, cricket tournament as reasons; Delhi HC says denying him the chance can cause ‘irreparable academic loss’"
     },
     {
      "title": "Live CLAT 2027 Result LIVE: Consortium to release NLU scorecards at consortiumofnlus.ac.in; check download steps CLAT 2027 scorecard will contain important details required for the admission process, including candidates' marks, overall rank and category rank.",
@@ -2262,11 +2267,6 @@
      "title": "Live CLAT Result Date 2027 LIVE: Consortium of NLUs to declare UG, PG results soon; cutoffs, counselling updates Consortium of NLUs will announce CLAT 2027 results at consortiumofnlus.ac.in soon; Updates on marking scheme, final answer key, cutoffs, top NLUs, counselling process and other details",
      "url": "https://news.careers360.com/clat-2027-result-out-live-consortiumofnlus-ac-in-nlu-ug-pg-results-login-link-law-cutoff-air-1-toppers-rank-percentile-updates",
      "summary": "Consortium of NLUs will announce CLAT 2027 results at consortiumofnlus.ac.in soon; Updates on marking scheme, final answer key, cutoffs, top NLUs, counselling process and other details"
-    },
-    {
-     "title": "UPSSSC PET 2026 final answer key out at upsssc.gov.in; check shift-wise PDF UPSSSC PET 2026 master question paper and shift-wise answer keys are available at upsssc.gov.in.",
-     "url": "https://news.careers360.com/upsssc-pet-2026-final-answer-key-out-at-upssscgovin-check-shift-wise-pdf",
-     "summary": "UPSSSC PET 2026 master question paper and shift-wise answer keys are available at upsssc.gov.in."
     }
    ]
   },
@@ -2276,6 +2276,16 @@
    "status": 200,
    "error": null,
    "items": [
+    {
+     "title": "Maharashtra Schools To Conduct Nipun Assessments For Classes 1–5 From December 22; Pune To Complete Exercise By December 24 16 December 2026, 05:26 PM",
+     "url": "https://www.freepressjournal.in/pune/maharashtra-schools-to-conduct-nipun-assessments-for-classes-15-from-december-22-pune-to-complete-exercise-by-december-24",
+     "summary": ""
+    },
+    {
+     "title": "Maharashtra Drought: SPPU Directs Affiliated Colleges To Revise Academic Calendar, Complete Examinations By April 15, 2027 16 December 2026, 05:20 PM",
+     "url": "https://www.freepressjournal.in/pune/maharashtra-drought-sppu-directs-affiliated-colleges-to-revise-academic-calendar-complete-examinations-by-april-15-2027",
+     "summary": ""
+    },
     {
      "title": "Student Dies At Greater Noida’s Bennett University After Jumping From Hostel’s 7th Floor; Students Vandalise Campus In Protest 16 December 2026, 11:11 AM",
      "url": "https://www.freepressjournal.in/education/up-bennett-university-student-dies-after-jumping-from-7th-floor-videos-show-students-vandalising-campus-in-protest",
@@ -2297,14 +2307,14 @@
      "summary": ""
     },
     {
-     "title": "Thane Municipal Corporation Seeks General Body Approval For ₹5.32 Crore Yellow Sports Uniform Distribution Drive 14 December 2026, 09:58 PM",
+     "title": "Thane Municipal Corporation Seeks General Body Approval For ₹5.32 Crore Yellow Sports Uniform Distribution Drive 14 December 2026, 09:58 PM The Thane Municipal Corporation has proposed spending ₹5.33 crore on dedicated yellow sports... Read More",
      "url": "https://www.freepressjournal.in/mumbai/thane-municipal-corporation-seeks-general-body-approval-for-532-crore-yellow-sports-uniform-distribution-drive",
-     "summary": ""
+     "summary": "The Thane Municipal Corporation has proposed spending ₹5.33 crore on dedicated yellow sports... Read More"
     },
     {
-     "title": "Mumbai School News: FIRs Against 77 Unauthorised Schools But Only 9 Shut Down; BMC To Prepare Student Relocation Plan 14 December 2026, 09:52 PM",
+     "title": "Mumbai School News: FIRs Against 77 Unauthorised Schools But Only 9 Shut Down; BMC To Prepare Student Relocation Plan 14 December 2026, 09:52 PM Mumbai’s crackdown on 164 unauthorised primary schools has exposed enforcement gaps, with only... Read More",
      "url": "https://www.freepressjournal.in/education/mumbai-school-news-firs-against-77-unauthorised-schools-but-only-9-shut-down-bmc-to-prepare-student-relocation-plan",
-     "summary": ""
+     "summary": "Mumbai’s crackdown on 164 unauthorised primary schools has exposed enforcement gaps, with only... Read More"
     },
     {
      "title": "Keralam Court Grants Bail To 7 Students Arrested In Amrita Medical College Ragging Case | Videos 14 December 2026, 05:23 PM The Ernakulam Sessions Court granted bail to seven students arrested in the alleged ragging of a... Read More",
@@ -2365,16 +2375,6 @@
      "title": "Maha Passes Anti-Cheating Bill For Competitive Exams: CM Devendra Fadnavis Announces Faster MPSC Appointments, 2-Year Waiting Lists 10 December 2026, 07:28 PM The Maharashtra Assembly unanimously passed an amendment Bill targeting examination malpractice.... Read More",
      "url": "https://www.freepressjournal.in/pune/maha-passes-anti-cheating-bill-for-competitive-exams-cm-devendra-fadnavis-announces-faster-mpsc-appointments-2-year-waiting-lists",
      "summary": "The Maharashtra Assembly unanimously passed an amendment Bill targeting examination malpractice.... Read More"
-    },
-    {
-     "title": "Union Minister Pralhad Joshi To Attend Banaras Hindu University's 106th Convocation As Chief Guest On December 12 10 December 2026, 06:58 PM Banaras Hindu University will hold its 106th convocation on December 12, conferring degrees on... Read More",
-     "url": "https://www.freepressjournal.in/uttar-pradesh/union-minister-pralhad-joshi-to-attend-banaras-hindu-universitys-106th-convocation-as-chief-guest-on-december-12",
-     "summary": "Banaras Hindu University will hold its 106th convocation on December 12, conferring degrees on... Read More"
-    },
-    {
-     "title": "Teacher Arrested Over Alleged Fake Degree After Serving For 33 Years 10 December 2026, 05:54 PM Rajasthan's Special Operations Group arrested a 61-year-old government school teacher who allegedly... Read More",
-     "url": "https://www.freepressjournal.in/education/teacher-arrested-over-alleged-fake-degree-after-serving-for-33-years",
-     "summary": "Rajasthan's Special Operations Group arrested a 61-year-old government school teacher who allegedly... Read More"
     }
    ]
   },
@@ -2515,6 +2515,11 @@
     {
      "title": "Tender for Notice Inviting Tender (Nit) For Selection Of An Agency For Conduct Of Computer Based Test ( Cbt ) For Jee (Advanced) Examination Joint Entrance Examination (Jee) Office,",
      "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/58929438/c6f7a4c01549f244841457e9f65fa603",
+     "summary": ""
+    },
+    {
+     "title": "Short Dated Tender - Bids Are Invited For Bt Brcs Crpntr Cntrsnk Rs, Hlmt Cbt Fbr Gls Og, Brs Pnt Vrns Ft 20Mm, Jntng Asb F Cp Gr 3.2Mm Thk",
+     "url": "https://www.tenderdetail.com/Indian-Tenders/TenderNotice/59062450/86bffca628b450eb95f4e7d40bf46395",
      "summary": ""
     },
     {
@@ -3180,6 +3185,16 @@
      "summary": "D2CX Foundations by Inc42 is a 6-week program, with recorded masterclasses and live Q&A, for founders launching a D2C brand. Learn from India's top 1% D2C founders and experts through hands-on insights, real case studies and proven execution frameworks, from GTM and brand strategy to marketing, mark"
     },
     {
+     "title": "CoinDCX Elevates COO Mridul Gupta As CEO, Cofounder Sumit Gupta Steps Down",
+     "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/",
+     "summary": ""
+    },
+    {
+     "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+     "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
+     "summary": ""
+    },
+    {
      "title": "Bima Sugam Goes Live, Commences Motor Insurance Transactions In Beta",
      "url": "https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/",
      "summary": ""
@@ -3227,16 +3242,6 @@
     {
      "title": "Kello Nets $3.7 Mn To Build An AI-Powered Recruitment Platform",
      "url": "https://inc42.com/buzz/kello-nets-3-7-mn-to-build-an-ai-powered-recruitment-platform/",
-     "summary": ""
-    },
-    {
-     "title": "PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More",
-     "url": "https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/",
-     "summary": ""
-    },
-    {
-     "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
-     "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
      "summary": ""
     },
     {
@@ -3310,11 +3315,6 @@
     {
      "title": "Is our assessment system fit for the AI age? Why returning to pen and paper is not the answer",
      "url": "https://www.e-assessment.com/news/press-release-news/is-our-assessment-system-fit-for-the-ai-age-why-returning-to-pen-and-paper-is-not-the-answer",
-     "summary": ""
-    },
-    {
-     "title": "AI-Based Marking: Automation to Accountability",
-     "url": "https://www.e-assessment.com/news/sponsor/-ai-based-marking-automation-to-accountability",
      "summary": ""
     },
     {
@@ -3430,6 +3430,16 @@
    "status": 200,
    "error": null,
    "items": [
+    {
+     "title": "Saving Attappadi infants: Keralam to roll out comprehensive development package",
+     "url": "https://thesouthfirst.com/keralam/saving-attappadi-infants-keralam-to-roll-out-comprehensive-development-package/",
+     "summary": ""
+    },
+    {
+     "title": "Green light for ‘Anali’: Kerala HC overturns trial court ban on series inspired by Koodathayi case",
+     "url": "https://thesouthfirst.com/keralam/green-light-for-anali-kerala-hc-overturns-trial-court-ban-on-series-inspired-by-koodathayi-case/",
+     "summary": ""
+    },
     {
      "title": "Madhyamam employees’ panel condemns suspension of two journalists leading protest over 10 months of unpaid salaries",
      "url": "https://thesouthfirst.com/keralam/madhyamam-employees-panel-condemns-suspension-of-two-journalists-leading-protest-over-10-months-of-unpaid-salaries/",
@@ -3571,13 +3581,13 @@
      "summary": ""
     },
     {
-     "title": "Nimisha Priya suffers paralytic episode in Yemen prison, says MLA Chandy Oommen",
-     "url": "https://thesouthfirst.com/keralam/nimisha-priya-suffers-paralytic-episode-in-yemen-prison-says-mla-chandy-oommen/",
+     "title": "Thiruparankundram row: Ex-temple trustee apologises to SC, says lamp was not lit on Deepathoon due to ‘Agama’ concerns",
+     "url": "https://thesouthfirst.com/tamilnadu/thiruparankundram-row-ex-temple-trustee-apologises-to-sc-says-lamp-was-not-lit-on-deepathoon-due-to-agama-concerns/",
      "summary": ""
     },
     {
-     "title": "Kerala HC directs NCAHP to advise public to verify registration credentials before consulting psychologists, counsellors",
-     "url": "https://thesouthfirst.com/news/kerala-hc-directs-ncahp-to-advise-public-to-verify-registration-credentials-before-consulting-psychologists-counsellors/",
+     "title": "Chennai Press Club condemns Congress for preventing Sun TV journalists from entering party HQ",
+     "url": "https://thesouthfirst.com/tamilnadu/chennai-press-club-condemns-congress-for-preventing-sun-tv-journalists-from-entering-party-hq/",
      "summary": ""
     },
     {
@@ -3649,16 +3659,6 @@
      "title": "Karnataka CM Shivakumar reviews recruitment process amid probe into KPSC irregularities",
      "url": "https://thesouthfirst.com/karnataka/karnataka-cm-shivakumar-reviews-recruitment-process-amid-probe-into-kpsc-irregularities/",
      "summary": ""
-    },
-    {
-     "title": "Access, skills and a voice: Why India’s adolescents need safer social media, not a blanket ban",
-     "url": "https://thesouthfirst.com/health/access-skills-and-a-voice-why-indias-adolescents-need-safer-social-media-not-a-blanket-ban/",
-     "summary": ""
-    },
-    {
-     "title": "Thiruparankundram row: SC slams Madurai Collector’s affidavit, says officials appear to have wilfully defied its order",
-     "url": "https://thesouthfirst.com/tamilnadu/thiruparankundram-row-sc-slams-madurai-collectors-affidavit-says-officials-appear-to-have-wilfully-defied-its-order/",
-     "summary": ""
     }
    ]
   },
@@ -3729,28 +3729,28 @@
      "summary": ""
     },
     {
-     "title": "From Avengers: Doomsday To Dune: Part Three: Check Out The Most-Awaited Hollywood Movies And Shows Releasing This Week",
-     "url": "https://www.thehansindia.com/cinema/from-avengers-doomsday-to-dune-part-three-check-out-the-most-awaited-hollywood-movies-and-shows-releasing-this-week-1152229",
+     "title": "Ladakh: Indigenous light utility helicopter completes high-altitude trials above 19,000 feet",
+     "url": "https://www.thehansindia.com/news/national/ladakh-indigenous-light-utility-helicopter-completes-high-altitude-trials-above-19000-feet-1151599",
      "summary": ""
     },
     {
-     "title": "iPhone 18 Vs Galaxy S27: 5 Biggest Changes Coming in 2027",
-     "url": "https://www.thehansindia.com/tech/iphone-18-vs-galaxy-s27-5-biggest-changes-coming-in-2027-1152228",
+     "title": "‘Attack’ on Mamata’s convoy: Trinamool Congress MLAs protest on Assembly premises",
+     "url": "https://www.thehansindia.com/news/national/attack-on-mamatas-convoy-trinamool-congress-mlas-protest-on-assembly-premises-1151598",
      "summary": ""
     },
     {
-     "title": "Ramayana Becomes Highest Grossing Bollywood Film In India",
-     "url": "https://www.thehansindia.com/cinema/ramayana-becomes-highest-grossing-bollywood-film-in-india-1152227",
+     "title": "Bengal: SRFTI students move Calcutta HC against hostel evacuation order",
+     "url": "https://www.thehansindia.com/news/national/bengal-srfti-students-move-calcutta-hc-against-hostel-evacuation-order-1151597",
      "summary": ""
     },
     {
-     "title": "No Birth Record Of CJP Activist Saurav Das In Puducherry, Passport Office Tells Delhi High Court",
-     "url": "https://www.thehansindia.com/news/national/no-birth-record-of-cjp-activist-saurav-das-in-puducherry-passport-office-tells-delhi-high-court-1152226",
+     "title": "Kulti Mine disaster: 21 of 32 toxic gas barrier levels cleared, says ECL",
+     "url": "https://www.thehansindia.com/news/national/kulti-mine-disaster-21-of-32-toxic-gas-barrier-levels-cleared-says-ecl-1151596",
      "summary": ""
     },
     {
-     "title": "Singapore Train Delayed After 63-Year-Old Woman Objects To Young Women's Outfits, Calls Them 'Indecent'",
-     "url": "https://www.thehansindia.com/offbeat/singapore-train-delayed-after-63-year-old-woman-objects-to-young-womens-outfits-calls-them-indecent-1152225",
+     "title": "Tripura seeks fund to offset revenue loss due to Bangladesh turmoil; Rs 500 crore for border villages",
+     "url": "https://www.thehansindia.com/news/national/tripura-seeks-fund-to-offset-revenue-loss-due-to-bangladesh-turmoil-rs-500-crore-for-border-villages-1151595",
      "summary": ""
     }
    ]
@@ -3769,84 +3769,74 @@
    "error": null,
    "items": [
     {
-     "title": "पप्पू यादव को नहीं मिलेगी Z+ सुरक्षा, दिल्ली हाईकोर्ट ने याचिका की खारिज",
-     "url": "https://www.patrika.com/national-news/pappu-yadav-z-plus-security-delhi-high-court-rejects-plea-21227097",
+     "title": "गठबंधन तोड़ने की धमकियों से फर्क नहीं पड़ता, RJD का कांग्रेस को दो टूक जवाब",
+     "url": "https://www.patrika.com/national-news/rjd-tanveer-hussain-reacts-congress-alliance-break-threat-bihar-bjp-rss-21220687",
      "summary": "राष्ट्रीय"
     },
     {
-     "title": "मुंगेर में 5 बेटियों ने मां की अर्थी को दिया कंधा, बिलखते 8 साल के बेटे ने हत्यारे के लिए मांगी फांसी",
-     "url": "https://www.patrika.com/national-news/munger-five-daughters-shoulder-mother-bier-21226878",
+     "title": "पटना में कांग्रेस की विशेष बैठक: राजद से गठबंधन तोड़ने का ऐलान",
+     "url": "https://www.patrika.com/national-news/bihar-congress-breaks-alliance-with-rjd-rajesh-ram-resolution-rahul-gandhi-final-decision-21220458",
      "summary": "राष्ट्रीय"
     },
     {
-     "title": "तलाक की खबरों की अटकलों के बाद अनंत सिंह की बेटी का इंस्टाग्राम अकाउंट हुआ गायब, जानें पूरी बात",
-     "url": "https://www.patrika.com/national-news/shivangi-singh-instagram-account-disappears-anant-singh-daughter-21226736",
+     "title": "कांग्रेस-राजद गठबंधन पर बड़ा अपडेट, अपने नेताओं के साथ बैठक में चर्चा के बाद रणदीप सुरजेवाला का आया बयान",
+     "url": "https://www.patrika.com/national-news/congress-rjd-alliance-randeep-surjewala-bihar-big-updates-21219818",
      "summary": "राष्ट्रीय"
     },
     {
-     "title": "बिहार में नए सियासी समीकरण की तैयारी? अजीत शर्मा से मिले प्रशांत किशोर, कांग्रेस नेता बोले- पार्टी में स्वागत करेंगे",
-     "url": "https://www.patrika.com/national-news/prashant-kishor-meets-congress-leader-ajit-sharma-amid-rjd-rift-bihar-politics-21226181",
+     "title": "जमुई कांड में पांचों आरोपी दोषी करार, कोचिंग से लौट रही नाबालिग से की थी छेड़छाड़, 21 दिसंबर को सजा पर फैसला",
+     "url": "https://www.patrika.com/national-news/jamui-marwa-pahadi-case-five-accused-convicted-21219708",
      "summary": "राष्ट्रीय"
     },
     {
-     "title": "बालाजी ऑफिस के बाहर गोलीबारी पर भड़के FWICE और AICWA",
-     "url": "https://www.patrika.com/entertainment-news/ekta-kapoor-balaji-office-firing-fwice-aicwa-bollywood-security-21227683",
-     "summary": "मनोरंजन"
+     "title": "Train Cancelled Today 16 Dec 2026: 16 दिसंबर को रेलवे ने रद्द कीं हावड़ा-CSMT मुंबई एक्सप्रेस सहित कई ट्रेनें, यहां देखें पूरी लिस्ट",
+     "url": "https://www.patrika.com/national-news/train-cancelled-today-16-dec-2026-status-live-delayed-howrah-csmt-mumbai-express-21220890",
+     "summary": "राष्ट्रीय"
     },
     {
-     "title": "इटावा में अपहरण के बाद मासूम की हत्या, सरसों के खेत में गड्ढा खोदकर दफनाया शव; वजह जानकर आप भी रह जाएंगे हैरान",
-     "url": "https://www.patrika.com/etawah-news/etawah-six-year-old-yash-murder-case-mba-student-arrested-21227568",
-     "summary": "इटावा"
+     "title": "पाकिस्तान के सिंध में सूखे का कहर, थारपारकर से पलायन को मजबूर किसान और पशुपालक, 8 लाख मवेशी भी विस्थापित",
+     "url": "https://www.patrika.com/world-news/pakistan-sindh-drought-tharparkar-farmers-livestock-migration-21221257",
+     "summary": "विदेश"
     },
     {
-     "title": "‘तुम कैटरीना से भी ज्यादा सुंदर हो’, इरफान पठान की पत्नी सफा ने खोला फराह खान का राज, सुनाया किस्सा",
-     "url": "https://www.patrika.com/bollywood-news/farah-khan-compliment-irfan-pathan-wife-safa-baig-said-you-prettier-than-katrina-what-his-reaction-21227412",
-     "summary": "बॉलीवुड"
+     "title": "भारत-ऑस्ट्रेलिया-कनाडा की ACITI टेक्नोलॉजी पार्टनरशिप क्या है? AI और सेमीकंडक्टर में कैसे बढ़ेगा सहयोग",
+     "url": "https://www.patrika.com/world-news/india-australia-canada-aciti-technology-innovation-partnership-21221138",
+     "summary": "विदेश"
     },
     {
-     "title": "किन्नर रोशनी-मुस्कान हत्याकांड में बड़ा खुलासा, जिनकी हत्या पर सबसे ज्यादा जताया दुख, वही निकली कातिल!",
-     "url": "https://www.patrika.com/ghazipur-news/ghazipur-kinnar-roshni-muskan-murder-case-rani-arrested-21227516",
-     "summary": "गाजीपुर"
+     "title": "आखिर कौन बिगाड़ना चाहता है साय की छवि? विधानसभा में बवाल आदिवासी मुख्यमंत्री विष्णुदेव साय को टारगेट करने की कोशिश तो नहीं?",
+     "url": "https://www.patrika.com/news-update-channel2/who-exactly-wants-to-tarnish-sais-image-could-the-uproar-in-the-legislative-assembly-21221272",
+     "summary": "newsupdate"
     },
     {
-     "title": "मुंबई इंडियंस ने सच में हिला दी दुनिया! IPL 2027 ऑक्शन में सबसे बड़ी बोली लगाकर रचा इतिहास",
-     "url": "https://www.patrika.com/cricket-news/matheesha-pathirana-most-expensive-player-in-ipl-history-mi-28-crore-2027-auction-21227620",
+     "title": "IND vs SL: मोहम्मद सिराज दूसरा वनडे खेलेंगे या नहीं? गेंदबाजी कोच ने दिया संकेत",
+     "url": "https://www.patrika.com/cricket-news/ind-vs-sl-2nd-odi-morne-morkel-hints-mohammed-siraj-return-playing-11-21221227",
      "summary": "क्रिकेट"
     },
     {
-     "title": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार",
-     "url": "https://www.patrika.com/live-blog/cricket-news/ind-vs-sl-2nd-odi-live-score-update-bengaluru-m-chinnaswamy-stadium-shubman-gill-rohit-sharma-virat-kohli-21225496",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
-    },
-    {
-     "title": "IPL 2027 Auction Live Updates: मथीशा पथिराना 28 करोड़ में बिके और बने आईपीएल इतिहास के सबसे महंगे खिलाड़ी, राजस्थान के उदय सहारन को LSG ने 6.40 करोड़ में खरीदा",
+     "title": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े",
      "url": "https://www.patrika.com/live-blog/cricket-news/ipl-2027-auction-live-updates-goa-mini-auction-players-list-sold-unsold-team-purse-squads-21218645",
-     "summary": "IPL 2027 Auction Live Updates: मथीशा पथिराना 28 करोड़ में बिके और बने आईपीएल इतिहास के सबसे महंगे खिलाड़ी, राजस्थान के उदय सहारन को LSG ने 6.40 करोड़ में खरीदा"
+     "summary": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े"
     },
     {
-     "title": "1 आखिरी बार मिलने की बात कहकर प्रेमिका ने बुलाया, गन्ने के खेत में मिला युवक का शव, पिता ने लगाए गंभीर आरोप",
-     "url": "https://www.patrika.com/shahjahanpur-news/shahjahanpur-lover-death-girlfriend-father-allegations-21225623",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
+     "title": "2 उदयपुर में सीकर के युवक की दोस्त ने ही की हत्या, जान लेने से पहले दोनों ने पी थी शराब",
+     "url": "https://www.patrika.com/udaipur-news/udaipur-crime-news-youth-stabs-friend-to-death-after-liquor-party-in-thana-village-21219122",
+     "summary": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े"
     },
     {
-     "title": "2 वाशिम से पुणे जा रही स्लीपर बस में महिला से दरिंदगी, जान से मारने की धमकी देकर किया दुष्कर्म",
-     "url": "https://www.patrika.com/mumbai-news/women-passenger-assault-in-sleeper-bus-washim-pune-journey-maharashtra-21225365",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
+     "title": "3 मां ने बांधी राखी, बेटों ने कहा मामा… लॉरेंस बिश्नोई का यह करीबी जेल से कैसे चलाता था गैंग का नेटवर्क?",
+     "url": "https://www.patrika.com/national-news/lawrence-bishnoi-vakil-mama-deepak-khatri-jail-gang-network-extortion-case-21210382",
+     "summary": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े"
     },
     {
-     "title": "3 दवा कारोबारी हत्याकांड में नया मोड़: बहू शालू बोलीं- ससुर को पिता मानती थी, सास के आरोप बेबुनियाद",
-     "url": "https://www.patrika.com/kanpur-news/viniet-minocha-murder-case-bahu-shalu-21225011",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
+     "title": "4 युवक के साथ घर में जाते दिखी सुचेता, शाम को मां पहुंची तो मिला शव",
+     "url": "https://www.patrika.com/shivpuri-news/nursing-officer-sucheta-bhagat-murder-case-cctv-footage-21220927",
+     "summary": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े"
     },
     {
-     "title": "4 BIG BREAKING: छत्तीसगढ़ के नए DGP प्रदीप गुप्ता! विधानसभा घटना के बाद पुलिस महकमे में हलचल",
-     "url": "https://www.patrika.com/raipur-news/chhattisgarh-new-dgp-pradeep-gupta-ips-21227500",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
-    },
-    {
-     "title": "5 मीनू राज पर हमले के मामले में मेडिकल रिपोर्ट की मांग को लेकर धरना, दी चेतावनी",
-     "url": "https://www.patrika.com/alwar-news/prajapati-community-stages-protest-outside-chc-bibirani-over-delayed-medical-report-in-meenu-raj-attack-case-21222599",
-     "summary": "IND vs SL 2nd ODI Live Update: रोहित-शुभमन ने टीम इंडिया को दी धमाकेदार शुरुआत, बिना कोई नुकसान स्कोर 50 के पार"
+     "title": "5 भारत के इतिहास में पहली बार किसी विधानसभा के अंदर घुस गए प्रदर्शनकारी, छत्तीसगढ़ असेंबली में सीएम चैंबर भी तोड़ा, ऐसे मामले में क्या है कानून",
+     "url": "https://www.patrika.com/national-news/chhattisgarh-assembly-protest-security-breach-law-action-21220353",
+     "summary": "IPL 2027 Auction Live Updates: ऑक्शन से फ्रेजर-मैकगर्क समेत चार खिलाड़ी बाहर; मयंक, गुरबाज और कॉनवे जुड़े"
     },
     {
      "title": "Jindoli Valley : इतिहास की अनूठी विरासत, क्या आपने देखी है 52 मोड़ वाली जिंदोली घाटी?",
@@ -4045,6 +4035,11 @@
      "summary": ""
     },
     {
+     "title": "A School should be a Place where Children feel they Belong",
+     "url": "https://digitallearning.eletsonline.com/2026/12/a-school-should-be-a-place-where-children-feel-they-belong/",
+     "summary": ""
+    },
+    {
      "title": "Building on a legacy of excellence, shaping education for India’s future",
      "url": "https://digitallearning.eletsonline.com/2026/12/building-on-a-legacy-of-excellence-shaping-education-for-indias-future/",
      "summary": ""
@@ -4087,11 +4082,6 @@
     {
      "title": "Building Future-Ready Learners Through Excellence, Innovation and Values",
      "url": "https://digitallearning.eletsonline.com/2026/12/building-future-ready-learners-through-excellence-innovation-and-values/",
-     "summary": ""
-    },
-    {
-     "title": "Maharashtra Higher Education Summit 2026 Concludes with a Vision for Global Academic Excellence",
-     "url": "https://digitallearning.eletsonline.com/2026/12/maharashtra-higher-education-summit-2026-concludes-with-a-vision-for-global-academic-excellence/",
      "summary": ""
     },
     {
@@ -4463,6 +4453,13 @@
    "error": null,
    "items": [
     {
+     "title": "From rural Jharkhand to IIT Delhi: How Lakhan Mahali overcame disability to secure admission to computer science",
+     "url": "https://www.hindustantimes.com/education/success-stories/from-rural-jharkhand-to-iit-delhi-how-lakhan-mahali-overcame-disability-to-secure-admission-to-computer-science-101797420001782.html",
+     "summary": "Lakhan Mahali, from a low-income family in Jharkhand, won admission to IIT Delhi in 2025 despite a condition that makes extended writing painful.",
+     "date": "16 Dec 2026 16:53",
+     "publisher": ""
+    },
+    {
      "title": "COMEDK UGET 2027 exam date announced, to be held in May- check notice here",
      "url": "https://www.hindustantimes.com/education/competitive-exams/comedk-uget-2027-exam-date-announced-to-be-held-in-may-check-notice-here-101797412433231.html",
      "summary": "COMEDK will conduct its computer-based UGET 2027 exam on May 8 across India. The test will have 180 questions across Physics, Chemistry and Mathematics.&nbsp;",
@@ -4657,27 +4654,6 @@
      "summary": "Kerala HC allows publication of Mayilpeeli exam results, distribution of scholarships",
      "date": "15 Dec 2026 01:04",
      "publisher": ""
-    },
-    {
-     "title": "Against All Odds: How Vinay LJ overcame spinal cord injury to build his career at SanDisk- know his journey",
-     "url": "https://www.hindustantimes.com/education/success-stories/against-all-odds-how-vinay-lj-overcame-spinal-cord-injury-to-build-his-career-at-sandisk-know-his-journey-101797246778443.html",
-     "summary": "Vinay LJ persisted with his studies, secured an internship at SanDisk in 2025 and became a full-time Associate Data Engineer, helping support his family.",
-     "date": "14 Dec 2026 16:54",
-     "publisher": ""
-    },
-    {
-     "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
-     "url": "https://www.hindustantimes.com/education/news/despite-trump-s-move-law-schools-predict-american-bar-association-will-keep-accrediting-101797246325089.html",
-     "summary": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
-     "date": "14 Dec 2026 16:35",
-     "publisher": ""
-    },
-    {
-     "title": "GUJCET 2027: Registration date for Gujarat CET announced, check notice on gseb.org",
-     "url": "https://www.hindustantimes.com/education/competitive-exams/gujcet-2027-registration-date-for-gujarat-cet-announced-check-notice-on-gseborg-101797245014671.html",
-     "summary": "GUJCET 2027 registration date has been announced. The registration process for Gujarat CET will begin this week onwards.&nbsp;",
-     "date": "14 Dec 2026 16:16",
-     "publisher": ""
     }
    ]
   },
@@ -4687,6 +4663,69 @@
    "status": 200,
    "error": null,
    "items": [
+    {
+     "title": "Eastern Railway Apprentice recruitment 2026: Notification released for 3,304 posts; registration begins on this date",
+     "url": "https://timesofindia.indiatimes.com/education/news/eastern-railway-apprentice-recruitment-2026-notification-released-for-3304-posts-registration-begins-on-this-date/articleshow/136787207.cms",
+     "summary": "Eastern Railway will recruit 3,304 apprentices, with online applications opening December 22, 2026, and closing January 21, 2027. Applicants must have passed Class 10 with 50% marks and hold an NCVT or SCVT National Trade Certificate. Candidates must",
+     "date": "2026-12-16T17:17:10+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Supreme Court rules TET not mandatory for special educator recruitment across states, RCI-qualified candidates get major relief",
+     "url": "https://timesofindia.indiatimes.com/education/news/supreme-court-rules-tet-not-mandatory-for-special-educator-recruitment-across-states-rci-qualified-candidates-get-major-relief/articleshow/136788081.cms",
+     "summary": "The Supreme Court has ruled that general TET qualification is not compulsory for appointing special educators holding recognised Rehabilitation Council of India (RCI) qualifications and valid registration. The verdict applies across all States and Un",
+     "date": "2026-12-16T16:38:26+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Two school students from Kargil win national energy conservation awards, bringing recognition to Ladakh's young artistic talent at New Delhi's National Painting Competition 2026",
+     "url": "https://timesofindia.indiatimes.com/education/news/two-school-students-from-kargil-win-national-energy-conservation-awards-bringing-recognition-to-ladakhs-young-artistic-talent-at-new-delhis-national-painting-competition-2026/articleshow/136785368.cms",
+     "summary": "Two students from Kargil, Ladakh, have earned national recognition at the National Painting Competition on Energy Conservation 2026. Sakina Kousar, a Class VI student, and Arif Hussain Ibrahimi, a Class X student, received Appreciation Prizes in thei",
+     "date": "2026-12-16T16:29:21+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "PM Scholarship Scheme 2027: Check eligibility, scholarship amount, courses covered, documents required and how to apply online",
+     "url": "https://timesofindia.indiatimes.com/education/news/pm-scholarship-scheme-2027-check-eligibility-scholarship-amount-courses-covered-documents-required-and-how-to-apply-online/articleshow/136787206.cms",
+     "summary": "The Prime Minister’s Scholarship Scheme 2027 offers financial assistance to the dependent children and widows of eligible ex-servicemen and former Coast Guard personnel pursuing professional education. Eligible boys receive Rs 30,000 annually, while ",
+     "date": "2026-12-16T16:17:16+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "UBSE date sheet 2027: Uttarakhand Class 10, 12 time table released; check complete exam schedule here",
+     "url": "https://timesofindia.indiatimes.com/education/news/ubse-date-sheet-2027-uttarakhand-class-10-12-time-table-released-check-complete-exam-schedule-here/articleshow/136786352.cms",
+     "summary": "UBSE has released the 2027 Class 10 and Class 12 examination timetable, with papers beginning February 22. Class 10 exams will end March 17, while Class 12 papers continue through March 18, in one shift. Examinations run from 10 am to 1 pm, following",
+     "date": "2026-12-16T16:06:55+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "GATE 2027 Robotics and Automation sample paper released at gate2027.iitm.ac.in: Check topics covered, exam pattern and download steps",
+     "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-robotics-and-automation-sample-paper-released-at-gate2027-iitm-ac-in-check-topics-covered-exam-pattern-and-download-steps/articleshow/136786379.cms",
+     "summary": "IIT Madras has released the GATE 2027 Robotics and Automation (RA) sample question paper on its official website, gate2027.iitm.ac.in. The PDF familiarises aspirants with the examination structure, marking scheme, question formats and subject coverag",
+     "date": "2026-12-16T15:57:12+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "WOFA 2026 in Visakhapatnam: 5,000 delegates from 30 countries to discuss AI, data protection and global finance",
+     "url": "https://timesofindia.indiatimes.com/education/news/wofa-2026-in-visakhapatnam-5000-delegates-from-30-countries-to-discuss-ai-data-protection-and-global-finance/articleshow/136786120.cms",
+     "summary": "Visakhapatnam is hosting the World Forum of Accountants (WOFA) 2026, bringing together over 5,000 delegates from 30 countries to discuss the future of the accountancy profession. Organised by ICAI, the three-day event will feature sessions led by SAR",
+     "date": "2026-12-16T15:46:00+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Assam CEE 2027 registration begins January 22, exam on April 25; check complete schedule",
+     "url": "https://timesofindia.indiatimes.com/education/news/assam-cee-2027-registration-begins-january-22-exam-on-april-25-check-complete-schedule/articleshow/136785916.cms",
+     "summary": "ASTU announced the Assam CEE 2027 schedule for first-semester BTech admissions at engineering colleges across the state. Online applications will open January 22 and close February 12, 2027, through the university website. Candidates will take the ex",
+     "date": "2026-12-16T15:41:35+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Mumbai University introduces automated question paper generation system, papers to be prepared just 30 minutes before QPDES upload",
+     "url": "https://timesofindia.indiatimes.com/education/news/mumbai-university-introduces-automated-question-paper-generation-system-papers-to-be-prepared-just-30-minutes-before-qpdes-upload/articleshow/136785475.cms",
+     "summary": "The University of Mumbai has introduced an automated system to generate descriptive examination question papers randomly from an approved question bank. Under the new mechanism, papers will be prepared just 30 minutes before their upload to QPDES. Th",
+     "date": "2026-12-16T15:39:31+05:30",
+     "publisher": ""
+    },
     {
      "title": "CAT 2026 final answer key to be released soon at iimcat.ac.in; result likely in January",
      "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-final-answer-key-to-be-released-soon-at-iimcat-ac-in-result-likely-in-january/articleshow/136785348.cms",
@@ -4763,69 +4802,6 @@
      "summary": "Three teams from Delhi government's CM Shri Schools reached the quarter-finals of the National Robotics League Finals 2026, held at VJTI in Mumbai on December 12 and 13. Team 298, Argus, won the Brand Builder Award and received Rs 50,000. The nationa",
      "date": "2026-12-16T11:55:39+05:30",
      "publisher": ""
-    },
-    {
-     "title": "CUET PG 2027: NTA issues five important instructions, check Aadhaar and DigiLocker requirements",
-     "url": "https://timesofindia.indiatimes.com/education/news/cuet-pg-2027-nta-issues-five-important-instructions-check-aadhaar-and-digilocker-requirements/articleshow/136779507.cms",
-     "summary": "CUET PG 2027: The National Testing Agency has issued a document-related advisory for CUET PG 2027 aspirants, asking candidates to update their identity details before registration. Applicants have been advised to complete DigiLocker Re-KYC, use their",
-     "date": "2026-12-16T11:38:41+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "IBPS SO Mains Result 2026 out for CRP SPL-XVI, scorecard available until December 22",
-     "url": "https://timesofindia.indiatimes.com/education/news/ibps-specialist-officer-scorecard-2026-released-check-crp-spl-xvi-mains-scores-online/articleshow/136779035.cms",
-     "summary": "IBPS has activated the score display facility for the Specialist Officer Online Main Examination under CRP SPL-XVI. Candidates can check their scores from December 15 to December 22, 2026, through the official IBPS website. The latest notice concerns",
-     "date": "2026-12-16T11:29:45+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "UPPSC tells Allahabad High Court reserved-category candidates can migrate to unreserved category only after Mains and interview: Check details here",
-     "url": "https://timesofindia.indiatimes.com/education/news/uppsc-tells-allahabad-high-court-reserved-category-candidates-can-migrate-to-unreserved-category-only-after-mains-and-interview-check-details-here/articleshow/136779189.cms",
-     "summary": "The UPPSC has informed the Allahabad High Court that reserved-category candidates should be considered for migration to the unreserved category only after the Mains examination and interview marks are combined to prepare the final merit list. The sub",
-     "date": "2026-12-16T11:29:28+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "GUJCET registration 2027 begins; GSEB activates application link for engineering and pharmacy aspirants: Check direct link to download here",
-     "url": "https://timesofindia.indiatimes.com/education/news/gujcet-registration-2027-begins-gseb-activates-application-link-for-engineering-and-pharmacy-aspirants-check-direct-link-to-download-here/articleshow/136777963.cms",
-     "summary": "The GSEB has opened the GUJCET 2027 registration window, allowing candidates to apply for undergraduate engineering and pharmacy admissions in Gujarat. Applicants can submit their forms online at gujcet.gseb.org until December 30 by paying a fee of R",
-     "date": "2026-12-16T11:25:15+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "JKBOSE Class 10 Winter Zone Result 2026 declared at jkbose.jk.gov.in: How to search 10th class result by name or roll number",
-     "url": "https://timesofindia.indiatimes.com/education/news/jkbose-class-10-winter-zone-result-2026-declared-at-jkbose-jk-gov-in-how-to-search-10th-class-result-by-name-or-roll-number/articleshow/136778657.cms",
-     "summary": "JKBOSE Class 10 Result 2026: JKBOSE has declared the Class 10 Winter Zone Annual Regular Result 2026 on December 15. A total of 84,358 students qualified out of 97,631 candidates, recording an overall pass percentage of 86.40%. Girls outperformed boy",
-     "date": "2026-12-16T11:04:37+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "Australia changes skilled PR visa rules from December 16: What Indian graduates need to know about new assessment and invitation rules",
-     "url": "https://timesofindia.indiatimes.com/education/news/australia-changes-skilled-pr-visa-rules-from-december-16-what-indian-graduates-need-to-know-about-new-assessment-and-invitation-rules/articleshow/136777887.cms",
-     "summary": "Australia has introduced the first stage of its skilled migration reforms, bringing new eligibility and skills assessment requirements into effect from December 16, 2026. The changes affect Subclass 189, 190 and 491 visa applicants, including Indian ",
-     "date": "2026-12-16T10:19:13+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "US publishes premium processing overhaul rule: How delayed clock starts &amp; biometrics rules could affect Indian OPT and H-1B applicants",
-     "url": "https://timesofindia.indiatimes.com/education/news/us-publishes-premium-processing-overhaul-rule-how-delayed-clock-starts-biometrics-rules-could-affect-indian-opt-and-h-1b-applicants/articleshow/136777658.cms",
-     "summary": "The US Department of Homeland Security has proposed changes to premium processing timelines, potentially affecting Indian students applying for OPT, STEM OPT and H-1B visas. Under the proposal, USCIS would start the processing clock only after receiv",
-     "date": "2026-12-16T10:02:02+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "UK Board datesheet 2027: UBSE releases tentative Class 10, 12 exam schedule; check subject-wise timetable",
-     "url": "https://timesofindia.indiatimes.com/education/news/uk-board-datesheet-2027-ubse-releases-tentative-class-10-12-exam-schedule-check-subject-wise-timetable/articleshow/136777057.cms",
-     "summary": "The Uttarakhand Board of School Education (UBSE) has released the tentative date sheet for Class 10 and Class 12 board examinations 2027. As per the proposed schedule, examinations will begin on February 22 and conclude on March 18, 2027. Students ca",
-     "date": "2026-12-16T09:28:02+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "PSEB Class 10 Mercy Chance Result 2026 declared at pseb.ac.in, September examination details and direct link here",
-     "url": "https://timesofindia.indiatimes.com/education/news/pseb-class-10-mercy-chance-result-2026-declared-at-pseb-ac-in-september-examination-details-and-direct-link-here/articleshow/136777050.cms",
-     "summary": "PSEB Class 10 Mercy Chance Result 2026: The Punjab School Education Board has declared the Class 10 Mercy Chance Examination Result 2026 on December 15. The examination was conducted in September 2026, with the date sheet issued on August 24. Candida",
-     "date": "2026-12-16T09:27:44+05:30",
-     "publisher": ""
     }
    ]
   },
@@ -4835,6 +4811,20 @@
    "status": 200,
    "error": null,
    "items": [
+    {
+     "title": "Selected, later suspected",
+     "url": "https://www.thehindu.com/newsletter/thedge/selected-later-suspected/article71821300.ece",
+     "summary": "",
+     "date": "16 Dec 2026 17:07",
+     "publisher": ""
+    },
+    {
+     "title": "Four-Year Undergraduate Programme: Vision vs Reality",
+     "url": "https://www.thehindu.com/videos/webinars/four-year-undergraduate-programme-vision-vs-reality/article71822107.ece",
+     "summary": "The reduced hours of core disciplines, the high importance of SEC and VAC courses, lack of infrastructure and the lack of training in research often leave students unprepared for the fourth year. Experts call for experimenting with formative assessme",
+     "date": "16 Dec 2026 16:35",
+     "publisher": ""
+    },
     {
      "title": "What we know so far about the IIT-Accenture campus recruitment row",
      "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
@@ -5240,20 +5230,6 @@
      "summary": "Draft policy aims to effect this without prejudice to academic duties or conflict of interest",
      "date": "04 Dec 2026 16:48",
      "publisher": ""
-    },
-    {
-     "title": "Should India replace its 5-year law degree with a 4-year programme?",
-     "url": "https://www.thehindu.com/education/should-india-replace-its-5-year-law-degree-with-a-4-year-programme/article71715848.ece",
-     "summary": "Private law schools and self-financed NLUs turned the five-year structure into a high-fee revenue model, charging five years of steep tuition and residential fees, milching money from middle- and lower-income students, and forcing them to opt for hig",
-     "date": "04 Dec 2026 14:48",
-     "publisher": ""
-    },
-    {
-     "title": "Why legal education must teach students how to explain law to common people",
-     "url": "https://www.thehindu.com/education/why-legal-education-must-teach-students-how-to-explain-law-to-common-people/article71720226.ece",
-     "summary": "Law is one area where speech and writing can directly translate into action; words do not simply describe but simultaneously create reality.",
-     "date": "04 Dec 2026 10:54",
-     "publisher": ""
     }
    ]
   },
@@ -5269,13 +5245,6 @@
      "summary": "NEET UG 2027 online or offline? NTA's big update in Supreme Court &nbsp;&nbsp; The Economic Times",
      "date": "15 Dec 2026 11:01",
      "publisher": "The Economic Times"
-    },
-    {
-     "title": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon - Jagran Josh",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0JKX0JBRVBCMWQxa3otRG4yY2VwVEZRaTZxN2xlNF96QVV0aVNaZ0FqVTlUUnBuUTZwQjhoeDkzc0pUVVdFSW5paVdvUTIwSng1Y09SS3VydWUwTllLaE5DemZlaG42Ml9jOEthRzNvaHBrRE00SzRPQzFRcW5tRTJ1OXNwMXh2MHgyampfSUZOTUtMS3ZoMk1GZ2hjNjlOZE82ZWdheU81V3Z5cGVtMVBGWnFBenlkSEs0TTFHaWdKTEplYlZZZDJLLV9ScUR0SWEzWTlvSU1xemx0RVotTWtjRdIB6gFBVV95cUxPQUg4QTVmMnpOWUR5TlZfZE9tLW1pUGU5Y2x6a003dGZLUmdILWQ3RmVTX2JuV3hseFpFblNZbEpPcUhfQW95N3JoN1pmOE9EU1gzLXFFMTViX3pnZzFaM3daMWhGcy1NaXQ1VFZ2MFg5dkJ3WDBoX1hpcmNBZWFDNjBGblZmMDItVDRTeTZmS1V2b3NGMGpfYktYU2xkQ1NkTVFobnRIRGhxLTllcjlITG1nQk5kREVGYjRDSWNnNlZCR3g0VGlqMmYzb0MxWUUzY010ZW1kRThWeGNqT2VhbE5McE1FTldqSUE?oc=5",
-     "summary": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon &nbsp;&nbsp; Jagran Josh",
-     "date": "15 Dec 2026 09:59",
-     "publisher": "Jagran Josh"
     }
    ]
   },
@@ -5294,7 +5263,7 @@
    "items": [
     {
      "title": "He digitised India's voter rolls. Now, Sarthak Sidhant built a free school search site - India Today",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMVZqLXNMRmJGS3B3UTNCT3lCZDBpVGpzWmFHQTZMWEZScUR5d3RRY1BqWDNxZHRES25JZnFha3dNTzJsUXRoR2dBQmdfWXZTN1ZzU1BvVE5mZEVCdE0wTTMwUkZqY192Qy1ybm8yVnJIQXhLdklqZmlic3JnV0tyUHg4V0k2T294R0pObVl5YXhKXzhTb0x5YnJ4emQ0cEJqc05QRkYxS3RKbUEtU0ZjZWtiNDlSMjRJTXVFZlJvLVR4MjJEWXEwWmYxUVN2bFN4UF9mVnBDNktwMEVoRlgxTUdnaW1VZy1Ya3FETUphUlhUTXlX0gH6AUFVX3lxTE5HeXNSU2Y0TktNU2std2U0QTF6MDZPWGRvM3JSYUFMV1F1WDhWQkJSM2kzRTN0WkdQSmVsMzFCYWVFT1hDb0pwNDJBMWVqaU1nZDYxRnRqRHFrMzRCc0NQMm9sNEVIRkRxZGRoZEMycjBoc1R6RnhIaV85eThxYTRIX3BHS2QxRF9tVkhla1dpeEx4R0JFMWRvOThTTEY1SmFSaFFJSDRHcUFPbF9wN1FqRHllWnplbVFPd0VQX2xQQWdmT1BudzRrXzlvSXdiQ2VNNUpEb1hLeXVWYzRrV3RwRTAzYlNQdXF0VnpveC1WTFZLSHYxTjBTOFE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOR3lzUlNmNE5LTVNrLXdlNEExejA2T1hkbzNyUmFBTFdRdVg4VkJCUjNpM0UzdFpHUEplbDMxQmFlRU9YQ29KcDQyQTFlamlNZ2Q2MUZ0akRxazM0QnNDUDJvbDRFSEZEcWRkaGRDMnIwaHNUekZ4SGlfOXk4cWE0SF9wR0tkMURfbVZIZWtXaXhMeEdCRTFkbzk4U0xGNUphUmhRSUg0R3FBT2xfcDdRakR5ZVp6ZW1RT3dFUF9sUEFnZk9Qbnc0a185b0l3YkNlTTVKRG9YS3l1VmM0a1d0cEUwM2JTUHVxdFZ6b3gtVkxWS0h2MU4wUzhR0gH6AUFVX3lxTE5HeXNSU2Y0TktNU2std2U0QTF6MDZPWGRvM3JSYUFMV1F1WDhWQkJSM2kzRTN0WkdQSmVsMzFCYWVFT1hDb0pwNDJBMWVqaU1nZDYxRnRqRHFrMzRCc0NQMm9sNEVIRkRxZGRoZEMycjBoc1R6RnhIaV85eThxYTRIX3BHS2QxRF9tVkhla1dpeEx4R0JFMWRvOThTTEY1SmFSaFFJSDRHcUFPbF9wN1FqRHllWnplbVFPd0VQX2xQQWdmT1BudzRrXzlvSXdiQ2VNNUpEb1hLeXVWYzRrV3RwRTAzYlNQdXF0VnpveC1WTFZLSHYxTjBTOFE?oc=5",
      "summary": "He digitised India's voter rolls. Now, Sarthak Sidhant built a free school search site &nbsp;&nbsp; India Today",
      "date": "16 Dec 2026 14:56",
      "publisher": "India Today"
@@ -5304,66 +5273,9 @@
   {
    "name": "News search: digital evaluation answer sheets university India",
    "url": "https://news.google.com/rss/search?q=digital%20evaluation%20answer%20sheets%20university%20India%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en",
-   "status": 200,
+   "status": 429,
    "error": null,
-   "items": [
-    {
-     "title": "Looking Back At 2026: Two Board Exams And A Digital Shift In Evaluation System - NDTV",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0pFaGZnSFJRNTFPcFhTd2drWmRGdlhwcVo0NHZYMUhDS3FHSzJnUG1LaGoyNTA2QTFKLVNKcE1nVHI4M0JlMlZoczZ6MjhocjVpS1dheklsY2Nza2RDaWxvRlV4V1JacUN6MGk4VUtDcjFGNzdZLXZSUl8teFJTZXNnWEJGVjZORjhndnAzdmtwNU9saEotdTV5VWJPb3pGNzlNUEVPNnNZOWcxdkc3bExHSktLOFQ00gHAAUFVX3lxTE44d1YtTXVLMWhyVllEc1ZqNE5nOTJ1OGxuYlRwTFJhVkIzUm9pSEpXT0xVS0U5OS1XNDJwR19icGFKYjk1MW1aMENXX2xmS2pYZHg5V3ZqdnZ3WkVqRVZoZEtXeW9uS2J1eEx6dUtheEN4bUM5Mk91YkJKQmVQU1RrRWdLdkJBYUNBMEY4Rm1YVHNpUFlGdER5ZURYNko4SEpTSkg1RWE1QjFGZW9xdTZKM2VVMmhneE0wOHF3eTJrSQ?oc=5",
-     "summary": "Looking Back At 2026: Two Board Exams And A Digital Shift In Evaluation System &nbsp;&nbsp; NDTV",
-     "date": "09 Dec 2026 16:38",
-     "publisher": "NDTV"
-    },
-    {
-     "title": "Answer sheets of CSJMU BAMS ’24-‘25 batch in for recheck - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVBNZHNDODdxNzVwV1Frd3FOTElrTVg2d0pqMXdyZlA2X2g1STdqV2JmZTN6czZTd0U3SzNhMUhNQXRKN0h6cEN5OEZ6b013MGRuM1FuQml0cnk1N0o1LWhKTkpNN2taZjIyMDJ1VF9YNVVwV252RURRWTBaN09zSDZCWWl0LUYzbUUxdkRLN280QU5sczd1TlJNNmJIelJ6S1cxYWtXT2ctVVp5cDZtNUdwU01QNTBOdk14WUtxdnZZdjdPZ0FB0gHMAUFVX3lxTE9UcWJxYy01bHlIbkd0ZC1vQXp0b1ExSWZWZUlOaGZDM2dXal9OWVFIVngtN1c0TDFhZWExNWVNYUJ4c29obkg1TjQ0by1FS0JIX3h2YlhXV1VENzl5M1dqZnlJeVRRN0hMcjFHZFk1THRvdF93ZHNLMGNVSGNqcnVyR0hHSTJ4MXlZcnpydE1ZR1RMLV9HNk80MEp3T2g2X1pfTXpCOEtoUGlEc043UWxpTTRJdWlxejVPYWFiUC1HYnRuek02aW84ejRXRA?oc=5",
-     "summary": "Answer sheets of CSJMU BAMS ’24-‘25 batch in for recheck &nbsp;&nbsp; The Times of India",
-     "date": "16 Dec 2026 03:20",
-     "publisher": "The Times of India"
-    },
-    {
-     "title": "​CSJMU Launches Trial to Evaluate Two Lakh Answer Sheets Using AI After Teachers - The 420.in",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmxiQldwdzBsTmhpbk9jemFCclRzTkhjREhwVVdDdWswWWZRRHhsRzBlNDl5M24zRTU3VGNmQjQ0YllqS2ZXRGd1UnNsTnJhb2I4eTFpemhDSnFTYnp0OFJKakRWN0UzNld6UHAxaDZRT3FNb3VfalNwS2Z1NFZIcVh4Z3Nwbkhsck5nNE1LVUJaNHRPZXh1UnlDUlM0ek0?oc=5",
-     "summary": "​CSJMU Launches Trial to Evaluate Two Lakh Answer Sheets Using AI After Teachers &nbsp;&nbsp; The 420.in",
-     "date": "15 Dec 2026 17:02",
-     "publisher": "The 420.in"
-    },
-    {
-     "title": "Education Year Ender 2026: Major CBSE and school education changes, new rules, NEET-JEE updates and higher education reforms in India - Education Times",
-     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPcEs0a2tDWU9jSTNELV9KUk5ydlFpOGZFOEd5aDk1WGQ1TTdza3JZNXJxRVpqN3A0eFlqTjFUVTFyVUp2djBFUGhqNGdNSVlIRElFR1hwS0pXbEdhSEdOenFHdW5KUUEwWWMtNHpLcVVYc1dzMkU3YUlLRENmUTJLam5vX21HX0pOS2hHU09UdXozWktZRDdmTXc2SUp2UjNNZTJpYTdTWkVGVTBSZjZZclA0OHpqRVFBNjRTeXl3MzB2Z2VUbEo5dm5zWi1EclZqdW5QNzgxS05rNTdYemhrZ0hSdmpjR09sZ0tfSFdNLXh3bHljTS0xeHdVWnFnR3V0V0Z4dlJ1Ul92ME0ybGZ4REM2TlpLNTQwVThpaGtGWmYwZw?oc=5",
-     "summary": "Education Year Ender 2026: Major CBSE and school education changes, new rules, NEET-JEE updates and higher education reforms in India &nbsp;&nbsp; Education Times",
-     "date": "14 Dec 2026 14:26",
-     "publisher": "Education Times"
-    },
-    {
-     "title": "Indian education system: NEET leaks, CBSE rows & NCERT textbook changes - Deccan Herald",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPN3ZmV3p4Y2xHcUdkY3hkR0F5TlIzQ1hrZXJtT3MyVkR1eFJERlNCYk5jakRiZ21Pd1hxU0NDMDdEZk1pemRhX200QTlud3puSFhZUW1GMGlSaVNicE9XSVZqdUhwUWxmNXVDRkVyaXFiTlVGV0w2ZXVJMkRLc004NVRGcnd3cElkV1p2TXhzU3RRV1dzdGgyblhtOFd1anlaN3J6TVVCOE96ai1uSnBRdldHQXUwd2dqb0JhUGplbjMtMy1tZVVNU2RQSkxMOWhSYzVQSXlxYk4yMUNpaWlZUEhtc2hmUEtwV1NfU1JkUUFOQURwRFJMeW5WVQ?oc=5",
-     "summary": "Indian education system: NEET leaks, CBSE rows & NCERT textbook changes &nbsp;&nbsp; Deccan Herald",
-     "date": "15 Dec 2026 14:52",
-     "publisher": "Deccan Herald"
-    },
-    {
-     "title": "MP High Court fines evaluator Rs 25,000 over law student’s ‘unclear handwriting’ in exam - The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSTcxNlY3QXpFU2NhdnZzeFVQdmtXMmRfSm00MmtpRTdPZE8yNmphbklORWxCOEdoWXhZNDZIUHMyQWlWN2FFY0NjT0pOSG1OWHE1WDJkcXE0YXd5S1pjVDFQU1MtWDFsazFVSlNmNDFSUl9qaUJLZkw0RHhxX2ZfYU0wS29XcTd5U2dyY3RMWjBMTDVMN2l1VnRoUGxQSzFScDZwSkRvRGRfUGZ6YVZobnpvQzJDSGpFd3hLYtIBwwFBVV95cUxORGtxS0M3dk1XSFlVZHFhUUczc1NTZEh3ZDdFSW1veFkxTnVWZUNlRmoxNzVHODFqbzlobUt5VU11b1N5SUtWU25ackxjWHJXV29HQjRXZFNGdVV3UnpzRnd0VkYtdjBHYzRKRWdxYWRQNVFzNTJIV3o5b0tsb1dXQnpBNFJyRHE4bjdwd2xOUFh2LXo1NXFuQlVaXzlIV1NCbUd3QzlkWnYtcVZaa3dhZW1TMEhlNzBxOUZjSnBMRUFzNG8?oc=5",
-     "summary": "MP High Court fines evaluator Rs 25,000 over law student’s ‘unclear handwriting’ in exam &nbsp;&nbsp; The Indian Express",
-     "date": "11 Dec 2026 14:30",
-     "publisher": "The Indian Express"
-    },
-    {
-     "title": "Law student failed over ‘unclear handwriting’ gets justice! MP High Court fines university evaluator... - Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnJCM0dqa044UHlUaHR1U2VDMVRDbU0tWlBIdHhPQkktVTk1b2gxRVFWMUVEd21LM3BnMlZXN1QydnFBV3U3NVNESXZhSUtOMWQxSGNKSlRMR0NRNkJFTklWWlE4QV80WTRkdUhsbVlEcEFpeG03eXJuZ3llaFhuS29KQlZUbUw4cUNkV3NmVGNNaXRHcnVxOTB3N2liNzd6RUVRSHNBSnFsTk1VNWg1Y2VzVkNabjltV3NmVDRIN2ZETFh0OFdMZG1YVTlGUVRyTXVhZVAzZDVZVmxIS09fM3VTSUlFMUdFN19pTUdyMWZaTHp1V29rbVVmbTZKd9IB_gFBVV95cUxQdnJCM0dqa044UHlUaHR1U2VDMVRDbU0tWlBIdHhPQkktVTk1b2gxRVFWMUVEd21LM3BnMlZXN1QydnFBV3U3NVNESXZhSUtOMWQxSGNKSlRMR0NRNkJFTklWWlE4QV80WTRkdUhsbVlEcEFpeG03eXJuZ3llaFhuS29KQlZUbUw4cUNkV3NmVGNNaXRHcnVxOTB3N2liNzd6RUVRSHNBSnFsTk1VNWg1Y2VzVkNabjltV3NmVDRIN2ZETFh0OFdMZG1YVTlGUVRyTXVhZVAzZDVZVmxIS09fM3VTSUlFMUdFN19pTUdyMWZaTHp1V29rbVVmbTZKdw?oc=5",
-     "summary": "Law student failed over ‘unclear handwriting’ gets justice! MP High Court fines university evaluator... &nbsp;&nbsp; Moneycontrol.com",
-     "date": "16 Dec 2026 12:42",
-     "publisher": "Moneycontrol.com"
-    },
-    {
-     "title": "The Students Who Challenged India's Education System in 2026 | Year Ender - Times Now",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVJCM0s1alNuWkw2a25Bd1RnNC0zZGNCQ3NDMEdQWFhjeS1LY3FDRXJOd3pPd2pjVlppNFdTYjQ3QWVqUmZrdEJzaWtySGlvc0M3T0JBM2VuZzFFN0ZvVENreVZlc0hVOEJSRmlCR1dDaU1tVUotVjk5bnpycGJIMWRhZk5ORXNlcWhzNldFVjY5TVppbUppRm93VnU1Z2UwX3hyQWFBbFBWX1gxZGRxak1ZcGdaUkhPNUpuSXQyUk05dWtLdFE?oc=5",
-     "summary": "The Students Who Challenged India's Education System in 2026 | Year Ender &nbsp;&nbsp; Times Now",
-     "date": "15 Dec 2026 17:41",
-     "publisher": "Times Now"
-    }
-   ]
+   "items": []
   },
   {
    "name": "News search: remote proctoring exam India",
@@ -5408,13 +5320,6 @@
    "error": null,
    "items": [
     {
-     "title": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court - The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWnpjSWtSd1ZJYldESlBpREkydW1lQVZNMHVSNHV5bU9pMXl0LTZjWUlDZmVhTHZlTVFSUmZvWklPcmVJQXlucUlmUE1yUnBmaU95Mk5hcXZObkVmOGZ5eERoclI3eC1FSHFsVllTXzJqSEx2aUd1M3AyaHlsZDRkck83MXpPTXJJbW41ZUs4ekdNM2NoR2YwenpEWTZXRjNZUkdiTnZPejRsOUJTLWJLb1lwRU8xUTE2RUR2WHRmZ0x1bXcwRUhFWHpTNjdpbEU1RmxBcTVZXzQxT0xxc2hqbUpkRWlwR1c1YXJhWDJqQdIB9gFBVV95cUxPRUQxRFBGZzFucnBRWXF2ZEVTZDAwRmY4Uy1GUnM5UE1fQW03TVJBcm1sT2dCMUVkdDdET3dCcDlObnFlRlpYd0U3M29oQmFVbmVFMTFrYTQwRHlKVUdVNzByWFRubktDUEJ0ek5JUGRSNE8xS2owaDRCalRkaEF4aE9mNFZibFJ2VUdEYjJPcTJwWUtaN2FOWVF6QUZudk80Q1NoR1hPVkVoWHY1TTN2NnRyLV92N3RYN3NETGlCMVNJZ0ZZT0xTWGxVVmNfXzRmQkZUenRmc1doYmNrcUdxVTlPZjZpNElTa19mdVI1V0FNRWlGTEE?oc=5",
-     "summary": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court &nbsp;&nbsp; The Hindu",
-     "date": "14 Dec 2026 22:06",
-     "publisher": "The Hindu"
-    },
-    {
      "title": "NEET 2027 CBT Transition: SC keeps NTA reforms plea pending, seeks clear timelines, next hearing in... - Medical Dialogues",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQzlrdTVfZGMyTnQxbUlndGFqOWk2b1ptLWdiSFo0Sl9NVWgweGVzUW5vQmZ3WnN1QjZnY0FmSktWcDJlYVJmaDJ2dmZkMllCY1U3VjZaN3hjTkNTU0ludXJTaW1WODhXQ2ZLRTIwTHF5NEZ2dExmREVsZm9remNaUVZrWXA4eU03dkthaHVucEs4M0QzSGROY0ZjWDVLRWxzV044dVB6TTVrRVJaUmJGWHpfYkx3SHI1ajBFS2RaQW9aZDVIS2haWHVIMTlicE1wRUJiWlFYS19QWk5xNEdXZUVRb1ozM0VXR2fSAe8BQVVfeXFMTUZmRV94VU1fbkF2NjFiV0lRZVpRR2IzMXhldWpsMjc2bnRwUnJLUnNFQ2Q3SElHSjYwNHJraGR2OHdkcEpKenh0OU5BTWthSzNtNDhtalBFUWNIT3hvS0V2T2JHV2NiSDYzZDltbHB5aVQyLXFPaHFRbzVRaHc4eUFCQXhtQm5jaWdLRTZWU29iVmVnRXFSTGFnelRMT2ZpMkUzM0lNbXFsY1loSzQxVUlxcVQtb21ucFlkczRZZWZ4OFgxbnc2eDFIODRBVjJTWEp2Y1NNTF9jbjR5a0hkUVJuSE9icXpGZ2g2ekZJNzA?oc=5",
      "summary": "NEET 2027 CBT Transition: SC keeps NTA reforms plea pending, seeks clear timelines, next hearing in... &nbsp;&nbsp; Medical Dialogues",
@@ -5422,11 +5327,11 @@
      "publisher": "Medical Dialogues"
     },
     {
-     "title": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both - India Today",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUh3Y1ItMnNNUWNENXhZV3pCQnB1MGd3QzVuUUJnQUd0VVFMSG0wWVNVNzRLX29NdDRjV0h6TkQ0NXdaSE1jeXhMZWo0UlBFSHR4SDgtTzZKRmJxTXZOaWt5QUo3YWVCbnRMdHZLbnNjRWtPSV9wSFpaTFJvLThVWjEwc2h1d2RHa09zSHhHUjVwM1lsYk5kT1JwZ0t2cWtTUlZXTzNQdEVGWWhGNjJMdHdNQmdVUXl3bXBORU1n0gHDAUFVX3lxTE03NGQ3c29zZDRLWlFBRWJkWXpiSGV4M2JDT1cwNTJuWjhrbXVHcWJjQVRsR19LZE1MSzQ0UjE3ekZzUzN4Tm5HaUhYcVA1dk9CSHZ1SU82OW0zVEUxRTBrSnd5YU0tTlY0Q3d6RHM4RVdjbGM3NVFJNV9nbF9oV3N2anloOWI1Vm9NTlZTM09paGI5S1JQallEX3YyV3JvSUVoWE5PMmtFV0xUVzNYWS12VE5KNHRINEFLNUpiRllMQmxJRQ?oc=5",
-     "summary": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both &nbsp;&nbsp; India Today",
-     "date": "14 Dec 2026 19:11",
-     "publisher": "India Today"
+     "title": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court - The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWnpjSWtSd1ZJYldESlBpREkydW1lQVZNMHVSNHV5bU9pMXl0LTZjWUlDZmVhTHZlTVFSUmZvWklPcmVJQXlucUlmUE1yUnBmaU95Mk5hcXZObkVmOGZ5eERoclI3eC1FSHFsVllTXzJqSEx2aUd1M3AyaHlsZDRkck83MXpPTXJJbW41ZUs4ekdNM2NoR2YwenpEWTZXRjNZUkdiTnZPejRsOUJTLWJLb1lwRU8xUTE2RUR2WHRmZ0x1bXcwRUhFWHpTNjdpbEU1RmxBcTVZXzQxT0xxc2hqbUpkRWlwR1c1YXJhWDJqQdIB9gFBVV95cUxPRUQxRFBGZzFucnBRWXF2ZEVTZDAwRmY4Uy1GUnM5UE1fQW03TVJBcm1sT2dCMUVkdDdET3dCcDlObnFlRlpYd0U3M29oQmFVbmVFMTFrYTQwRHlKVUdVNzByWFRubktDUEJ0ek5JUGRSNE8xS2owaDRCalRkaEF4aE9mNFZibFJ2VUdEYjJPcTJwWUtaN2FOWVF6QUZudk80Q1NoR1hPVkVoWHY1TTN2NnRyLV92N3RYN3NETGlCMVNJZ0ZZT0xTWGxVVmNfXzRmQkZUenRmc1doYmNrcUdxVTlPZjZpNElTa19mdVI1V0FNRWlGTEE?oc=5",
+     "summary": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court &nbsp;&nbsp; The Hindu",
+     "date": "14 Dec 2026 22:06",
+     "publisher": "The Hindu"
     },
     {
      "title": "NTA New Notice for NEET 2027: Check Latest Updates on Exam Mode, Exam Date and Registration - Shiksha.com",
@@ -5436,18 +5341,32 @@
      "publisher": "Shiksha.com"
     },
     {
-     "title": "NEET UG 2027: Supreme Court seeks clear timeline from NTA on CBT mode, NTA's affidavit and what students should know - Education Times",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNXdTSGZSbkU3aFp5X1pqZ1oydXZWTDYxcTlld0ltenVMSExqZDh5ZVFzNnJjbnZrM1lfUFIzbnhwSWIzdWRib2o0Tk5EQk54UVg1VFh1SnljVlQxdTlnSGJMMGVqb0hlOV9BN05WODZIMDQxNmxZeUNPcE5zNjJNR21yQWxMVUhvNTVlY0h6QjJTME1MTHN6aURHWHdGcFRtWTMxUW05dm43M3V1RGdmbkxhZG9PSXNGZ0FKT2ZmZ004bVQ4QXpMbjNIU1BwOGpFRERDLVpDMENNYVdtMGxER2xXS3JJd0h1SG5JdUg4UWk5bkNnMXQ1ck1oNDJkbnVSMXktSVRn0gGLAkFVX3lxTFBNZmNoS0U1WU9pS0djTWRfNXhsQ3pPS0U0SXBNampsWDRPUTZVT19OTkdhOWlqaml5aFdPeVd0QlZnV0k0cWNHU2VqVXdjVVhKQzRTUEpGbS11NHE2Z0Q4eE9LamdrT096RTIwaVRkdFNsRklad294cnVQb0FKNFlJb180aV9yZEtvakV0MGR0ZWRBM2RLbzh6dFRsLWtqT0d5S0tOTXlCc05zWGJ0a0R1eXRHVmVsS3JwYWx5elB4R2NZQl9zN2xmd1BJSDRtWkxmZERZbzd1SlBUZVhOREZBWkxBOWNFR2xFUVB6THZOM1ZZUXoxT3R5d1NXb2RCQkFUdHphMWQ4ZzhKMA?oc=5",
-     "summary": "NEET UG 2027: Supreme Court seeks clear timeline from NTA on CBT mode, NTA's affidavit and what students should know &nbsp;&nbsp; Education Times",
-     "date": "15 Dec 2026 08:56",
-     "publisher": "Education Times"
+     "title": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both - India Today",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUh3Y1ItMnNNUWNENXhZV3pCQnB1MGd3QzVuUUJnQUd0VVFMSG0wWVNVNzRLX29NdDRjV0h6TkQ0NXdaSE1jeXhMZWo0UlBFSHR4SDgtTzZKRmJxTXZOaWt5QUo3YWVCbnRMdHZLbnNjRWtPSV9wSFpaTFJvLThVWjEwc2h1d2RHa09zSHhHUjVwM1lsYk5kT1JwZ0t2cWtTUlZXTzNQdEVGWWhGNjJMdHdNQmdVUXl3bXBORU1n0gHDAUFVX3lxTE03NGQ3c29zZDRLWlFBRWJkWXpiSGV4M2JDT1cwNTJuWjhrbXVHcWJjQVRsR19LZE1MSzQ0UjE3ekZzUzN4Tm5HaUhYcVA1dk9CSHZ1SU82OW0zVEUxRTBrSnd5YU0tTlY0Q3d6RHM4RVdjbGM3NVFJNV9nbF9oV3N2anloOWI1Vm9NTlZTM09paGI5S1JQallEX3YyV3JvSUVoWE5PMmtFV0xUVzNYWS12VE5KNHRINEFLNUpiRllMQmxJRQ?oc=5",
+     "summary": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both &nbsp;&nbsp; India Today",
+     "date": "14 Dec 2026 19:11",
+     "publisher": "India Today"
+    },
+    {
+     "title": "NEET UG 2027 Exam Mode: Supreme Court Hearing Today, NTA Ready for CBT and Pen-and-Paper Both - Jagran Josh",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHJQeUVwVFp2X0tXQ2NZak5UcUFEekp5d2tPS3I1dGkyWUlwSnRPWDdTcHJsR0VxTEJHVXZVTEJFZjRFM3JhQXcwMlRGNENQNkJqMWpnXzVOY1ZRb0VxaENQdmRLR3M0eHQwNFVTWE1lQ1p2RFFtWEUtYkxUOTJZbDRTbUJ0SmZjc1JKWFdUNWNCd0pTZ1p0NjB5UDdLMDRYSk1IN3dMMXhjUzRnNHpMMFBkU3V1MFpBR1VOam1NdTRjNnR1VGljRUlR0gHQAUFVX3lxTFBucVNocFlGNTQyMWwwdG1QWTdOOVdybUVxV2Y1dVZwTUJUUXk5U0kzbnEzYkc2U0FlM3ZNQllWWDFnOVVsazRJUGpNUnVtdXR0YmlYb09SUzdzYzA1OGd2WmpDX0hUOXV3WjBtN3YyZmpQanlSRDB3S182SXNmMmhQLVIzQzFBdThXcGpQaHR4T3ROaDUxMVN1LW5haktPcEFWMWFrX3o4bklQZk8yLXZ5YkQyZko3SmNYUVYybUFoNjNJZjBfd0VjYVVJSXVtMFY?oc=5",
+     "summary": "NEET UG 2027 Exam Mode: Supreme Court Hearing Today, NTA Ready for CBT and Pen-and-Paper Both &nbsp;&nbsp; Jagran Josh",
+     "date": "14 Dec 2026 16:44",
+     "publisher": "Jagran Josh"
     },
     {
      "title": "NEET 2027 News: Exam Date, NEET Exam Mode and Latest NTA Updates - Careers360",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTMjdLdm1EZ3o2RS05cVp4VktrS01va2Z0SW5kM1E0eS1ZYm5udnFZT2tZUVVjakdKcmpDSnZ2SDBHR19ZUS10aTl5a0JfWENjNEpGX2p6cW8wZ2NpUmFVaFNfbWFpVTUw?oc=5",
      "summary": "NEET 2027 News: Exam Date, NEET Exam Mode and Latest NTA Updates &nbsp;&nbsp; Careers360",
-     "date": "14 Dec 2026 10:38",
+     "date": "15 Dec 2026 04:38",
      "publisher": "Careers360"
+    },
+    {
+     "title": "NEET UG 2027: Supreme Court seeks clear timeline from NTA on CBT mode, NTA's affidavit and what students should know - Education Times",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNXdTSGZSbkU3aFp5X1pqZ1oydXZWTDYxcTlld0ltenVMSExqZDh5ZVFzNnJjbnZrM1lfUFIzbnhwSWIzdWRib2o0Tk5EQk54UVg1VFh1SnljVlQxdTlnSGJMMGVqb0hlOV9BN05WODZIMDQxNmxZeUNPcE5zNjJNR21yQWxMVUhvNTVlY0h6QjJTME1MTHN6aURHWHdGcFRtWTMxUW05dm43M3V1RGdmbkxhZG9PSXNGZ0FKT2ZmZ004bVQ4QXpMbjNIU1BwOGpFRERDLVpDMENNYVdtMGxER2xXS3JJd0h1SG5JdUg4UWk5bkNnMXQ1ck1oNDJkbnVSMXktSVRn0gGLAkFVX3lxTFBNZmNoS0U1WU9pS0djTWRfNXhsQ3pPS0U0SXBNampsWDRPUTZVT19OTkdhOWlqaml5aFdPeVd0QlZnV0k0cWNHU2VqVXdjVVhKQzRTUEpGbS11NHE2Z0Q4eE9LamdrT096RTIwaVRkdFNsRklad294cnVQb0FKNFlJb180aV9yZEtvakV0MGR0ZWRBM2RLbzh6dFRsLWtqT0d5S0tOTXlCc05zWGJ0a0R1eXRHVmVsS3JwYWx5elB4R2NZQl9zN2xmd1BJSDRtWkxmZERZbzd1SlBUZVhOREZBWkxBOWNFR2xFUVB6THZOM1ZZUXoxT3R5d1NXb2RCQkFUdHphMWQ4ZzhKMA?oc=5",
+     "summary": "NEET UG 2027: Supreme Court seeks clear timeline from NTA on CBT mode, NTA's affidavit and what students should know &nbsp;&nbsp; Education Times",
+     "date": "15 Dec 2026 08:56",
+     "publisher": "Education Times"
     },
     {
      "title": "NEET UG 2027 Date: Supreme Court seeks clear timeline from NTA on CBT mode; check latest updates,... - Moneycontrol.com",
@@ -5457,13 +5376,6 @@
      "publisher": "Moneycontrol.com"
     },
     {
-     "title": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 da - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSXYwNWNiTkIyZ2FkQW9hT21zUTBqend2THdjMjdUcWgzdjJSalBRcUJQcTl3TFpYanBmemdQR0xBRXlQWVRtZWdac2F4bGJKdU50S002dVUzSHhuUUFrWjNXbmJiWVVPU0s1blFaUzJOTTROZzNORnF1SXAxRHN4WU9LVFl6dFQ5YURXcUZEZUR2QXZUWnN0OElHaXdadjVwZ3h1d245Sll5ZmxKVzc0U2V6blVuclJXM0Mwb2Q5dFRlODBFR3U0c0NCbUhFd19STlhOcm5HLWpieHo0Y2IxNFd0ZjQ0Q24yUE9haHBIdmR2SW9MeXZNcHFvRG5zRUFlQmtjWnhZOUlYelRuSzZN0gGUAkFVX3lxTE5xdkFuUFVpVDNpYUlrajJhNFJhS1k0RkJUYWVraEFXdWF0ZjlYM0F0bkExRFZDY1dWMC1oY0doU1N6em5OWVZJY2psNFk2bnVMNlAyeGVrTUFWc2N3SFBTeGF1Yk44VlI3VjQzX0d4LWQ0Skt5a0ppUmZEU2tfeHVuOWNNS1NkbWljZG9JTTBSYkluaHpBVU4wV3NzZkkzSUFtSzRybVZjMFl5THlWQ3UtZ0FCTTlYVWd2U3c5VEJCdDM2MDlyd0RORXQ2YTRwcDNhSThNeTFTRUtnZHRUOTRaWjhhd29kVExxX0FiUkU4SktsZUxQT3pOeXVqUnYxQUtxYlpIN3JQLUJtYjdNdjZtZGp5cA?oc=5",
-     "summary": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 da &nbsp;&nbsp; The Times of India",
-     "date": "11 Dec 2026 19:27",
-     "publisher": "The Times of India"
-    },
-    {
      "title": "NEET-UG 2027 pen-and-paper or computer-based? NTA leaves decision to Centre - ThePrint",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRElieW1sX1QtMWYxOERzamdsUEdDWnNBQzFxMF9tbnJ3UktpRVRob2NQTzI3c0wwQTVrZTJOSkNtS3lHR1l4LXJPV3BEYlVSRXp4YXMwZ1V5bHFLQlIyY25tSTdOZUZaNUhrMUJJWkFYZFI2V3FibXNGZ3FLQkNBeHdidFo1Y1QwWVhzZUM1VWhCVFZHT0ZoMms2WS05aG00V3I4RlhycTZURUtxTm1UbE0xYXd3djNyQXhr0gHAAUFVX3lxTE1DdXkyRHRENTU2cWJabGJpSVVmWGZmTG1ZdEdoMzZ3bzBnbjREdXY2aGxJOFJDRFAyM2VjZHdzZFhsRjM0ME9YclAzZFhJTjEzQXYzNnE5SEREVmdmVTZ1THhvVGwtRTVxN01LZ1lTak1jZWxpRmZKY3licTJUOHZGZHppNjF0cTR4S3hNTHl1dzJKSlJoZ19SZWlxcll5LVN0ckl6SGpWSTloQzF4bmh1anFCN091MnFYSFNlaHBzWg?oc=5",
      "summary": "NEET-UG 2027 pen-and-paper or computer-based? NTA leaves decision to Centre &nbsp;&nbsp; ThePrint",
@@ -5471,18 +5383,18 @@
      "publisher": "ThePrint"
     },
     {
-     "title": "Ready for both pen-paper or computer based test modes for NEET(UG) 2027, NTA tells SC - TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS3ViM2VnRVRQOGZGVmh1ZGpFOFl4eGtGZjFzdi1IV2wtYThOQVFjcks5NmpIN3pSclFZdjNadW9QU1oyOFhGMzQ1aENmTU5XWmNWNnBqQWx6VjNBbXFPZldJVS0tVS01bnRyVzFzaVdPQkdCRm5ER053T2RzZmJjaDFsQkhxU0VXenE2OVlHTTBoMUdSU2s3cFhsVVVPOUpBRjg1dXk4aGlkU0JrTTQ1NGJXZWlqY0NHTUJQaVhBdmtkN2kwZ05WLW9UMFV0bXlpb2tnS21Ybw?oc=5",
-     "summary": "Ready for both pen-paper or computer based test modes for NEET(UG) 2027, NTA tells SC &nbsp;&nbsp; TradingView",
-     "date": "14 Dec 2026 21:21",
-     "publisher": "TradingView"
+     "title": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 da - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSXYwNWNiTkIyZ2FkQW9hT21zUTBqend2THdjMjdUcWgzdjJSalBRcUJQcTl3TFpYanBmemdQR0xBRXlQWVRtZWdac2F4bGJKdU50S002dVUzSHhuUUFrWjNXbmJiWVVPU0s1blFaUzJOTTROZzNORnF1SXAxRHN4WU9LVFl6dFQ5YURXcUZEZUR2QXZUWnN0OElHaXdadjVwZ3h1d245Sll5ZmxKVzc0U2V6blVuclJXM0Mwb2Q5dFRlODBFR3U0c0NCbUhFd19STlhOcm5HLWpieHo0Y2IxNFd0ZjQ0Q24yUE9haHBIdmR2SW9MeXZNcHFvRG5zRUFlQmtjWnhZOUlYelRuSzZN0gGUAkFVX3lxTE5xdkFuUFVpVDNpYUlrajJhNFJhS1k0RkJUYWVraEFXdWF0ZjlYM0F0bkExRFZDY1dWMC1oY0doU1N6em5OWVZJY2psNFk2bnVMNlAyeGVrTUFWc2N3SFBTeGF1Yk44VlI3VjQzX0d4LWQ0Skt5a0ppUmZEU2tfeHVuOWNNS1NkbWljZG9JTTBSYkluaHpBVU4wV3NzZkkzSUFtSzRybVZjMFl5THlWQ3UtZ0FCTTlYVWd2U3c5VEJCdDM2MDlyd0RORXQ2YTRwcDNhSThNeTFTRUtnZHRUOTRaWjhhd29kVExxX0FiUkU4SktsZUxQT3pOeXVqUnYxQUtxYlpIN3JQLUJtYjdNdjZtZGp5cA?oc=5",
+     "summary": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 da &nbsp;&nbsp; The Times of India",
+     "date": "11 Dec 2026 19:27",
+     "publisher": "The Times of India"
     },
     {
-     "title": "NEET UG 2027 Online or Offline: SC defers hearing till January - ummid.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2cxWXk3WlNSMnRuenNLd0Z0TnBhQm80S1VEY3BvNXlXRHhFRjIweHluSm1IVU9hci05LTVsQWhnaXl0dld3LW94c0w1ejQxZ2ZFamJ0MjdXVmxzNXNCNjFmenVIVlN3bndKVk5fWXQxZXU1Q2diZVRDeDNDMXpJNFk3NkpVeVFveUpUXzZYTnh5dUlFZTFESHBKVG1yWGZPSmc?oc=5",
-     "summary": "NEET UG 2027 Online or Offline: SC defers hearing till January &nbsp;&nbsp; ummid.com",
-     "date": "14 Dec 2026 17:35",
-     "publisher": "ummid.com"
+     "title": "NEET UG 2027 online or offline? NTA's big update in Supreme Court - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTXF0R1hJT3pqQWlrSG9TNndSYWVpZjBFd3JnWlJfOGNzanZJN3ZyYmppZDd4RUVma3ZnaENReDBsSllSOUkzMDZKMnFBWXJGZTRuc19EWURUak9VaDRBNjdyWW1yOU1BdHQwdHB3YmZrTnJyeENXSmxCRkh3MHJhSnJkSTdOSTRZTEJJMkhjSHhhNHN3MTA2c2ZNU3JTNEhUN0IwT2FzdnVYeDNZc2pCWHY0SUlzZEJKNi10RWEwV0pNOElsWXBLX3JyMVU4MTlHZkczaXpidkhXTnZoV3Q0X3pwb2c3SmZEcWd0TG50LTVQVFNaTnJoWFdzSmNrQWpad0JvQlFkX3JKVG5LY3NZdTZmeFRiNzNDNXRCR2lUczk1cUc4aEg2RlgxM0rSAdQBQVVfeXFMUHR5Z01Xb1QtSDNTX1pLTDBlRUd0OTNDOTVmNUpBX0xKbHk2WUNENi1iV19jS0dSVEgyTHVjeE84R2VkUUxXb0Jmdl9lTHRxRjViVXJRU25vbHB4NkZLbDF5M1Zya0VYQ3h1N2JXb2VCeTA2RkNiQmpvR1IzRnhTdXA4cUs3d2lXRHZNeUdCcUU5S3NNVjBHQzRxbnpwUm5IWmdaTU5PUG00b3N4SGIyRTctenNWTEtBcHBfbXVkYS1BMUNZdk5Rb2pkTGFZRW9rXzhBYzU?oc=5",
+     "summary": "NEET UG 2027 online or offline? NTA's big update in Supreme Court &nbsp;&nbsp; The Economic Times",
+     "date": "15 Dec 2026 11:01",
+     "publisher": "The Economic Times"
     },
     {
      "title": "NEET UG 2027: Supreme Court Seeks Clear Timeline from NTA on CBT Mode, Hearing in January - Shiksha.com",
@@ -5492,6 +5404,13 @@
      "publisher": "Shiksha.com"
     },
     {
+     "title": "NEET UG 2027 CBT or Pen & Paper? Decision in 7-10 Days | Tamil - YouTube",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Eb1RzSXk5eHZ5SkJBYWlJSWZoZ0VKcFNZSTB6RkZyVENLSGx2Ql9oeWFEeERZTFp5RlR0N2U4NlRFUQ?oc=5",
+     "summary": "NEET UG 2027 CBT or Pen & Paper? Decision in 7-10 Days | Tamil &nbsp;&nbsp; YouTube",
+     "date": "13 Dec 2026 21:50",
+     "publisher": "YouTube"
+    },
+    {
      "title": "NEET 2027: Supreme Court to hear exam mode plea today, NTA submits affidavit on reforms - Medical Dialogues",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFhNenctM2dEYTZ3bXlCdTRlSUViUmQxenRPX3BrcG12NTFENXo4LUREakhIMzBjVnRJajNFNC1qZllyNjg3YnJwdWtSZERJWmpHdGZDYjV5dFRtcWh5eEVNajYzZEU5N3cyWFlGOWE2WHFpZ3BLck1MamkyYUhYall3VUZnVmhlbHZ4WGFqWmdfbXVjbEs1RlRMY1R2ek5BMERxOFRzUGpPM2pCYi1kTThiSWs0NHBta1BjdkZvX1JnS0RMeUtEWktNQXBFY2ly0gHWAUFVX3lxTE85TDZMTmx4WkNPMlVnUEtpS3VDWU5CUmNiS083QlFhQkV2ME9ISDUyWlBYUnM5M2JqNEp6V1dMMlhfSXBtSWdSLTBROGQ3MEVEMGF1RmlRSFdzTkRRUFJCdDZMTVNyNlMzN2k2c2dVaGQ2X2RsQ1UxTkl5U2tvLWk2TDFhdWV5azBjNzJaUURCSnVRMlNHZDQtSmVuMEJoVlF1dzhGQUMzZmgwSUI2MG5mYjJ2WngxSU00SmdLdDlWcUhLOUQ1cS1UY1FiVkhvSHhTeGFUeEE?oc=5",
      "summary": "NEET 2027: Supreme Court to hear exam mode plea today, NTA submits affidavit on reforms &nbsp;&nbsp; Medical Dialogues",
@@ -5499,18 +5418,11 @@
      "publisher": "Medical Dialogues"
     },
     {
-     "title": "Centre to decide on NEET UG 2027 exam mode within 10 days; CBT shift under review - Education Times",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORUZ5bXRUOGpQRkdsV1Z0ejBzdkk3SVNjcHBnc3JNYmhsZ2lhZkM5ajdJWUJlQlltNlRkcVpXSUNQMElfenpJZ3U4UTdVZHNHWE9WekYyQzBrdHFFbGFsN0ZCaHFaWDFCdXFieTgxeUNBU19sZ2liUzg0VG5fZTJVU2t3b0xodS10M2pvSlZQY3N4UlJ6OFc0X1hFVkRfVmtwazFzN1hLSDlTS3U4akxxcTlabnd3MmxfcHBuemlIT3FKaTBlWlh0RWhYR3lLSGNxV0o3bERHTVh1QQ?oc=5",
-     "summary": "Centre to decide on NEET UG 2027 exam mode within 10 days; CBT shift under review &nbsp;&nbsp; Education Times",
-     "date": "12 Dec 2026 13:11",
-     "publisher": "Education Times"
-    },
-    {
-     "title": "Pen & paper or digital NEET? NTA ready for both, Centre to take call - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3Z4ZWlzUHpWaFZuNjRFZzk4TDFWclJKTkpCZDFyeFZYckFpb1hWRFNsYjRCUWVTYTBUM2dPWmFkUkpKQkRVSTdvb1dHaXVZUFJGalJkbWp3WUl3VHY3N3lmQTlYQlEyV1JCQV8zek44QUxXU1o1NklQRUxBRnlhcjlpVEV2MUp4dm9yNGstS2J2QzNEUDZqRGExeGxING1kWlI4T1RwbmZZWkE2Njh2X2hodWtrUDZDY2FwNWsyODFBRVRjcWNWbzRvNnbSAdIBQVVfeXFMUFUwMnV5eUoxSlUxSExXU2VxWFZidVpfOC1peW9hRzY3YWdRVjItNzdoX2ZkSlA4V0wtS3pfUmx2cTI1dlAyWTVQRnZjZ3hrLXY3d1oxQ201YXlhWGszMDlMa3Q1WFdrZE9zQV9DUlVpbng3RG1pZVFuOGQ4aDJuOEprN1A5dkpxWW9BUXBTZ3hDNkRHQk5VM1B5UUM1d2d3cnhPclRIMHRvbzloMkZmb25qY1pIWk5ETHQwTzg4VHlOVkYxM2ZiZWJOVXNUNHhCaFNB?oc=5",
-     "summary": "Pen & paper or digital NEET? NTA ready for both, Centre to take call &nbsp;&nbsp; The Times of India",
-     "date": "15 Dec 2026 05:06",
-     "publisher": "The Times of India"
+     "title": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon - Jagran Josh",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0JKX0JBRVBCMWQxa3otRG4yY2VwVEZRaTZxN2xlNF96QVV0aVNaZ0FqVTlUUnBuUTZwQjhoeDkzc0pUVVdFSW5paVdvUTIwSng1Y09SS3VydWUwTllLaE5DemZlaG42Ml9jOEthRzNvaHBrRE00SzRPQzFRcW5tRTJ1OXNwMXh2MHgyampfSUZOTUtMS3ZoMk1GZ2hjNjlOZE82ZWdheU81V3Z5cGVtMVBGWnFBenlkSEs0TTFHaWdKTEplYlZZZDJLLV9ScUR0SWEzWTlvSU1xemx0RVotTWtjRdIB6gFBVV95cUxPQUg4QTVmMnpOWUR5TlZfZE9tLW1pUGU5Y2x6a003dGZLUmdILWQ3RmVTX2JuV3hseFpFblNZbEpPcUhfQW95N3JoN1pmOE9EU1gzLXFFMTViX3pnZzFaM3daMWhGcy1NaXQ1VFZ2MFg5dkJ3WDBoX1hpcmNBZWFDNjBGblZmMDItVDRTeTZmS1V2b3NGMGpfYktYU2xkQ1NkTVFobnRIRGhxLTllcjlITG1nQk5kREVGYjRDSWNnNlZCR3g0VGlqMmYzb0MxWUUzY010ZW1kRThWeGNqT2VhbE5McE1FTldqSUE?oc=5",
+     "summary": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon &nbsp;&nbsp; Jagran Josh",
+     "date": "15 Dec 2026 09:59",
+     "publisher": "Jagran Josh"
     }
    ]
   },
@@ -5535,24 +5447,17 @@
      "publisher": "Shiksha.com"
     },
     {
-     "title": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon - Jagran Josh",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV0JKX0JBRVBCMWQxa3otRG4yY2VwVEZRaTZxN2xlNF96QVV0aVNaZ0FqVTlUUnBuUTZwQjhoeDkzc0pUVVdFSW5paVdvUTIwSng1Y09SS3VydWUwTllLaE5DemZlaG42Ml9jOEthRzNvaHBrRE00SzRPQzFRcW5tRTJ1OXNwMXh2MHgyampfSUZOTUtMS3ZoMk1GZ2hjNjlOZE82ZWdheU81V3Z5cGVtMVBGWnFBenlkSEs0TTFHaWdKTEplYlZZZDJLLV9ScUR0SWEzWTlvSU1xemx0RVotTWtjRdIB6gFBVV95cUxPQUg4QTVmMnpOWUR5TlZfZE9tLW1pUGU5Y2x6a003dGZLUmdILWQ3RmVTX2JuV3hseFpFblNZbEpPcUhfQW95N3JoN1pmOE9EU1gzLXFFMTViX3pnZzFaM3daMWhGcy1NaXQ1VFZ2MFg5dkJ3WDBoX1hpcmNBZWFDNjBGblZmMDItVDRTeTZmS1V2b3NGMGpfYktYU2xkQ1NkTVFobnRIRGhxLTllcjlITG1nQk5kREVGYjRDSWNnNlZCR3g0VGlqMmYzb0MxWUUzY010ZW1kRThWeGNqT2VhbE5McE1FTldqSUE?oc=5",
-     "summary": "NEET UG 2027 Supreme Court Hearing: Bench Seeks Cybersecurity Details for CBT Mode; Centre to Decide Format Soon &nbsp;&nbsp; Jagran Josh",
-     "date": "15 Dec 2026 09:59",
-     "publisher": "Jagran Josh"
+     "title": "UGC NET December 2026 Exam Dress Code & Allowed Items, Check List Here - PW",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xVzVjYzlDNkVNZko3bWg1M1JpSHZVNDlRdGFieGhPQ1JHa2lPVjZVWE5xN2xUc2Y1dFBNaDZlRkJxR1FYdkVjYjAtTWN6eXA0VEVvTDJ2by14T2x2MG9rYjJPZjJiTVk4ZWdpT0lkM1RGdmlsU3FvNWRjSQ?oc=5",
+     "summary": "UGC NET December 2026 Exam Dress Code & Allowed Items, Check List Here &nbsp;&nbsp; PW",
+     "date": "12 Dec 2026 19:22",
+     "publisher": "PW"
     },
     {
-     "title": "UGC NET 2026 December Admit Card Out, Download Hall Ticket and Check Exam Day Guidelines - Career Power",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yZjFhWTd6WGMzbjRndGNTQkVZTkdoWnhTT0oxWGpoZ1oxOEZLR0lSR2dJcElwQk13cFlEcDIxYVF5YkJnYkQ5UnJmczBIMWd2Zlota05wU0FpeTVYWlE4Sk1YcHhzU0QwbU1hc3hEa19DZw?oc=5",
-     "summary": "UGC NET 2026 December Admit Card Out, Download Hall Ticket and Check Exam Day Guidelines &nbsp;&nbsp; Career Power",
-     "date": "10 Dec 2026 13:30",
-     "publisher": "Career Power"
-    },
-    {
-     "title": "CPCL Executive Exam Date 2026 Out, CBT Exam Scheduled on 10 January 2027 - Adda247",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NNUd6Q0JhdG1zX19zWml4b0ZIangzOEFPck93cDgyajNJb0djSzZNd180eGgwd2lVSVY1TFpiSWVBUDNTRjBwMkRHQnE4V0MteUNfdlFNZ095VVdDLURNXzdJM1RkTnBvRTZiN3ZYOTRmZ1NYX19iRjFBeFRWQQ?oc=5",
-     "summary": "CPCL Executive Exam Date 2026 Out, CBT Exam Scheduled on 10 January 2027 &nbsp;&nbsp; Adda247",
-     "date": "15 Dec 2026 14:01",
+     "title": "IBPS RRB Clerk Cut Off 2026, Check Expected State-Wise and Previous Year Cut Off Marks - Adda247",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBibE51WktmRjNXQ19fLWIwY0U0M0FuOHpDcVBUSGlaTTh1VUlLTWRtTFQ5TVY5SzBKZS1kcWNYWkdwSlZreWxVdmZ4WkVpb2dMZlFhMDJNamNYcGdhMXA3S0Z3?oc=5",
+     "summary": "IBPS RRB Clerk Cut Off 2026, Check Expected State-Wise and Previous Year Cut Off Marks &nbsp;&nbsp; Adda247",
+     "date": "13 Dec 2026 13:30",
      "publisher": "Adda247"
     },
     {
@@ -5563,11 +5468,11 @@
      "publisher": "Shiksha.com"
     },
     {
-     "title": "UGC NET December 2026 Exam Dress Code & Allowed Items, Check List Here - PW",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xVzVjYzlDNkVNZko3bWg1M1JpSHZVNDlRdGFieGhPQ1JHa2lPVjZVWE5xN2xUc2Y1dFBNaDZlRkJxR1FYdkVjYjAtTWN6eXA0VEVvTDJ2by14T2x2MG9rYjJPZjJiTVk4ZWdpT0lkM1RGdmlsU3FvNWRjSQ?oc=5",
-     "summary": "UGC NET December 2026 Exam Dress Code & Allowed Items, Check List Here &nbsp;&nbsp; PW",
-     "date": "12 Dec 2026 19:22",
-     "publisher": "PW"
+     "title": "LIC ADO Notification 2026-27 Soon: 10000+ Vacancies, Eligibility, Salary, Application Dates - Adda247",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EMFgyNW5hY2JtZnA4NklwMmZkaTlwLVI1SFo4YzlWRTFCNW13aTJkb3dSZHQ4dVRyYmotQ1pQSDV6ZHlVQXNVckFrNk9DUQ?oc=5",
+     "summary": "LIC ADO Notification 2026-27 Soon: 10000+ Vacancies, Eligibility, Salary, Application Dates &nbsp;&nbsp; Adda247",
+     "date": "10 Dec 2026 13:30",
+     "publisher": "Adda247"
     },
     {
      "title": "NTA SWAYAM July 2026 Conclude Today, Overall Attendance of 84.80% Reported From Dec 8 to 10 - Jagran Josh",
@@ -5577,18 +5482,11 @@
      "publisher": "Jagran Josh"
     },
     {
-     "title": "Telangana District Court Office Subordinate Syllabus 2027 and Exam Pattern, Syllabus Topics - Career Power",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNck5UczNzOVFCOHlUdjhkeUwweFRHQXFLTm9uN2k2aGVUSlJwNEtRVGlvaW9Ya1YyR0M4SjQ1bEdpdzk1Zjh3aWpQelh5UC1MVWVaVWNYbzU3RzNoZk9Wdi1zM19UTkhiVlJSaVJkbDdhYThiem5kaHRDVHZtSDcyYU5qcW1rTm8?oc=5",
-     "summary": "Telangana District Court Office Subordinate Syllabus 2027 and Exam Pattern, Syllabus Topics &nbsp;&nbsp; Career Power",
-     "date": "16 Dec 2026 08:27",
+     "title": "UGC NET 2026 December Admit Card Out, Download Hall Ticket and Check Exam Day Guidelines - Career Power",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yZjFhWTd6WGMzbjRndGNTQkVZTkdoWnhTT0oxWGpoZ1oxOEZLR0lSR2dJcElwQk13cFlEcDIxYVF5YkJnYkQ5UnJmczBIMWd2Zlota05wU0FpeTVYWlE4Sk1YcHhzU0QwbU1hc3hEa19DZw?oc=5",
+     "summary": "UGC NET 2026 December Admit Card Out, Download Hall Ticket and Check Exam Day Guidelines &nbsp;&nbsp; Career Power",
+     "date": "10 Dec 2026 13:30",
      "publisher": "Career Power"
-    },
-    {
-     "title": "IBPS RRB Clerk Cut Off 2026, Check Expected State-Wise and Previous Year Cut Off Marks - Adda247",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBibE51WktmRjNXQ19fLWIwY0U0M0FuOHpDcVBUSGlaTTh1VUlLTWRtTFQ5TVY5SzBKZS1kcWNYWkdwSlZreWxVdmZ4WkVpb2dMZlFhMDJNamNYcGdhMXA3S0Z3?oc=5",
-     "summary": "IBPS RRB Clerk Cut Off 2026, Check Expected State-Wise and Previous Year Cut Off Marks &nbsp;&nbsp; Adda247",
-     "date": "13 Dec 2026 13:30",
-     "publisher": "Adda247"
     },
     {
      "title": "UGC NET 2026 Exam Timings: Shift Timings, Dress Code, Gate Opening And Closing Time - Jagran Josh",
@@ -5598,11 +5496,11 @@
      "publisher": "Jagran Josh"
     },
     {
-     "title": "LIC ADO Notification 2026-27 Soon: 10000+ Vacancies, Eligibility, Salary, Application Dates - Adda247",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EMFgyNW5hY2JtZnA4NklwMmZkaTlwLVI1SFo4YzlWRTFCNW13aTJkb3dSZHQ4dVRyYmotQ1pQSDV6ZHlVQXNVckFrNk9DUQ?oc=5",
-     "summary": "LIC ADO Notification 2026-27 Soon: 10000+ Vacancies, Eligibility, Salary, Application Dates &nbsp;&nbsp; Adda247",
-     "date": "10 Dec 2026 13:30",
-     "publisher": "Adda247"
+     "title": "Telangana District Court Office Subordinate Syllabus 2027 and Exam Pattern, Syllabus Topics - Career Power",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNck5UczNzOVFCOHlUdjhkeUwweFRHQXFLTm9uN2k2aGVUSlJwNEtRVGlvaW9Ya1YyR0M4SjQ1bEdpdzk1Zjh3aWpQelh5UC1MVWVaVWNYbzU3RzNoZk9Wdi1zM19UTkhiVlJSaVJkbDdhYThiem5kaHRDVHZtSDcyYU5qcW1rTm8?oc=5",
+     "summary": "Telangana District Court Office Subordinate Syllabus 2027 and Exam Pattern, Syllabus Topics &nbsp;&nbsp; Career Power",
+     "date": "16 Dec 2026 08:27",
+     "publisher": "Career Power"
     }
    ]
   },
@@ -5742,20 +5640,6 @@
    "error": null,
    "items": [
     {
-     "title": "Saudi Arabia: Four workers injured in attack on LPG station in Khamis Mushait - Gulf Business",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlFWc0xBYkFCZFpfNzJibmx3eVl4dlpfcmd1a2tlVHdyanlnd2U0UEsxTzJ0VmxpU2ZvdTNndmc1TVJPXzFlVW1MUjFKS20wWWdISEg2MWg2YjBjQXBnR3ptaHpFbzBoSDhmQkxUbUlCNTdMTzlwaGV0MmRVYlNYRjk0NDV1U0FSOW1yXy14MENyTWREelZUVEdXeEpJWmJfLThXUnFSRmh6dXZ4YlBvNHV6MGdCeVRiZm1JZw?oc=5",
-     "summary": "Saudi Arabia: Four workers injured in attack on LPG station in Khamis Mushait &nbsp;&nbsp; Gulf Business",
-     "date": "09 Dec 2026 15:59",
-     "publisher": "Gulf Business"
-    },
-    {
-     "title": "AIIM buys Johannesburg data centre, launches digital infra platform - Dealroom",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHFVOE93R1VINE9SRDZBcm51QXcxQ1I4VTc1RHhtYUF1NjNQcW9EeEZPYXhlVkNWcURyZ3UzT2QwTlQ4T0dTYkg3NXVJNXB6M0FlR3BJNHAtdTBPeUN0a3ZZNVpRNGFSc2RoOThHZm9pN0VPc3N5cTFQcGpNQmxzYTlyT3c2b2pxZzRuc3ZrRlNJd0Q4aXFDc0tRVUViWkNCTVE?oc=5",
-     "summary": "AIIM buys Johannesburg data centre, launches digital infra platform &nbsp;&nbsp; Dealroom",
-     "date": "13 Dec 2026 21:25",
-     "publisher": "Dealroom"
-    },
-    {
      "title": "Jo Academy Buys Iraqi Edtech Corrsy and Launches ULA Iraq - أراجيك - Arageek",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc0YxTHBHclZuT1FVTmRvLUg0RF80d2FISElWbW1YVWV5cHA5UURNc1JsVGYzZGFUTklIUHZNQkpuTTYtdi1FWVBzbzdIUklXRUw1WVlsZ0ZOWEd3U0dyaDhMektsR0lka185UmlkUEQyVHk5NWl5TXJnaWIzZndwQ1pmUzAyLWo5ekpwbQ?oc=5",
      "summary": "Jo Academy Buys Iraqi Edtech Corrsy and Launches ULA Iraq &nbsp;&nbsp; أراجيك - Arageek",
@@ -5763,10 +5647,10 @@
      "publisher": "أراجيك - Arageek"
     },
     {
-     "title": "YouTube Dynamic Thumbnails: How They Work and How to Test - Digital Boom",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ybVRTZV91MHI3UU1PM3ZVVnFtSUFwT1lRdkhocXRTQ0hFeDVtcUw1SDNON0pFbUFFckV0NWRhZ21oVFk0bXl4X0RpbEU0Mk9OUjZWQnRDc0RKb3NiWUM1dkpkSXd2d0g2?oc=5",
-     "summary": "YouTube Dynamic Thumbnails: How They Work and How to Test &nbsp;&nbsp; Digital Boom",
-     "date": "09 Dec 2026 22:34",
+     "title": "AI Guesses Phone PINs From Video: What the Test Shows - Digital Boom",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWTzRhQkR2ZDJCYVYwS3RrbWxqdk5TeTFNVTZWcXBKaTgzOHlGek01YUZzRHJVODB1SkxxQml3amp2UWQyeEdxWk5mQU9FRjNZc09OY1JsR0tINlNlZ080ejIwRHhKZw?oc=5",
+     "summary": "AI Guesses Phone PINs From Video: What the Test Shows &nbsp;&nbsp; Digital Boom",
+     "date": "16 Dec 2026 15:46",
      "publisher": "Digital Boom"
     },
     {
@@ -5775,6 +5659,13 @@
      "summary": "30-Minute TB Test Wins Clearance in the Country Hit Hardest by the Disease &nbsp;&nbsp; The Globe and Mail",
      "date": "10 Dec 2026 11:05",
      "publisher": "The Globe and Mail"
+    },
+    {
+     "title": "Instagram, WhatsApp and Facebook Down? What Meta Says - Digital Boom",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xVjdxRFAtcGpLYS1YM21rdVgwUUg4ZGdkaUlmM3lrR0l3Vk9rSTlhYXZHMXJSTlM2SHdBeHlibzBaMWh0QmpiRlRHTWNxaUVsMk5XWHRoSENGbElLYTh4ekR2WlFRajhlOEFLRGk4dVVBMV83ckpWYUxB?oc=5",
+     "summary": "Instagram, WhatsApp and Facebook Down? What Meta Says &nbsp;&nbsp; Digital Boom",
+     "date": "14 Dec 2026 11:05",
+     "publisher": "Digital Boom"
     },
     {
      "title": "Netflix Free Trial 2026: Not in the US, Cheapest Way to Try - Digital Boom",
@@ -5788,13 +5679,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yckhOYWFnQnVKWlBhUjhvME1IclpzTEQ2V0VLZjR5UXFTU1dMVURqdFRIQjFFdDNsTHN0YTdWTkVzUGt3MHlEMnl4dlgzRlc1eC1lMnNyazdzXzlYZ3Z1enNva0pMZw?oc=5",
      "summary": "Apple Health Lab Tests: What the $119 Quest Panel Includes &nbsp;&nbsp; Digital Boom",
      "date": "15 Dec 2026 11:14",
-     "publisher": "Digital Boom"
-    },
-    {
-     "title": "Disney Plus Free Trial: Is There One and What to Do - Digital Boom",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90TXBTb2NwLVRQaWdFcEYtOV9YMWMtcFowQ3B5UnoyWkRtT2F5UHZ1ZmlpZFRIOEFZbGt1SElLNHFDS09tVG1oTUhkaDNiWHRpRnRmMmthbmpJcjNzY19wa1pjM3NDUQ?oc=5",
-     "summary": "Disney Plus Free Trial: Is There One and What to Do &nbsp;&nbsp; Digital Boom",
-     "date": "14 Dec 2026 09:11",
      "publisher": "Digital Boom"
     },
     {
@@ -5857,6 +5741,13 @@
    "error": null,
    "items": [
     {
+     "title": "CBSE Board Exams 2027: Date Sheet (OUT), Check Dates, Sample Papers, Syllabus - Shiksha.com",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53UnhwWnJGdzhqMVhwWjhyQ2toYVE5a1l5cktpSE9wZXdRa0g3cFhjeXlNajhvQ0VEejNqa0tFNnhGWkNOb1ViYWNiaDV4QmE0V1lr?oc=5",
+     "summary": "CBSE Board Exams 2027: Date Sheet (OUT), Check Dates, Sample Papers, Syllabus &nbsp;&nbsp; Shiksha.com",
+     "date": "10 Dec 2026 13:30",
+     "publisher": "Shiksha.com"
+    },
+    {
      "title": "FDA Approves GRAIL’s Multi-Cancer Blood Test, With Potential for Ovarian Cancer Detection - Femtech Insider",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmg0Q3VaSUNnSEptdEZTM05BdC1BZU0tVFNEY2NxQzV6Tkl2YjA3ckxqaGE5cFdxTXRMLThRV3ZQLTRHZjYyd1dvdy03ZmN4UGdKYWFmWUtkRkJpOHZEVzRSb05kcXV4OTl2Ny1WRldDRENXeWZXUy0tbDVKaEFYUnNwbDZvYU15bW9VWGdmTDFxeF9qRVk3LVBNYTJWTS1yN1JHeFU2aVRzU0QxUjFrbDg5QVJQZw?oc=5",
      "summary": "FDA Approves GRAIL’s Multi-Cancer Blood Test, With Potential for Ovarian Cancer Detection &nbsp;&nbsp; Femtech Insider",
@@ -5914,18 +5805,18 @@
      "publisher": "Peoples Gazette Nigeria"
     },
     {
-     "title": "JAMB approves 990 CBT centres for 2027 UTME - The Guardian Nigeria News",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hWVhSVXRrTFlaaTZmcF9CSlE2OEQtN3BGVlVMQmJlb1I1cUZ3QnZoV2I2WXkxVU4xNUE2dkJMMjd4ZlhUWWIxWXFQcVlxMDRuZ29aVkIzODRRSEJRWGVxb1pPNXg5ZDBPM0l1RWd5WXRNdUxoY0lLaDRLYVRycGc?oc=5",
-     "summary": "JAMB approves 990 CBT centres for 2027 UTME &nbsp;&nbsp; The Guardian Nigeria News",
-     "date": "10 Dec 2026 08:30",
-     "publisher": "The Guardian Nigeria News"
-    },
-    {
      "title": "WAEC: 45% of private candidates secure five credits, including English, Maths, 2,057 results withheld - The Sun Nigeria",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjRvTUJIVDhhMHE3MGNKVnNHRU44c3lSMzhWOGV2dkQzaEM0TXE0azJ4dUM5OWJKem5ITXFZNGhRdy1wbjRPZEtSMnd5VXJtRXlsNWZLZzB4Si1sYi1IWWpvZGNmdjJ2QWtuUmo3d3pkc0hXX3JhQjRlWk8wZEpBMFVOd0wtMC0wQ0RITUE3eDhOUDlPMUJjcXZkU3gzTEFJaktIbTlWd1JFRWJBS0RnbUVFcHc?oc=5",
      "summary": "WAEC: 45% of private candidates secure five credits, including English, Maths, 2,057 results withheld &nbsp;&nbsp; The Sun Nigeria",
      "date": "16 Dec 2026 06:42",
      "publisher": "The Sun Nigeria"
+    },
+    {
+     "title": "JAMB approves 990 CBT centres for 2027 UTME - The Guardian Nigeria News",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hWVhSVXRrTFlaaTZmcF9CSlE2OEQtN3BGVlVMQmJlb1I1cUZ3QnZoV2I2WXkxVU4xNUE2dkJMMjd4ZlhUWWIxWXFQcVlxMDRuZ29aVkIzODRRSEJRWGVxb1pPNXg5ZDBPM0l1RWd5WXRNdUxoY0lLaDRLYVRycGc?oc=5",
+     "summary": "JAMB approves 990 CBT centres for 2027 UTME &nbsp;&nbsp; The Guardian Nigeria News",
+     "date": "10 Dec 2026 08:30",
+     "publisher": "The Guardian Nigeria News"
     },
     {
      "title": "JAMB introduces enhanced tool to prevent wrong UTME subject combinations - Tribune Online",
@@ -5942,18 +5833,18 @@
      "publisher": "The Times of India"
     },
     {
+     "title": "WAEC Releases 2026 2nd Series CB-WASSCE, Withholds Results of 2,057 Candidates - thebossnewspapers.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDRFTGpiZGtLei1HeWhSRWdNVUI0eFRwWW1VS0JlRXNHVEZNUHRfZ0N3NUlGRUhrWXNKcHlZUldQbFdZWjg3VjJoREtjQ0oxVzdfQTZTOHBoSWo3TTJLTnFvN1JMZzlMVDYyMTJHcG5BMjFRM1N4aGQ3Y1JTbUtlUzJmd2Vqd3JlVFJPekFYRmVGUnJ0dzVGc1poT3BnajlQblBUN1pnZkRVa1FseTBWdUtB?oc=5",
+     "summary": "WAEC Releases 2026 2nd Series CB-WASSCE, Withholds Results of 2,057 Candidates &nbsp;&nbsp; thebossnewspapers.com",
+     "date": "16 Dec 2026 16:08",
+     "publisher": "thebossnewspapers.com"
+    },
+    {
      "title": "WAEC Releases 2026 Private WASSCE Results, Withholds 2,057 Over Exam Malpractice - Sahara Reporters",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTFnNkJwS2FPWmpYMGpSR2F0c0VsdzlPdjdxSThiTVU0MFc0eW1FeHhWNENVNVNHV2RCUVJ3TFN3OXh6bjBYVmxaQWVfQ3lPQmNzU2VkYU1SVjBEdEJuMDlXb2pZYjAyMUJmZC1xZTBlNWJIQWVWanVDOS1kM0NlamxOa3E2a0gzb2RRaWF4MEZ4LXZJT01VQXA1M3FvRnZobUZqWGwyVVVneTRpWjBXVUtQRVFaUmFZ?oc=5",
      "summary": "WAEC Releases 2026 Private WASSCE Results, Withholds 2,057 Over Exam Malpractice &nbsp;&nbsp; Sahara Reporters",
      "date": "15 Dec 2026 23:06",
      "publisher": "Sahara Reporters"
-    },
-    {
-     "title": "How to Check Your 2026 CB-WASSCE Results, 45.68% Secure Five Credits Including English, Mathematics - Techeconomy",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UVRieDg4RVlxNVNDUjk1TVl1VFU0M2w2MVJURnJwU1RDNXlnd2pJY0xDTW1nOWV0V0Vtd1lTbFo3ajFVWVFBLUNoUDBtanRIOEF5aHBSSTZBdmFhdmd1aVJPUlhDMVFzeTNYMXhtNko?oc=5",
-     "summary": "How to Check Your 2026 CB-WASSCE Results, 45.68% Secure Five Credits Including English, Mathematics &nbsp;&nbsp; Techeconomy",
-     "date": "16 Dec 2026 12:42",
-     "publisher": "Techeconomy"
     },
     {
      "title": "Oyo, Anambra, Plateau, four others produce top WASSCE performers - Punch Newspapers",
@@ -5970,11 +5861,11 @@
      "publisher": "Tribune Online"
     },
     {
-     "title": "2027 UTME: JAMB’s new pre-registration platform attracts over 205,000 candidates - edugist.org",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0lyUlp6ZHpyU1FWTVV2SmhhdTBZM2g4YVlCaTVjVHh5b1BzS2pZUGpEbkFQWkdvUjNlN0FjRHVrcEhnRnZDbDhGUG9ocDdmaVRUa2twbFlTSjF5c3BwYk52MkZRSjl3ODJpSVZLdVkyLXR2VllRcG1fRFpUbWFSTzNXWU03c0hqcDZFbVRMaUJVXzZQTVFsV3VVT2thVFE?oc=5",
-     "summary": "2027 UTME: JAMB’s new pre-registration platform attracts over 205,000 candidates &nbsp;&nbsp; edugist.org",
-     "date": "15 Dec 2026 19:30",
-     "publisher": "edugist.org"
+     "title": "2027 WASSCE CBT remains optional for candidates — WAEC - Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xTDBHV0tNQlJfNURTd2xaQ2NaQzMwMGowNFZObkVKdnVJU3B4ZkxBYjBvYmxsWm1GbVBTM2c5ZEdEVjZwVmpVOGNoLXFwR2s?oc=5",
+     "summary": "2027 WASSCE CBT remains optional for candidates — WAEC &nbsp;&nbsp; Tribune Online",
+     "date": "14 Dec 2026 08:25",
+     "publisher": "Tribune Online"
     }
    ]
   },
@@ -6119,11 +6010,11 @@
      "publisher": "Военное дело"
     },
     {
-     "title": "AI could surpass humans by late 2028: Anthropic - Taipei Times",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTzc1dGdtZk5JX1RCenIzdUJ4cnNaVGV4MHhlV1hna3RzZFhYNUhydWdKUFoxc3UyMGRvV0UxclBka1VoR0lMeWxHSVhEQXE5N0dMQUduT1BITFdlc2twa1BTdVJjeFFCN1hHZGYwRFM3bnpYNDFDdQ?oc=5",
-     "summary": "AI could surpass humans by late 2028: Anthropic &nbsp;&nbsp; Taipei Times",
-     "date": "11 Dec 2026 21:30",
-     "publisher": "Taipei Times"
+     "title": "AI could surpass human capabilities in 2028 - Anthropic - RTE.ie",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEdU5CVFhXYWVHNWFmTFJMWlFzcTd6OUlHa2k4a2JJVUdWNWtzZnJ1TVktS2ZjY21LVHRRVzYxVlhaRDk5YWZodkhyU1VjY2wtNWU2M3c2STlUYXRhYV96X3hDdmlvUQ?oc=5",
+     "summary": "AI could surpass human capabilities in 2028 - Anthropic &nbsp;&nbsp; RTE.ie",
+     "date": "11 Dec 2026 12:26",
+     "publisher": "RTE.ie"
     },
     {
      "title": "Huawei chip surge to drive domestic shift in China AI spending: Nomura - South China Morning Post",
@@ -6133,18 +6024,18 @@
      "publisher": "South China Morning Post"
     },
     {
-     "title": "AI could surpass human capabilities in 2028 - Anthropic - RTE.ie",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEdU5CVFhXYWVHNWFmTFJMWlFzcTd6OUlHa2k4a2JJVUdWNWtzZnJ1TVktS2ZjY21LVHRRVzYxVlhaRDk5YWZodkhyU1VjY2wtNWU2M3c2STlUYXRhYV96X3hDdmlvUQ?oc=5",
-     "summary": "AI could surpass human capabilities in 2028 - Anthropic &nbsp;&nbsp; RTE.ie",
-     "date": "11 Dec 2026 12:26",
-     "publisher": "RTE.ie"
-    },
-    {
      "title": "Update: DRC Ebola cases surpass 13,000 as conflict disrupts humanitarian response - ITIJ",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmhxNFBLZUtscWc0NTZlLWtaVExXSjUzUjBxcHgwcnlCeG1zNHoteE5aSXVvZ2k4RlBCZERvWG1KQ0lWTmFsQWY5YVlfTUxBeTdsbXViV0VjRzRubTFTMzlZZ09PMjNfb1RkUm0zeG9UZlVmZGhzRk9oRVVSaEh4NEh6d2tpNEQtMXFmWnVUeGdyanpUbFpKU0p1cHBzMjVRdG9PSm1BY1B0Z3lFWHc?oc=5",
      "summary": "Update: DRC Ebola cases surpass 13,000 as conflict disrupts humanitarian response &nbsp;&nbsp; ITIJ",
      "date": "14 Dec 2026 17:36",
      "publisher": "ITIJ"
+    },
+    {
+     "title": "AI could surpass humans by late 2028: Anthropic - Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTzc1dGdtZk5JX1RCenIzdUJ4cnNaVGV4MHhlV1hna3RzZFhYNUhydWdKUFoxc3UyMGRvV0UxclBka1VoR0lMeWxHSVhEQXE5N0dMQUduT1BITFdlc2twa1BTdVJjeFFCN1hHZGYwRFM3bnpYNDFDdQ?oc=5",
+     "summary": "AI could surpass humans by late 2028: Anthropic &nbsp;&nbsp; Taipei Times",
+     "date": "11 Dec 2026 21:30",
+     "publisher": "Taipei Times"
     },
     {
      "title": "Musk Speaks Out Twice in 24 Hours: Most of China's New Power Comes From Solar, Which Will Surpass Coal Within 3-4 Years - BigGo Finance",
@@ -6175,18 +6066,18 @@
      "publisher": "EIN News"
     },
     {
-     "title": "World gold prices surpassed the $3,800/oz mark following the Fed's interest rate hike. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkdNdGpQX3dRMG9Jak0zaGZPVmpibjdGa0VSc2dmUDVDamdhb05icHZrU2ZJbHdka2kwa2xWa1hXUUNQOFgzeDlBZXkzUEJWRGk3LVo0TEJWNDIwMnNfRVExcDB6aUJFSThxUVBRT19ROG13Z0ZnbEREdWNqOW1TYnFHZU1ERGplQUtzcWcwaTlUMDBJdVNkX05DZ1EwRVZjb3dR?oc=5",
-     "summary": "World gold prices surpassed the $3,800/oz mark following the Fed's interest rate hike. &nbsp;&nbsp; Vietnam.vn",
-     "date": "10 Dec 2026 10:10",
-     "publisher": "Vietnam.vn"
-    },
-    {
      "title": "Binance Sees $9.3 Billion Decline in Bitcoin Open Interest as Whale Inflows Exceed $10 Billion - Kriptofoni",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ub1JZSDRNV19MN3IxQ09Vc1dJSFk3dmpPLXBuSU9ZTDdpekEyYVBtQ2hiZVo0T1NOVEJhb1M4YzhaWmZwd2w0Z2N5cHktMTFRNGUwSUp0MXVCZ05nUTVWSFdTdW5qSFdaSWIwY2ZnRWJsdWVUQ19WTmtCVnhQWG8?oc=5",
      "summary": "Binance Sees $9.3 Billion Decline in Bitcoin Open Interest as Whale Inflows Exceed $10 Billion &nbsp;&nbsp; Kriptofoni",
      "date": "14 Dec 2026 15:52",
      "publisher": "Kriptofoni"
+    },
+    {
+     "title": "World gold prices surpassed the $3,800/oz mark following the Fed's interest rate hike. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkdNdGpQX3dRMG9Jak0zaGZPVmpibjdGa0VSc2dmUDVDamdhb05icHZrU2ZJbHdka2kwa2xWa1hXUUNQOFgzeDlBZXkzUEJWRGk3LVo0TEJWNDIwMnNfRVExcDB6aUJFSThxUVBRT19ROG13Z0ZnbEREdWNqOW1TYnFHZU1ERGplQUtzcWcwaTlUMDBJdVNkX05DZ1EwRVZjb3dR?oc=5",
+     "summary": "World gold prices surpassed the $3,800/oz mark following the Fed's interest rate hike. &nbsp;&nbsp; Vietnam.vn",
+     "date": "10 Dec 2026 10:10",
+     "publisher": "Vietnam.vn"
     },
     {
      "title": "Seoul Ranks Fifth in Global City Competitiveness for First Time, Surpassing Singapore - 매일경제",
@@ -6196,11 +6087,11 @@
      "publisher": "매일경제"
     },
     {
-     "title": "Mbappe Surpasses Messi With 459 Career Goals Before Turning 28 - Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NmRpVVpEWnBCenZHbzNmTkJJaFotS19xb0kySW5OWHU2U1J2cEE2V3hvRWFkSmxETkdnelNEdnVQbnJrRXJndWRYZkptQTdXa2Yzc3RzdkpqeFNaeGU3ZFpIOEo1MnAxT2NhbF9OQTY?oc=5",
-     "summary": "Mbappe Surpasses Messi With 459 Career Goals Before Turning 28 &nbsp;&nbsp; Demokratis.co.id",
-     "date": "14 Dec 2026 03:38",
-     "publisher": "Demokratis.co.id"
+     "title": "Belize's murder toll surpasses 2025 total - Caribbean National Weekly",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2NQVjd5a1pCN0FfYzBlbGlkQ1BLdU9CTE9QUml0VnlBbi11alZyakFkaFVSV3hHbGNsa3lQWUpIUV9VZS1sYkRzQ21uZGt2bDU5U1pwMXlwdkNaUVhkUG05YUxBZjVFY3hVNjR0d18wS0ZSVFhfbWJpN2lOSlVETjJjcjZDUkItdTJKa2JaVQ?oc=5",
+     "summary": "Belize's murder toll surpasses 2025 total &nbsp;&nbsp; Caribbean National Weekly",
+     "date": "15 Dec 2026 23:31",
+     "publisher": "Caribbean National Weekly"
     }
    ]
   },
@@ -6334,13 +6225,6 @@
      "publisher": "edugist.org"
     },
     {
-     "title": "2026 CBT WASSCE: How private candidates can check their results - Vanguard News",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcUp6cW5JX0E0amhYNlRsc05kT3pJeENvTURXQjM2N0lmcDBrbFdVWlV5Zi1hbTRqNWpTUThBNlBQeFRRR0otdGNjUHZtREcxaXFtOHJncWE1Y01ZcUxEczlhbkw1Q1p5NHVkc2J6aTloU0pYSHBhQWdkM080Q3lDRUdHQTBPTmpFZ1BMenU0WDc5ODg2YnEzcTZhaWtGNkI40gGmAUFVX3lxTE5Xb3huVXBBTWQxUlVkMjdENUdSWWI5eTdDa1Z6NnV6MS16ZVpWdE5FTEh5RjVLcEtCUGZzX3RaVV9GS090UGluMm5rbmdYUnViRHF5dlh5cVJxNk9zN196WjZXX1Q5QlhOaUthTU51TFRvT0xlVWNRMmZ1UVB6eExlckhmVzJVQ3BQSVFjZkU2dDhGU00tcGFMWUFyYkp6R2lPaEQ4RkE?oc=5",
-     "summary": "2026 CBT WASSCE: How private candidates can check their results &nbsp;&nbsp; Vanguard News",
-     "date": "15 Dec 2026 21:38",
-     "publisher": "Vanguard News"
-    },
-    {
      "title": "WAEC targets 80% rise in schools taking CBT exams in 2027 - TheCable",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0ppSk9Kd0dXd1NVSlEyMDJLbDBtSjgzdnRfYmI1T1ZuUDdPUmxITVhQTU9kZkt0akZMa3JHNFdNWHZJNUVUb0p3bXRITnZ1U0ZWMDA5eWFtOHlLWFd6MEU3QnI3cGs3MnV6WTdFbjZ5R2R3cXFJOXJvZmVuODFuOUkwekJaSHph?oc=5",
      "summary": "WAEC targets 80% rise in schools taking CBT exams in 2027 &nbsp;&nbsp; TheCable",
@@ -6348,25 +6232,18 @@
      "publisher": "TheCable"
     },
     {
-     "title": "2027 WASSCE CBT remains optional for candidates — WAEC - Tribune Online",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xTDBHV0tNQlJfNURTd2xaQ2NaQzMwMGowNFZObkVKdnVJU3B4ZkxBYjBvYmxsWm1GbVBTM2c5ZEdEVjZwVmpVOGNoLXFwR2s?oc=5",
-     "summary": "2027 WASSCE CBT remains optional for candidates — WAEC &nbsp;&nbsp; Tribune Online",
-     "date": "14 Dec 2026 08:25",
-     "publisher": "Tribune Online"
-    },
-    {
-     "title": "WAEC rewards top 2025 WASSCE candidates, schools across Nigeria - Legit.ng",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWcyRE9qbWYxZEEtcXVQbUdlZ21Dd0V4aURHd0VfNDRoZmMyRTUwUkEzQlZaMGVNbmhvOHBLeGZSN19vT1M0ajVBSnJaNWg2NjVsX0o3SFBwVFBYcWhYLXRKOGJVWWlrYXBISFAxc1o3QWh6QkxESFpjQ2VoUXZyZnNhekZtWjFsQnpGaDlSMGN2SUszSHU0Z0t2OA?oc=5",
-     "summary": "WAEC rewards top 2025 WASSCE candidates, schools across Nigeria &nbsp;&nbsp; Legit.ng",
-     "date": "11 Dec 2026 14:50",
-     "publisher": "Legit.ng"
-    },
-    {
      "title": "WAEC makes CBT optional for 2027 WASSCE candidates - Tribune Online",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjJldHhERmZBbnY5QUtCYzdqVVZ2WWJzTkJxT0pPRHFWcVdYTVZUekJkWTZrMzFGN05fQnVmSGxLQzgwbHpZNHpnVnUzRFJVVFVIWFdqbGxtT3UtYmdqUTBNckZ1N0RycWtGYk9ZTUduQ0t0cnFmQ1RTS2VjUUJpTGQ1U21OUQ?oc=5",
      "summary": "WAEC makes CBT optional for 2027 WASSCE candidates &nbsp;&nbsp; Tribune Online",
      "date": "13 Dec 2026 19:33",
      "publisher": "Tribune Online"
+    },
+    {
+     "title": "2026 CBT WASSCE: How private candidates can check their results - Vanguard News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV294blVwQU1kMVJVZDI3RDVHUlliOXk3Q2tWejZ1ejEtemVaVnRORUxIeUY1S3BLQlBmc190WlVfRktPdFBpbjJua25nWFJ1YkRxeXZYeXFScTZPczdfelo2V19UOUJYTmlLYU1OdUxUb09MZVVjUTJmdVFQenhMZXJIZlcyVUNwUElRY2ZFNnQ4RlNNLXBhTFlBcmJKekdpT2hEOEZB0gGmAUFVX3lxTE5Xb3huVXBBTWQxUlVkMjdENUdSWWI5eTdDa1Z6NnV6MS16ZVpWdE5FTEh5RjVLcEtCUGZzX3RaVV9GS090UGluMm5rbmdYUnViRHF5dlh5cVJxNk9zN196WjZXX1Q5QlhOaUthTU51TFRvT0xlVWNRMmZ1UVB6eExlckhmVzJVQ3BQSVFjZkU2dDhGU00tcGFMWUFyYkp6R2lPaEQ4RkE?oc=5",
+     "summary": "2026 CBT WASSCE: How private candidates can check their results &nbsp;&nbsp; Vanguard News",
+     "date": "15 Dec 2026 21:41",
+     "publisher": "Vanguard News"
     },
     {
      "title": "A Computer Cannot Teach a Child to Write: WAEC’s CBT drive and Nigeria’s education crisis - Law and Society Magazine.",
@@ -6381,6 +6258,20 @@
      "summary": "WAEC Opens 2027 WASSCE Registration, Announces Hybrid Examination Format &nbsp;&nbsp; The Trumpet Newspaper",
      "date": "11 Dec 2026 20:30",
      "publisher": "The Trumpet Newspaper"
+    },
+    {
+     "title": "WAEC rewards top 2025 WASSCE candidates, schools across Nigeria - Legit.ng",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWcyRE9qbWYxZEEtcXVQbUdlZ21Dd0V4aURHd0VfNDRoZmMyRTUwUkEzQlZaMGVNbmhvOHBLeGZSN19vT1M0ajVBSnJaNWg2NjVsX0o3SFBwVFBYcWhYLXRKOGJVWWlrYXBISFAxc1o3QWh6QkxESFpjQ2VoUXZyZnNhekZtWjFsQnpGaDlSMGN2SUszSHU0Z0t2OA?oc=5",
+     "summary": "WAEC rewards top 2025 WASSCE candidates, schools across Nigeria &nbsp;&nbsp; Legit.ng",
+     "date": "11 Dec 2026 14:50",
+     "publisher": "Legit.ng"
+    },
+    {
+     "title": "2027 WASSCE CBT remains optional for candidates — WAEC - Tribune Online",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xTDBHV0tNQlJfNURTd2xaQ2NaQzMwMGowNFZObkVKdnVJU3B4ZkxBYjBvYmxsWm1GbVBTM2c5ZEdEVjZwVmpVOGNoLXFwR2s?oc=5",
+     "summary": "2027 WASSCE CBT remains optional for candidates — WAEC &nbsp;&nbsp; Tribune Online",
+     "date": "14 Dec 2026 08:25",
+     "publisher": "Tribune Online"
     }
    ]
   },
@@ -6432,6 +6323,13 @@
      "summary": "MPSC exam probe: Appointment of 258 agriculture service candidates put on hold | Hindustan Times &nbsp;&nbsp; Hindustan Times",
      "date": "10 Dec 2026 07:36",
      "publisher": "Hindustan Times"
+    },
+    {
+     "title": "Cong’s student wing seeks judicial probe into Mizoram PSC ‘irregularities’ - ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3kwMHZlNDJpWHFOdXliMkpEeTZHWkJXQXRUYzFLMFU3SmtJRVR3VVlqTjhJeUpyN29ubmtTdWZIQUREOVh0OU1wYkE4TXpQWDVyQzJoZnpyT2cyQk1QRUwtQWQ4TmljRGpDMUtORDMzRko5Znl4RXhhbTJUdVlMSzMzT09td01JU0RHdnozSkRVenQ4aE5Oc2ZzUnlIdTVYYl9Selg2bVd4UdIBrwFBVV95cUxNYVhRc1ZQTWdMRkEwektMeWMzaW5ETzd4cjhMRXQ4Q2ZDVDd6T3kyOHFlZHVfa1BzTXh4aTVWd3BySW8xVXdUQl9wTlpLZWppUmZFSjhfc2Y1dktXMXgycUoyR1JWMEZxMFlkcHZHcG9UaE5vNzY5YnkzZkl3YkMyc2dXWEpCVlRmcmpoU2VvY3dRclZudm1pOGQ4VGlOb3l0RHR0MGxxVlRKYl83cnFB?oc=5",
+     "summary": "Cong’s student wing seeks judicial probe into Mizoram PSC ‘irregularities’ &nbsp;&nbsp; ThePrint",
+     "date": "16 Dec 2026 16:17",
+     "publisher": "ThePrint"
     },
     {
      "title": "Pune engineer Shrikrishna Gunjal suspended over harassment row - Howl.Link",
@@ -6556,18 +6454,18 @@
      "publisher": "The Times of India"
     },
     {
-     "title": "Centre to decide on online NEET format in 10 days, says Pralhad Joshi - Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDZ4SmFnV0RXNkQyWXN5YkNfY2w4b1FXeG9xOFNIWXZ1WWNHbVJGaTlPODV2U3dtMlBMOTRXMFl5b1U4VThOV195N2JWeVBxbXQ1UDFXNHN4dW1kbkM2YVRIMGIxN2pFdEtvd01ua0tJVzFuV2FKekdveGc4TjdCcWNjZWM3Tll2NzA4MWlmRGRaWTVGS3kwcnZXcHRFVVJLdUF4Q3EtRE1pallESjRmNDlBdnAtbENvMVU0V1BoME5MdVNKenhNZ0VFYkdTdXVRTk9v0gHTAUFVX3lxTE9ENnhKYWdXRFc2RDJZc3liQ19jbDhvUVd4b3E4U0hZdnVZY0dtUkZpOU84NXZTd20yUEw5NFcwWXlvVThVOE5XX3k3YlZ5UHFtdDVQMVc0c3h1bWRuQzZhVEgwYjE3akV0S293TW5rS0lXMW5XYUp6R294ZzhON0JxY2NlYzdOWXY3MDgxaWZEZFpZNUZLeTBydldwdEVVUkt1QXhDcS1ETWlqWURKNGY0OUF2cC1sQ28xVTRXUGgwTkx1U0p6eE1nRUViR1N1dVFOT28?oc=5",
-     "summary": "Centre to decide on online NEET format in 10 days, says Pralhad Joshi &nbsp;&nbsp; Business Standard",
-     "date": "11 Dec 2026 20:57",
-     "publisher": "Business Standard"
-    },
-    {
      "title": "Ready to hold NEET UG in paper and pen or computer mode, NTA tells court - The Indian Express",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV251N1JoY1dQdENUWGJqcFNFaG9CMmFId3BmMS13YzVEN0xyTTNCbF9vQngxVFFjcE1hbHY0R3oxcUZqeTdrZlR2QWJpVXBNdlZObTllZ29JUk5UMkxRWkNjQ3hLdmNHeFFPdzdoZ190ckNmTnFsMzBEQlBWR3M5dUdxR3lfOFJIWjFZV2hkRUQ2aHZDeFJUaUY0d1A0V0FkTXMzamM3V3czbzlIOUc0cVAwQmlGSEh1UWcwWUlZUFVtajU3OWx5a0JUaWlnd2padDR4TGcyY9IB1wFBVV95cUxOV251N1JoY1dQdENUWGJqcFNFaG9CMmFId3BmMS13YzVEN0xyTTNCbF9vQngxVFFjcE1hbHY0R3oxcUZqeTdrZlR2QWJpVXBNdlZObTllZ29JUk5UMkxRWkNjQ3hLdmNHeFFPdzdoZ190ckNmTnFsMzBEQlBWR3M5dUdxR3lfOFJIWjFZV2hkRUQ2aHZDeFJUaUY0d1A0V0FkTXMzamM3V3czbzlIOUc0cVAwQmlGSEh1UWcwWUlZUFVtajU3OWx5a0JUaWlnd2padDR4TGcyYw?oc=5",
      "summary": "Ready to hold NEET UG in paper and pen or computer mode, NTA tells court &nbsp;&nbsp; The Indian Express",
      "date": "14 Dec 2026 16:42",
      "publisher": "The Indian Express"
+    },
+    {
+     "title": "Centre to decide on online NEET format in 10 days, says Pralhad Joshi - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDZ4SmFnV0RXNkQyWXN5YkNfY2w4b1FXeG9xOFNIWXZ1WWNHbVJGaTlPODV2U3dtMlBMOTRXMFl5b1U4VThOV195N2JWeVBxbXQ1UDFXNHN4dW1kbkM2YVRIMGIxN2pFdEtvd01ua0tJVzFuV2FKekdveGc4TjdCcWNjZWM3Tll2NzA4MWlmRGRaWTVGS3kwcnZXcHRFVVJLdUF4Q3EtRE1pallESjRmNDlBdnAtbENvMVU0V1BoME5MdVNKenhNZ0VFYkdTdXVRTk9v0gHTAUFVX3lxTE9ENnhKYWdXRFc2RDJZc3liQ19jbDhvUVd4b3E4U0hZdnVZY0dtUkZpOU84NXZTd20yUEw5NFcwWXlvVThVOE5XX3k3YlZ5UHFtdDVQMVc0c3h1bWRuQzZhVEgwYjE3akV0S293TW5rS0lXMW5XYUp6R294ZzhON0JxY2NlYzdOWXY3MDgxaWZEZFpZNUZLeTBydldwdEVVUkt1QXhDcS1ETWlqWURKNGY0OUF2cC1sQ28xVTRXUGgwTkx1U0p6eE1nRUViR1N1dVFOT28?oc=5",
+     "summary": "Centre to decide on online NEET format in 10 days, says Pralhad Joshi &nbsp;&nbsp; Business Standard",
+     "date": "11 Dec 2026 20:57",
+     "publisher": "Business Standard"
     },
     {
      "title": "NTA set to conduct NEET UG 2027 exam in both online and offline modes - FlipItMoney",
@@ -6620,6 +6518,13 @@
      "publisher": "The Indian Express"
     },
     {
+     "title": "NEET PG Exam 2026: Counselling, Round 3 Choice Filling Extended, Seat Allotment Result - Careers360",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLZFFZcV91cWl3OV9DOHFRNWpNYWxUMXZnWEE1YTgyZGtFcFpEcldIRVNmX0Rta0ZCNG5qTENwby1QNk1CZnBMMnBlXzluVmpDSkplYk1SVHU?oc=5",
+     "summary": "NEET PG Exam 2026: Counselling, Round 3 Choice Filling Extended, Seat Allotment Result &nbsp;&nbsp; Careers360",
+     "date": "14 Dec 2026 13:30",
+     "publisher": "Careers360"
+    },
+    {
      "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
      "summary": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result &nbsp;&nbsp; Careers360",
@@ -6654,7 +6559,15 @@
    "url": "https://news.google.com/rss/search?q=Pearson%20Workera%20ITS%20acquisition%20assessment%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en",
    "status": 200,
    "error": null,
-   "items": []
+   "items": [
+    {
+     "title": "FTSE 100 Firm Pearson (LSE:PSON) Faster Third-Quarter Growth and Virtual Learning Shine - Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2ZoTHBnZlVmQXRwM0pCakJhV0M5N3U4TkVMZ3RCNXMxUHZ3Zk11RFZWYnl5RXk4aEppejk1UnpwSXB0cjBTek12V0hYeFZGYURzRXVuYWlHcHRNYzhrZjdyVkJSckRTUEFHYk1QbkNrTUVkcnl0SlFPY3pHMDVuNHZyNDJfWFU5STIxeDVHckx6NmlDc2ZXLVpDcUljUE5kQmRoano0WW1fZk11QUhWOXdDbHZQV0dxTUYzc3NnYUlNQnppcVZ3?oc=5",
+     "summary": "FTSE 100 Firm Pearson (LSE:PSON) Faster Third-Quarter Growth and Virtual Learning Shine &nbsp;&nbsp; Kalkine Media",
+     "date": "14 Dec 2026 22:19",
+     "publisher": "Kalkine Media"
+    }
+   ]
   },
   {
    "name": "News search: Inspera AI-assisted marking Graide",
@@ -6797,18 +6710,18 @@
    "error": null,
    "items": [
     {
-     "title": "Industrial asset management: AT Group’s technology approach - Inspenet",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FdUhvbUpyR0Z6WVJ0QXpYMXdoTXZxWG9PR3RVZFlWNnNkblpSN2d3Rms1MnpvVFp5T2FlbzFXc3J4aFN3NUJCUmJNU0lOY090Z01YS1BaX29nOFllNHNxVE5za2FIZVA3V044WUtsNElmQWhWenVuX0NLYVRnUQ?oc=5",
-     "summary": "Industrial asset management: AT Group’s technology approach &nbsp;&nbsp; Inspenet",
-     "date": "10 Dec 2026 00:18",
-     "publisher": "Inspenet"
-    },
-    {
      "title": "S&P's BBB(v) Vault Risk Assessment for Steakhouse Prime USDC Rests on One Stress Assumption - Disruption Banking",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHVuY1dZaG56T2dMaHBGY09SeVprb0thOGVsTHJraWtqbmVKTmxDakwzWHBTclM0R3gtN0NNY2VzQU9xNkRVRG5hT1p2UjN6aEJ1c043aFZaR1I4MGdncGgwSVpfZ3ByUDRJeE84N3hwaVg4QUNEZEF2aVZwc0dGeml0ck5PcElXTndzSEZTM1p1ZDZCYjROMElBM0lsNW02bVJwY3V1NXZsaUlqVEZUOGdRU2h1UEhwMTY5ajBYTU1INGt2YTR4aDJqY0RlUQ?oc=5",
      "summary": "S&P's BBB(v) Vault Risk Assessment for Steakhouse Prime USDC Rests on One Stress Assumption &nbsp;&nbsp; Disruption Banking",
      "date": "09 Dec 2026 20:25",
      "publisher": "Disruption Banking"
+    },
+    {
+     "title": "Industrial asset management: AT Group’s technology approach - Inspenet",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FdUhvbUpyR0Z6WVJ0QXpYMXdoTXZxWG9PR3RVZFlWNnNkblpSN2d3Rms1MnpvVFp5T2FlbzFXc3J4aFN3NUJCUmJNU0lOY090Z01YS1BaX29nOFllNHNxVE5za2FIZVA3V044WUtsNElmQWhWenVuX0NLYVRnUQ?oc=5",
+     "summary": "Industrial asset management: AT Group’s technology approach &nbsp;&nbsp; Inspenet",
+     "date": "10 Dec 2026 00:18",
+     "publisher": "Inspenet"
     },
     {
      "title": "South Korean Financial Giant Integrates Stocks, Crypto and RWAs Into a Single Platform - Kriptofoni",
@@ -6863,44 +6776,38 @@
   }
  ],
  "publishers": {
-  "The Times of India": 9,
+  "The Times of India": 7,
   "Jagran Josh": 7,
-  "Careers360": 5,
+  "Careers360": 6,
+  "Shiksha.com": 5,
+  "Tribune Online": 5,
   "FreeJobAlert.Com": 5,
-  "Education Times": 4,
-  "Shiksha.com": 4,
   "Sanskriti IAS": 4,
   "Digital Boom": 4,
-  "Tribune Online": 4,
-  "The Indian Express": 3,
-  "TradingView": 3,
+  "The Economic Times": 3,
+  "ThePrint": 3,
   "Career Power": 3,
-  "Adda247": 3,
-  "edugist.org": 3,
   "Investing.com India": 3,
   "Business Standard": 3,
-  "The Economic Times": 2,
   "India Today": 2,
-  "Moneycontrol.com": 2,
   "Medical Dialogues": 2,
-  "ThePrint": 2,
+  "Education Times": 2,
   "PW": 2,
+  "Adda247": 2,
+  "edugist.org": 2,
   "Public Services International": 2,
+  "TradingView": 2,
   "Bhaskar English": 2,
   "Hindustan Times": 2,
   "Kriptofoni": 2,
-  "NDTV": 1,
-  "The 420.in": 1,
-  "Deccan Herald": 1,
-  "Times Now": 1,
+  "The Indian Express": 2,
   "Passionate In Marketing": 1,
   "The Hindu": 1,
-  "ummid.com": 1,
+  "Moneycontrol.com": 1,
+  "YouTube": 1,
   "Telegraph India": 1,
   "KollegeApply News": 1,
   "Inventiva": 1,
-  "Gulf Business": 1,
-  "Dealroom": 1,
   "أراجيك - Arageek": 1,
   "The Globe and Mail": 1,
   "HUM News English": 1,
@@ -6910,10 +6817,10 @@
   "Femtech Insider": 1,
   "Rappler": 1,
   "Peoples Gazette Nigeria": 1,
-  "The Guardian Nigeria News": 1,
   "The Sun Nigeria": 1,
+  "The Guardian Nigeria News": 1,
+  "thebossnewspapers.com": 1,
   "Sahara Reporters": 1,
-  "Techeconomy": 1,
   "Punch Newspapers": 1,
   "FXStreet": 1,
   "Action Forex": 1,
@@ -6921,25 +6828,25 @@
   "Western Michigan University": 1,
   "Quantum Zeitgeist": 1,
   "Военное дело": 1,
-  "Taipei Times": 1,
-  "South China Morning Post": 1,
   "RTE.ie": 1,
+  "South China Morning Post": 1,
   "ITIJ": 1,
+  "Taipei Times": 1,
   "BigGo Finance": 1,
   "IndyStar": 1,
   "Gulf News": 1,
   "EIN News": 1,
   "Vietnam.vn": 1,
   "매일경제": 1,
-  "Demokratis.co.id": 1,
+  "Caribbean National Weekly": 1,
   "Inc42": 1,
   "The Straits Times": 1,
   "The Hawk": 1,
-  "Vanguard News": 1,
   "TheCable": 1,
-  "Legit.ng": 1,
+  "Vanguard News": 1,
   "Law and Society Magazine.": 1,
   "The Trumpet Newspaper": 1,
+  "Legit.ng": 1,
   "TRIPURA STAR NEWS": 1,
   "India Today NE": 1,
   "The Week": 1,
@@ -6951,7 +6858,8 @@
   "FlipItMoney": 1,
   "EdexLive": 1,
   "The Jan Post": 1,
-  "Inspenet": 1,
-  "Disruption Banking": 1
+  "Kalkine Media": 1,
+  "Disruption Banking": 1,
+  "Inspenet": 1
  }
 }
