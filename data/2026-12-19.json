@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-19T07:56:05.007891+05:30",
+ "scraped_at": "2026-12-19T11:15:04.621844+05:30",
  "sources": [
   {
    "name": "ET Education News",
@@ -58,18 +58,18 @@
      "summary": ""
     },
     {
-     "title": "0 2 UGC NET update: Category 2 and 3 candidates get six more months for PhD admissions",
+     "title": "0 2 Masters’ Union records ₹33.26 lakh average CTC, highest package of ₹2.21 crore for 2026 batch",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/masters-union-records-33-26-lakh-average-ctc-highest-package-of-2-21-crore-for-2026-batch/136401787",
+     "summary": ""
+    },
+    {
+     "title": "0 3 UGC NET update: Category 2 and 3 candidates get six more months for PhD admissions",
      "url": "https://education.economictimes.indiatimes.com/news/higher-education/ugc-net-update-category-2-and-3-candidates-get-six-more-months-for-phd-admissions/136524881",
      "summary": ""
     },
     {
-     "title": "0 3 DU revises UG, PG admission eligibility; approves 20 faculty and staff posts",
+     "title": "0 4 DU revises UG, PG admission eligibility; approves 20 faculty and staff posts",
      "url": "https://education.economictimes.indiatimes.com/news/higher-education/du-revises-ug-pg-admission-eligibility-approves-20-faculty-and-staff-posts/136653051",
-     "summary": ""
-    },
-    {
-     "title": "0 4 Masters’ Union records ₹33.26 lakh average CTC, highest package of ₹2.21 crore for 2026 batch",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/masters-union-records-33-26-lakh-average-ctc-highest-package-of-2-21-crore-for-2026-batch/136401787",
      "summary": ""
     },
     {
@@ -83,18 +83,18 @@
      "summary": ""
     },
     {
-     "title": "0 7 TNTEU rejects approval for 134 BEd colleges over faculty, infrastructure lapses",
-     "url": "https://education.economictimes.indiatimes.com/news/industry/tnteu-rejects-approval-for-134-bed-colleges-over-faculty-infrastructure-lapses/136645549",
-     "summary": ""
-    },
-    {
-     "title": "0 8 Maharashtra passes law to regulate private preschools, mandates registration and staff verification",
+     "title": "0 7 Maharashtra passes law to regulate private preschools, mandates registration and staff verification",
      "url": "https://education.economictimes.indiatimes.com/news/school-education/maharashtra-passes-law-to-regulate-private-preschools-mandates-registration-and-staff-verification/136676215",
      "summary": ""
     },
     {
-     "title": "0 9 Hyderabad's GRIET becomes deemed-to-be university, plans courses in AI, quantum computing",
+     "title": "0 8 Hyderabad's GRIET becomes deemed-to-be university, plans courses in AI, quantum computing",
      "url": "https://education.economictimes.indiatimes.com/news/higher-education/hyderabads-griet-becomes-deemed-to-be-university-plans-courses-in-ai-quantum-computing/136788104",
+     "summary": ""
+    },
+    {
+     "title": "0 9 TNTEU rejects approval for 134 BEd colleges over faculty, infrastructure lapses",
+     "url": "https://education.economictimes.indiatimes.com/news/industry/tnteu-rejects-approval-for-134-bed-colleges-over-faculty-infrastructure-lapses/136645549",
      "summary": ""
     },
     {
@@ -2161,13 +2161,33 @@
    "error": null,
    "items": [
     {
-     "title": "Delhi orders 75 CM Shri schools to form heritage clubs",
-     "url": "https://inshorts.com/en/news/delhi-orders-75-cm-shri-schools-to-form-heritage-clubs-1797589750924",
+     "title": "Naveen Jindal signs ₹320 cr PM-SETU skilling pact",
+     "url": "https://inshorts.com/en/news/naveen-jindal-signs--320-cr-pm-setu-skilling-pact-1797657228161",
      "summary": ""
     },
     {
-     "title": "-1.5 cut-off mark for ST candidates in medical officer exam sparks row",
-     "url": "https://inshorts.com/en/news/-1-5-cut-off-mark-for-st-candidates-in-medical-officer-exam-sparks-row-1797587566167",
+     "title": "HC forms lawyers' panel to audit PCS recruitment record",
+     "url": "https://inshorts.com/en/news/hc-forms-lawyers--panel-to-audit-pcs-recruitment-record-1797657211928",
+     "summary": ""
+    },
+    {
+     "title": "253 terminated Punjab teachers protest in Sangrur",
+     "url": "https://inshorts.com/en/news/253-terminated-punjab-teachers-protest-in-sangrur-1797653017912",
+     "summary": ""
+    },
+    {
+     "title": "CAT Chandigarh revives contempt case over unpaid DA to 152 teachers",
+     "url": "https://inshorts.com/en/news/cat-revives-contempt-case-over-unpaid-da-to-152-teachers-1797648929692",
+     "summary": ""
+    },
+    {
+     "title": "4,500 Chandigarh teachers pulled for Census, MC poll duties",
+     "url": "https://inshorts.com/en/news/4-500-chandigarh-teachers-pulled-for-census--mc-poll-duties-1797648905176",
+     "summary": ""
+    },
+    {
+     "title": "Delhi orders 75 CM Shri schools to form heritage clubs",
+     "url": "https://inshorts.com/en/news/delhi-orders-75-cm-shri-schools-to-form-heritage-clubs-1797589750924",
      "summary": ""
     },
     {
@@ -2181,16 +2201,6 @@
      "summary": ""
     },
     {
-     "title": "Delhi teen held for duping UGC-NET aspirants with fake papers",
-     "url": "https://inshorts.com/en/news/delhi-teen-held-for-duping-ugc-net-aspirants-with-fake-papers-1797579066689",
-     "summary": ""
-    },
-    {
-     "title": "6 booked for abetment of suicide of BTech student in Ghaziabad",
-     "url": "https://inshorts.com/en/news/6-seniors-booked-for-abetment-of-suicide-in-ghaziabad-btech-case-1797578981693",
-     "summary": ""
-    },
-    {
      "title": "Open drains expose India’s urban poor to health risks",
      "url": "https://inshorts.com/en/news/open-drains-expose-india-s-urban-poor-to-health-risks-1797577283203",
      "summary": ""
@@ -2198,16 +2208,6 @@
     {
      "title": "Tracing antibiotic resistance from sewage to rivers",
      "url": "https://inshorts.com/en/news/tracing-antibiotic-resistance-from-sewage-to-rivers-1797572454029",
-     "summary": ""
-    },
-    {
-     "title": "Maharashtra launches Rajmata Jijau scholarship for Maratha girls",
-     "url": "https://inshorts.com/en/news/maharashtra-launches-rajmata-jijau-scholarship-for-maratha-girls-1797570447154",
-     "summary": ""
-    },
-    {
-     "title": "MPSC Group C candidates get final chance to submit preferences",
-     "url": "https://inshorts.com/en/news/mpsc-group-c-candidates-get-final-chance-to-submit-preferences-1797570447151",
      "summary": ""
     }
    ]
@@ -2409,6 +2409,11 @@
      "summary": ""
     },
     {
+     "title": "Bisoprolol revisited in 2026: Six Considerations in cardiology practice",
+     "url": "https://medicaldialogues.in/cardiology-ctvs/news/bisoprolol-revisited-in-2026-six-considerations-in-cardiology-practice-185594",
+     "summary": "Bisoprolol revisited in 2026: Six Considerations in cardiology practice"
+    },
+    {
      "title": "High-Dose Amoxycillin-Clavulanate Suspension in Pediatric Respiratory Tract Infections: New 2026...",
      "url": "https://medicaldialogues.in/pediatrics-neonatology/high-dose-amoxycillin-clavulanate-suspension-in-pediatric-respiratory-tract-infections-new-2026-indian-multicentric-study-185474",
      "summary": "High-Dose Amoxycillin-Clavulanate Suspension in Pediatric Respiratory Tract Infections: New 2026..."
@@ -2427,11 +2432,6 @@
      "title": "Atrial Fibrillation in Hypertension, More Than What Meets the Eye: Scope of Telmisartan Metoprolol...",
      "url": "https://medicaldialogues.in/cardiology-ctvs/news/atrial-fibrillation-in-hypertension-more-than-what-meets-the-eye-scope-of-telmisartan-metoprolol-combination-184139",
      "summary": "Atrial Fibrillation in Hypertension, More Than What Meets the Eye: Scope of Telmisartan Metoprolol..."
-    },
-    {
-     "title": "RSSDI 2026 Recommendations Highlight Saroglitazar for MASLD and MASH Management",
-     "url": "https://medicaldialogues.in/diabetes-endocrinology/rssdi-2026-recommendations-highlight-saroglitazar-for-masld-and-mash-management-184010",
-     "summary": "RSSDI 2026 Recommendations Highlight Saroglitazar for MASLD and MASH Management"
     },
     {
      "title": "Scientists Explore Amino Acid Supplement as Potential Treatment for Alzheimer's Disease",
@@ -3144,6 +3144,16 @@
      "summary": "D2CX Foundations by Inc42 is a 6-week program, with recorded masterclasses and live Q&A, for founders launching a D2C brand. Learn from India's top 1% D2C founders and experts through hands-on insights, real case studies and proven execution frameworks, from GTM and brand strategy to marketing, mark"
     },
     {
+     "title": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+     "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/",
+     "summary": ""
+    },
+    {
+     "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This W...",
+     "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+     "summary": ""
+    },
+    {
      "title": "Semicon 2.0: MeitY Issues Guidelines For Chip Design Incentives",
      "url": "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
      "summary": ""
@@ -3191,16 +3201,6 @@
     {
      "title": "PRATHAM: Inside The Indian Army’s First Sovereign AI Model",
      "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
-     "summary": ""
-    },
-    {
-     "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
-     "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/",
-     "summary": ""
-    },
-    {
-     "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
-     "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
      "summary": ""
     },
     {
@@ -3395,6 +3395,16 @@
    "error": null,
    "items": [
     {
+     "title": "Thiruvananthapuram DCC general secretary arrested in POCSO case",
+     "url": "https://thesouthfirst.com/keralam/thiruvananthapuram-dcc-general-secretary-arrested-in-pocso-case/",
+     "summary": ""
+    },
+    {
+     "title": "As industrial fishing fleets eye Indian waters, Keralam’s traditional fishers fear being pushed out",
+     "url": "https://thesouthfirst.com/keralam/as-industrial-fishing-fleets-eye-indian-waters-keralams-traditional-fishers-fear-being-pushed-out/",
+     "summary": ""
+    },
+    {
      "title": "IFFK-2026: Brazilian film ‘Gugu’s World’ wins Suvarna Chakoram",
      "url": "https://thesouthfirst.com/keralam/iffk-2026-brazilian-film-gugus-world-wins-suvarna-chakoram/",
      "summary": ""
@@ -3535,13 +3545,8 @@
      "summary": ""
     },
     {
-     "title": "Prem Nazir’s birth centenary: Selected films to be screened free in 600 theatres across Keralam",
-     "url": "https://thesouthfirst.com/keralam/prem-nazirs-birth-centenary-selected-films-to-be-screened-free-in-600-theatres-across-keralam/",
-     "summary": ""
-    },
-    {
-     "title": "Amrita medical college suspends nine students accused of assaulting junior; seven granted conditional bail",
-     "url": "https://thesouthfirst.com/topstory/amrita-ragging-case-nine-accused-students-suspended-college-to-examine-allegations-against-survivor/",
+     "title": "Avakai Season 2 celebrates Andhra’s cultural grandeur in Vijayawada; over 25,000 visitors in two days",
+     "url": "https://thesouthfirst.com/andhrapradesh/avakai-season-2-celebrates-andhras-cultural-grandeur-in-vijayawada-over-25000-visitors-in-two-days/",
      "summary": ""
     },
     {
@@ -3617,11 +3622,6 @@
     {
      "title": "Naidu pitches Amaravati as a knowledge capital, draws on ISB’s role in Hyderabad’s growth",
      "url": "https://thesouthfirst.com/andhrapradesh/naidu-pitches-amaravati-as-a-knowledge-capital-draws-on-isbs-role-in-hyderabads-growth/",
-     "summary": ""
-    },
-    {
-     "title": "‘Has Tamil Nadu reached a point where orders cannot be enforced?’ Madras HC asks, raising spectre of President’s Rule",
-     "url": "https://thesouthfirst.com/tamilnadu/has-tamil-nadu-reached-a-point-where-orders-cannot-be-enforced-madras-hc-asks-raising-spectre-of-presidents-rule/",
      "summary": ""
     }
    ]
@@ -4587,6 +4587,41 @@
    "error": null,
    "items": [
     {
+     "title": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universities, PhD scholars and startups",
+     "url": "https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms",
+     "summary": "India will join the EU's €93.5-billion Horizon Europe research programme from January 1, 2027, subject to completion of formal procedures. The association will give eligible Indian universities, research institutions, startups and businesses access t",
+     "date": "2026-12-19T10:45:05+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Working through an IT consultancy in the US? Why Indian STEM OPT students should examine their employers now",
+     "url": "https://timesofindia.indiatimes.com/education/news/working-through-an-it-consultancy-in-the-us-why-indian-stem-opt-students-should-examine-their-employers-now/articleshow/136868582.cms",
+     "summary": "US immigration authorities have audited 16 STEM OPT employers across Northern Virginia, Maryland and Washington, D.C., collecting nearly 700 employment verification forms. The investigation uncovered potential programme violations, including question",
+     "date": "2026-12-19T09:52:12+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "Bihar school holiday: Patna DM suspends classes up to Class 8, check official order details",
+     "url": "https://timesofindia.indiatimes.com/education/news/bihar-school-holiday-patna-dm-suspends-classes-up-to-class-8-check-official-order-details/articleshow/136868151.cms",
+     "summary": "Patna school closed today: Patna District Magistrate Kundan Kumar has ordered the closure of all government and private schools up to Class 8 on December 19, 2026, amid severe cold conditions. The directive also covers pre-schools and Anganwadi centr",
+     "date": "2026-12-19T09:32:18+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
+     "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-admit-card-2026-expected-today-check-download-schedule-and-exam-details/articleshow/136867517.cms",
+     "summary": "RRB NTPC Graduate Admit Card 2026: RRB NTPC Graduate Admit Card 2026 is expected to be released from December 19 for candidates appearing in the December 23 CBT 1 examination. Hall tickets for subsequent examination dates will be issued in phases. Ca",
+     "date": "2026-12-19T08:42:28+05:30",
+     "publisher": ""
+    },
+    {
+     "title": "INI CET January 2027 Round 1 seat allotment result to be released today; check counselling schedule",
+     "url": "https://timesofindia.indiatimes.com/education/news/ini-cet-january-2027-round-1-seat-allotment-result-to-be-released-today-check-counselling-schedule/articleshow/136867179.cms",
+     "summary": "INI CET Round 1 seat allotment: AIIMS is scheduled to announce the INI CET January 2027 Round 1 seat allotment result on December 19, 2026. A total of 34,236 qualified candidates are competing for 1,650 open seats across 23 institutes. Candidates can",
+     "date": "2026-12-19T08:01:05+05:30",
+     "publisher": ""
+    },
+    {
      "title": "'Taking a counter-offer feels like a trap': Indian employee shares experience of getting 45% hike and double promotion after resigning; questions workplace appraisal practices",
      "url": "https://timesofindia.indiatimes.com/education/news/taking-a-counter-offer-feels-like-a-trap-indian-employee-shares-experience-of-getting-45-hike-and-double-promotion-after-resigning-questions-workplace-appraisal-practices/articleshow/136856416.cms",
      "summary": "An Indian employee has shared how his company offered him a 45% salary hike and a double promotion after he resigned following a poor appraisal rating. Despite building two automations used by his team, he received a rating of 2. The employee said he",
@@ -4689,41 +4724,6 @@
      "url": "https://timesofindia.indiatimes.com/education/news/maharashtra-to-convert-33-of-government-technical-schools-into-womens-itis-to-expand-skill-training-and-employment-opportunities/articleshow/136845449.cms",
      "summary": "The Maharashtra government plans to convert 33% of its 163 Government Technical Schools into women's Industrial Training Institutes to strengthen vocational education and employment prospects. The initiative will introduce women-centric technical cou",
      "date": "2026-12-18T14:18:12+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "JAC Class 10, 12 model question paper 2027 released at jac.jharkhand.gov.in: Check direct link to download here",
-     "url": "https://timesofindia.indiatimes.com/education/news/jac-class-10-12-model-question-paper-2027-released-at-jac-jharkhand-gov-in-check-direct-link-to-download-here/articleshow/136844165.cms",
-     "summary": "The Jharkhand Academic Council has released the Class 10 and Class 12 Model Question Papers 2027 for the upcoming board examinations. Prepared by JCERT in accordance with the revised syllabus, the subject-wise PDFs are available online. Students can ",
-     "date": "2026-12-18T13:37:17+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "Palantir CEO Alex Karp looks for 'unusually jagged' people who think differently, says he can decide whether to hire someone within just two minutes",
-     "url": "https://timesofindia.indiatimes.com/education/news/palantir-ceo-alex-karp-looks-for-unusually-jagged-people-who-think-differently-says-he-can-decide-whether-to-hire-someone-within-just-two-minutes/articleshow/136841979.cms",
-     "summary": "Palantir CEO Alex Karp has an unconventional approach to hiring, prioritising people who think differently over candidates with impressive academic credentials. He says he can assess a candidate within two minutes and looks for what he calls 'unusual",
-     "date": "2026-12-18T13:21:52+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "KVS TGT result 2026 out at kvs.gov.in: Check Librarian, TGT Sanskrit selection panel PDF and download steps here",
-     "url": "https://timesofindia.indiatimes.com/education/news/kvs-tgt-result-2026-out-at-kvs-gov-in-check-librarian-tgt-sanskrit-selection-panel-pdf-and-download-steps-here/articleshow/136843009.cms",
-     "summary": "The Kendriya Vidyalaya Sangathan (KVS) has announced the TGT Result 2026 for Librarian and TGT Sanskrit posts under Recruitment Notification No. 01/2025. Candidates can access the selection panel in PDF format through the official website, kvs.gov.in",
-     "date": "2026-12-18T12:51:36+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "Meet Anil and Sadhanand, the Telangana government-school students whose road-safety innovation beat 15,327 entries to win first prize at Hyderabad's T-Hub",
-     "url": "https://timesofindia.indiatimes.com/education/news/meet-anil-and-sadhanand-the-telangana-government-school-students-whose-road-safety-innovation-beat-15327-entries-to-win-first-prize-at-hyderabads-t-hub/articleshow/136842672.cms",
-     "summary": "Two students from a government school in Telangana's Narayanpet district won first prize at the inaugural Future Innovation Challenge for their road-safety project, Save Journey. Anil and Sadhanand, guided by teacher Devika Rani, emerged winners amon",
-     "date": "2026-12-18T12:33:17+05:30",
-     "publisher": ""
-    },
-    {
-     "title": "Jharkhand JPSC-JSSC protest: Several students detained in Ranchi as aspirants launch fresh agitation demanding recruitment reforms, timely appointments and CBI probe into alleged irregularities",
-     "url": "https://timesofindia.indiatimes.com/education/news/jharkhand-jpsc-jssc-protest-several-students-detained-in-ranchi-as-aspirants-launch-fresh-agitation-demanding-recruitment-reforms-timely-appointments-and-cbi-probe-into-alleged-irregularities/articleshow/136841402.cms",
-     "summary": "Students and government job aspirants staged a fresh protest in Ranchi, demanding transparency in JPSC and JSSC recruitment examinations, timely appointments and a CBI probe into alleged irregularities. The demonstration, organised under Student Maha",
-     "date": "2026-12-18T11:52:47+05:30",
      "publisher": ""
     }
    ]
@@ -5168,6 +5168,13 @@
      "summary": "UGC NET December 2026 Today: Check exam-day guidelines &nbsp;&nbsp; The Indian Express",
      "date": "14 Dec 2026 10:02",
      "publisher": "The Indian Express"
+    },
+    {
+     "title": "Supreme Court to monitor NEET-UG 2027 reforms, NTA says ready for computer-based test | India News - Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQnV4bk1vWU5xeHdLMzE4WUxNWTFvV3BBRFVLMXp2VkRoc3FGeEJHR2l4ckk0VHZSSTFfLS14TVY3blVFdGZxOV9LNVpRdlNDTTk3VlFjenMxMWxiWHZXVGpoaV9uaENrQlBXa1VJb3RERmdSVzdxbjAwUFpFWnlTOVhtM0wzVy1DQ0Fyd1FwcXJRRlJjWG1zVU5LX1VhWTNOcmtUbDBfVldPVnNjZVZqVVdiTzBxUlNUdlEtY2drM0lNTUpxZVZXdUFMSEVEWWpPc0JOVHpJdUlETnIxc1lvbtIB5gFBVV95cUxPQ2I1cFZUVm81c1dLNXFTSGkwcVB6allxYXYtdVE0SHdVODVndl9FVGNGYlc5WDVRTXU5MlBBNkZLMEVnLUI0S0ttam9ISmlyME1yYXlOVl9mTmQ1SVRybGlKNDA3LUMxb05FNXpyd0NDNjUtWFZsUXZ6bF9BYVRXc0NVeE5xVWx6ZFAxNHJMTkhkR3Z1eDVMaVRZME8yVk82YXNzLU5lMTZPWFFsNXlkSkNsaFV2TlYwSmNER1ZGdjAwczF2Ri1sX05nekFLN1pCdkZUYkFVY3FGWkNfOWg3LXFqcUR5dw?oc=5",
+     "summary": "Supreme Court to monitor NEET-UG 2027 reforms, NTA says ready for computer-based test | India News &nbsp;&nbsp; Hindustan Times",
+     "date": "14 Dec 2026 21:37",
+     "publisher": "Hindustan Times"
     }
    ]
   },
@@ -5321,18 +5328,18 @@
      "publisher": "The Hindu"
     },
     {
-     "title": "NEET UG 2027 online or offline? NTA's big update in Supreme Court - The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZENQQ1ZqaHI3aDJGWWY1MV9QbUJxNHpQTzdJVmVOamZLRnh2THhjOHh4a1gzdklGajh3VGo2RGFoSGEyajRRX0VsSnlJOFd5NkNjSjY2Wm81eU04Z2NWN2M5a05ETzRCQmx3MWgxdUY5R0Z4U3JSaEcwQl91MGJfMGpIUlE3ZFRPbUlMcDRBNUpSa3l4SkRZOUlDOVFPbUJyREJPRUJxTXBpeXJVTm1SU3RJVmlhaHRaS1lPX3dlbC0wSFZqWEhYbC1SbE11bEnSAdQBQVVfeXFMUHR5Z01Xb1QtSDNTX1pLTDBlRUd0OTNDOTVmNUpBX0xKbHk2WUNENi1iV19jS0dSVEgyTHVjeE84R2VkUUxXb0Jmdl9lTHRxRjViVXJRU25vbHB4NkZLbDF5M1Zya0VYQ3h1N2JXb2VCeTA2RkNiQmpvR1IzRnhTdXA4cUs3d2lXRHZNeUdCcUU5S3NNVjBHQzRxbnpwUm5IWmdaTU5PUG00b3N4SGIyRTctenNWTEtBcHBfbXVkYS1BMUNZdk5Rb2pkTGFZRW9rXzhBYzU?oc=5",
-     "summary": "NEET UG 2027 online or offline? NTA's big update in Supreme Court &nbsp;&nbsp; The Economic Times",
-     "date": "15 Dec 2026 11:01",
-     "publisher": "The Economic Times"
-    },
-    {
      "title": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both - India Today",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUh3Y1ItMnNNUWNENXhZV3pCQnB1MGd3QzVuUUJnQUd0VVFMSG0wWVNVNzRLX29NdDRjV0h6TkQ0NXdaSE1jeXhMZWo0UlBFSHR4SDgtTzZKRmJxTXZOaWt5QUo3YWVCbnRMdHZLbnNjRWtPSV9wSFpaTFJvLThVWjEwc2h1d2RHa09zSHhHUjVwM1lsYk5kT1JwZ0t2cWtTUlZXTzNQdEVGWWhGNjJMdHdNQmdVUXl3bXBORU1n0gHDAUFVX3lxTE03NGQ3c29zZDRLWlFBRWJkWXpiSGV4M2JDT1cwNTJuWjhrbXVHcWJjQVRsR19LZE1MSzQ0UjE3ekZzUzN4Tm5HaUhYcVA1dk9CSHZ1SU82OW0zVEUxRTBrSnd5YU0tTlY0Q3d6RHM4RVdjbGM3NVFJNV9nbF9oV3N2anloOWI1Vm9NTlZTM09paGI5S1JQallEX3YyV3JvSUVoWE5PMmtFV0xUVzNYWS12VE5KNHRINEFLNUpiRllMQmxJRQ?oc=5",
      "summary": "NEET UG 2027: CBT or pen-paper? NTA tells Supreme Court it's ready for both &nbsp;&nbsp; India Today",
      "date": "14 Dec 2026 19:11",
      "publisher": "India Today"
+    },
+    {
+     "title": "NEET UG 2027 online or offline? NTA's big update in Supreme Court - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZENQQ1ZqaHI3aDJGWWY1MV9QbUJxNHpQTzdJVmVOamZLRnh2THhjOHh4a1gzdklGajh3VGo2RGFoSGEyajRRX0VsSnlJOFd5NkNjSjY2Wm81eU04Z2NWN2M5a05ETzRCQmx3MWgxdUY5R0Z4U3JSaEcwQl91MGJfMGpIUlE3ZFRPbUlMcDRBNUpSa3l4SkRZOUlDOVFPbUJyREJPRUJxTXBpeXJVTm1SU3RJVmlhaHRaS1lPX3dlbC0wSFZqWEhYbC1SbE11bEnSAdQBQVVfeXFMUHR5Z01Xb1QtSDNTX1pLTDBlRUd0OTNDOTVmNUpBX0xKbHk2WUNENi1iV19jS0dSVEgyTHVjeE84R2VkUUxXb0Jmdl9lTHRxRjViVXJRU25vbHB4NkZLbDF5M1Zya0VYQ3h1N2JXb2VCeTA2RkNiQmpvR1IzRnhTdXA4cUs3d2lXRHZNeUdCcUU5S3NNVjBHQzRxbnpwUm5IWmdaTU5PUG00b3N4SGIyRTctenNWTEtBcHBfbXVkYS1BMUNZdk5Rb2pkTGFZRW9rXzhBYzU?oc=5",
+     "summary": "NEET UG 2027 online or offline? NTA's big update in Supreme Court &nbsp;&nbsp; The Economic Times",
+     "date": "15 Dec 2026 11:01",
+     "publisher": "The Economic Times"
     },
     {
      "title": "NEET 2027 Exam Mode: Online or Offline? - Shiksha.com",
@@ -5441,13 +5448,6 @@
      "publisher": "Adda247"
     },
     {
-     "title": "UGC NET 2026 December 17 Question Paper PDF: Exam Analysis, Shift 1&2 Difficulty Level, Good Attempts, Memory-Based Questions - Jagran Josh",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObmU4S3V3ZWhPcG1DTGgzVGtnc3ZRYmhvYlVKSnJLTWlzckhfSEVvVHJEbXkyX3R2dF85R3MzM3pfS0lIOTZEUEtFZksxWGItclhfSHlmVmYxY0dxNWtjQmZxczRVMF80X0NxVmJMUFhYMEgzODBFZ1h0YzdUWEkwZWhQeEVWTXBHbUJYekRoNFI3WTRNdU1ZRmV2QVhCdG16OFNXVlg0NjY4enpVVmtXRDBnVndTTk9xdDI5V0FCQlotWGZXT0ZERkZCQ3JHSDlfcGNMR1Yxcy1XcFY2a0RtdGVSSkdBQktfd245QlhEOGpDTTJPMndpRGVOR0Izb0xMdzRJZ9IBiwJBVV95cUxPYXg4ZzVBaGFNcUUyMUJ0MDlWUUdhcDBmbkREYXZvNGMtZUQ1TS1NYm8wbzNrRk1GLXRhUlc2bl95RExYN01pMVhkTDNic1Fpc3BNeEcyX1ltVlV2V2NxeE9NVUVmSnNRbnpQelZOVzBTNEZJR2tCX1dNRENrZHl1QW9lUFJDRlBXajFJLXBVWFZsR2w3Tk5UeWFjVkhWd3oxVkdaMEREYVZEZ3dJemx0Q25NTUlPZWFWdGV4WFJ2Nm9YQVE5WTNiZVFZb00ydm1wem9Kc3c2WXJfWFRRN1R0ZVFPckZDTWYzeXBpSkgwZllMUkNOX043eHpjUzl1akNpTTFVZEl1TTNuc3c?oc=5",
-     "summary": "UGC NET 2026 December 17 Question Paper PDF: Exam Analysis, Shift 1&2 Difficulty Level, Good Attempts, Memory-Based Questions &nbsp;&nbsp; Jagran Josh",
-     "date": "17 Dec 2026 19:36",
-     "publisher": "Jagran Josh"
-    },
-    {
      "title": "UGC NET December 2026 Exam Date: Revised Schedule - PW",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TdHVFa1lRaHFvUDVUazBDUElzN2N1RmlPd1V2S3BjNGhqZkNyVDZKWEJWX0tzUVJDT2EyWFJpb25vV2JBQjcwRVEzSDktZnBqZ2FhT2VvODkyT25ySHFkSjNXanE2QW9qWmNOcS1VeG5Cdy1zSFl3MERsM3JxUQ?oc=5",
      "summary": "UGC NET December 2026 Exam Date: Revised Schedule &nbsp;&nbsp; PW",
@@ -5455,10 +5455,17 @@
      "publisher": "PW"
     },
     {
+     "title": "UGC NET 2026 December 17 Question Paper PDF: Exam Analysis, Shift 1&2 Difficulty Level, Good Attempts, Memory-Based Questions - Jagran Josh",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObmU4S3V3ZWhPcG1DTGgzVGtnc3ZRYmhvYlVKSnJLTWlzckhfSEVvVHJEbXkyX3R2dF85R3MzM3pfS0lIOTZEUEtFZksxWGItclhfSHlmVmYxY0dxNWtjQmZxczRVMF80X0NxVmJMUFhYMEgzODBFZ1h0YzdUWEkwZWhQeEVWTXBHbUJYekRoNFI3WTRNdU1ZRmV2QVhCdG16OFNXVlg0NjY4enpVVmtXRDBnVndTTk9xdDI5V0FCQlotWGZXT0ZERkZCQ3JHSDlfcGNMR1Yxcy1XcFY2a0RtdGVSSkdBQktfd245QlhEOGpDTTJPMndpRGVOR0Izb0xMdzRJZ9IBiwJBVV95cUxPYXg4ZzVBaGFNcUUyMUJ0MDlWUUdhcDBmbkREYXZvNGMtZUQ1TS1NYm8wbzNrRk1GLXRhUlc2bl95RExYN01pMVhkTDNic1Fpc3BNeEcyX1ltVlV2V2NxeE9NVUVmSnNRbnpQelZOVzBTNEZJR2tCX1dNRENrZHl1QW9lUFJDRlBXajFJLXBVWFZsR2w3Tk5UeWFjVkhWd3oxVkdaMEREYVZEZ3dJemx0Q25NTUlPZWFWdGV4WFJ2Nm9YQVE5WTNiZVFZb00ydm1wem9Kc3c2WXJfWFRRN1R0ZVFPckZDTWYzeXBpSkgwZllMUkNOX043eHpjUzl1akNpTTFVZEl1TTNuc3c?oc=5",
+     "summary": "UGC NET 2026 December 17 Question Paper PDF: Exam Analysis, Shift 1&2 Difficulty Level, Good Attempts, Memory-Based Questions &nbsp;&nbsp; Jagran Josh",
+     "date": "17 Dec 2026 19:36",
+     "publisher": "Jagran Josh"
+    },
+    {
      "title": "IB Security Assistant Salary 2027, In Hand Salary Structure, Career Growth - Career Power",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XU01uaVJtdnZ5Yzk0SWlMa3lTenNsYmxvMFBwMDFWVUFGUFhqOTdLbER1LTE1czRyckhHTVBIMFdYRy05WFN0VS1BZTBHdjQ2MEhuSFY5QW95UFRVa0lHUHQ2RXFGYlBkaUQ2Xw?oc=5",
      "summary": "IB Security Assistant Salary 2027, In Hand Salary Structure, Career Growth &nbsp;&nbsp; Career Power",
-     "date": "18 Dec 2026 09:52",
+     "date": "17 Dec 2026 13:30",
      "publisher": "Career Power"
     },
     {
@@ -5503,15 +5510,7 @@
    "url": "https://news.google.com/rss/search?q=recruitment%20exam%20CBT%20centre%20glitch%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en",
    "status": 200,
    "error": null,
-   "items": [
-    {
-     "title": "NEET UG 2027 Exam Mode Decision in 7–10 Days, CBT Update - KollegeApply News",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnNMTkZydloyZTlQdEFUSDM1bWJIMzFJLW5fVU95RUdTRGVtS1lnMTdzYjZ0Z2QxQ0NPdGxUN2JlSVhyZXl6UlJNS18yYkNESWFjZ29jVC15RXY4dkliSm4xM2I0czhtSjAzNy0tUnI0VXVXcWR6ekpGNWxYb2ZmU3NMbV9xcnVrcjZGQ1JuWC1fQ3A0RFc3aUxxQjlkRmJrYzhr?oc=5",
-     "summary": "NEET UG 2027 Exam Mode Decision in 7–10 Days, CBT Update &nbsp;&nbsp; KollegeApply News",
-     "date": "12 Dec 2026 11:14",
-     "publisher": "KollegeApply News"
-    }
-   ]
+   "items": []
   },
   {
    "name": "News search: TCS iON exam",
@@ -5618,9 +5617,9 @@
      "publisher": "Digital Boom"
     },
     {
-     "title": "Verizon Speed Test: How to Run It and Read the Results - Digital Boom",
+     "title": "Verizon Speed Test: How to Run It and Read Your Results - Digital Boom",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvX0tsOHYzcEp3LXdNVlN3MFpPQ1plbTJiNVktZVpqZzdfcFR3aUZoS0l0WjUtd2ZRMldNZ2tKZ0JxVkNQdFhaak9rSVE5eTJCME05V3FCU3cwUkpyZDR0Zw?oc=5",
-     "summary": "Verizon Speed Test: How to Run It and Read the Results &nbsp;&nbsp; Digital Boom",
+     "summary": "Verizon Speed Test: How to Run It and Read Your Results &nbsp;&nbsp; Digital Boom",
      "date": "14 Dec 2026 17:54",
      "publisher": "Digital Boom"
     },
@@ -5659,13 +5658,6 @@
      "summary": "UAE tightens school exam marking rules, makes double review mandatory for sensitive cases &nbsp;&nbsp; ET Education",
      "date": "15 Dec 2026 13:18",
      "publisher": "ET Education"
-    },
-    {
-     "title": "Kazakhstan Tests Digital Tenge Transfers With UAE - The Times Of Central Asia",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tNUJWR0psOWlRUWtSaGxxdjBzY1N2YmE3QlF5QV9wa0ZSUlJOaE9ydHpudVdxanVHbDRTVndkZkt4VncwZHNIajVDQ2JXTXMwRjlWNVJRbUZxY1FTQ3FXRnJIdW11UnBUdE9B?oc=5",
-     "summary": "Kazakhstan Tests Digital Tenge Transfers With UAE &nbsp;&nbsp; The Times Of Central Asia",
-     "date": "14 Dec 2026 17:07",
-     "publisher": "The Times Of Central Asia"
     },
     {
      "title": "CBSE Practical Exams 2027: Important Things Students Should Know - PW",
@@ -5832,11 +5824,11 @@
      "publisher": "PRC Board"
     },
     {
-     "title": "WAEC Releases 2026 Private WASSCE Results, Withholds 2,057 Over Exam Malpractice - Sahara Reporters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTFnNkJwS2FPWmpYMGpSR2F0c0VsdzlPdjdxSThiTVU0MFc0eW1FeHhWNENVNVNHV2RCUVJ3TFN3OXh6bjBYVmxaQWVfQ3lPQmNzU2VkYU1SVjBEdEJuMDlXb2pZYjAyMUJmZC1xZTBlNWJIQWVWanVDOS1kM0NlamxOa3E2a0gzb2RRaWF4MEZ4LXZJT01VQXA1M3FvRnZobUZqWGwyVVVneTRpWjBXVUtQRVFaUmFZ?oc=5",
-     "summary": "WAEC Releases 2026 Private WASSCE Results, Withholds 2,057 Over Exam Malpractice &nbsp;&nbsp; Sahara Reporters",
-     "date": "15 Dec 2026 23:06",
-     "publisher": "Sahara Reporters"
+     "title": "WAEC Releases 2026 Second Series Results, Withholds 2,057 Over Examination Malpractice - TVC News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXBHZTNySGVUQUN1SWl6eG1nV2M5VkZ4YUxRM1ZOMVdMZHhYRFc1elJtMU5la01IZ3ozMlE3UGotVXAxTWJSZTEweTBvdnBfRGtESmVxcGpUc1hxNzVvSU9UMjM5Z2pvREphVmZ6MExEbER4cnY2TEI5VU96LTQySGRSa0xjVEVqZXhGak1NRms5TXZhbkh1WFd3TlNrc0FUcGZHYzRfQkduYlh6?oc=5",
+     "summary": "WAEC Releases 2026 Second Series Results, Withholds 2,057 Over Examination Malpractice &nbsp;&nbsp; TVC News",
+     "date": "15 Dec 2026 22:09",
+     "publisher": "TVC News"
     }
    ]
   },
@@ -5885,7 +5877,7 @@
      "title": "Portugal shares higher at close of trade; PSI up 0.43% By Investing.com - Investing.com India",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM3poa0h0aHVFdzR4S2RDaHJ3WmtUeTRGNE9FdWUtYWYzZ1lWemt5d29DZ1R2OUVoRjBXYW1HcFpiRXpvXzE5SW42aENZYVFDeTVNYU1WWHpCZlJHTGRTUkFMNEpBSGN1RkxKVjNFLTBBamtiWDBXcjRpMnI5UE9RdWFPNEdRNXg5enkzMFFnUFUxMFNHUlg2RHMwcXFzWWFBZVcxYVUxUHpnTzg?oc=5",
      "summary": "Portugal shares higher at close of trade; PSI up 0.43% By Investing.com &nbsp;&nbsp; Investing.com India",
-     "date": "19 Dec 2026 04:22",
+     "date": "19 Dec 2026 05:44",
      "publisher": "Investing.com India"
     },
     {
@@ -5974,13 +5966,6 @@
      "publisher": "Военное дело"
     },
     {
-     "title": "Türkiye's Bayraktar TB2 combat drone surpasses 1.5M flight hours - Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGRHVGZDREg2N29XRUFSZFhxcFBKbVZLR1ViTGxVaHdVSXNxcmx2MmZ0bjRiZENWa0FKR3dqcTE2VU9yUWYxLVRFU3V0NnRxd0tMcXhkX2VoOGVUYUlPS3J2YzlETUJZUlFfMjJfajJWSXJQTTVQWmpBUVpJNWFjRlN3QnplNm1vNU9vaHA4dGdBZVRjRTdvMk40VGJnZnkxRXdhOVJR?oc=5",
-     "summary": "Türkiye's Bayraktar TB2 combat drone surpasses 1.5M flight hours &nbsp;&nbsp; Anadolu Ajansı",
-     "date": "18 Dec 2026 20:34",
-     "publisher": "Anadolu Ajansı"
-    },
-    {
      "title": "Huawei chip surge to drive domestic shift in China AI spending: Nomura - South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUtEWTlVWmdUd1RldWM2WXNQNkFTbS1nZFpSNXpRZzZ5N19sb1VnMll0c1NzLUQycHZNSWpQQlYyN0xSOEgtR0FTd2hacHRDRnp3UWRrMmhyNE1zeGJSXzM5RzRxM0poY2ZKUVZrNG8wVmpya2x4azRVY3g0Nm05Z3pSeVdGb3EyVGtfRXpjdHo1UHlRd3dFSjRCTmctV21rOVdrU0h5TTNxQS1BenlkcFludFI1WDBWM3RkSFEtazlBNXZtVXZnaDRZOTB3cm5k0gHQAUFVX3lxTFBSLVRJX1ZZT1JNeEctZkJyZU5hNHl1UG9GdFo1VHBRM0hXcndpczVtM2x0Wlp2cDVsX0RJS0JXcENpUzBwTy1sSF9oNlA3UFByRjBYRW0yQkpmdmVnMzRVOFRpZnBEUmNCcUpvZUU5NDBWRzNjM1U0Z3RtUmp6dkpkTW14aGUxTEx1WjlpcWl4M3pyUzAtTUxYNkpERGVIYkVUNW5pbVJPRTUxMGNXazdUUk90QkYxVzVramx4SHBuQWFGR3A0aG0tTmVqdGtsU3k?oc=5",
      "summary": "Huawei chip surge to drive domestic shift in China AI spending: Nomura &nbsp;&nbsp; South China Morning Post",
@@ -5988,18 +5973,18 @@
      "publisher": "South China Morning Post"
     },
     {
+     "title": "Türkiye's Bayraktar TB2 combat drone surpasses 1.5M flight hours - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSGRHVGZDREg2N29XRUFSZFhxcFBKbVZLR1ViTGxVaHdVSXNxcmx2MmZ0bjRiZENWa0FKR3dqcTE2VU9yUWYxLVRFU3V0NnRxd0tMcXhkX2VoOGVUYUlPS3J2YzlETUJZUlFfMjJfajJWSXJQTTVQWmpBUVpJNWFjRlN3QnplNm1vNU9vaHA4dGdBZVRjRTdvMk40VGJnZnkxRXdhOVJR?oc=5",
+     "summary": "Türkiye's Bayraktar TB2 combat drone surpasses 1.5M flight hours &nbsp;&nbsp; Anadolu Ajansı",
+     "date": "18 Dec 2026 20:34",
+     "publisher": "Anadolu Ajansı"
+    },
+    {
      "title": "Update: DRC Ebola cases surpass 13,000 as conflict disrupts humanitarian response - ITIJ",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmhxNFBLZUtscWc0NTZlLWtaVExXSjUzUjBxcHgwcnlCeG1zNHoteE5aSXVvZ2k4RlBCZERvWG1KQ0lWTmFsQWY5YVlfTUxBeTdsbXViV0VjRzRubTFTMzlZZ09PMjNfb1RkUm0zeG9UZlVmZGhzRk9oRVVSaEh4NEh6d2tpNEQtMXFmWnVUeGdyanpUbFpKU0p1cHBzMjVRdG9PSm1BY1B0Z3lFWHc?oc=5",
      "summary": "Update: DRC Ebola cases surpass 13,000 as conflict disrupts humanitarian response &nbsp;&nbsp; ITIJ",
      "date": "14 Dec 2026 17:36",
      "publisher": "ITIJ"
-    },
-    {
-     "title": "Musk Speaks Out Twice in 24 Hours: Most of China's New Power Comes From Solar, Which Will Surpass Coal Within 3-4 Years - BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ycmtuT0JmMFJPSGpzWnE3eGFUOFcwc3BuVGVWb0l6UlZNVkg0RzhZRGtJQzhrWEl3cnpKcG9SRlpqcC1qZmF0UGhwU3ZYcV9leFRUZFhHM0I0QndmYWpmRkZZOXJoNU5JRnI3c3cyV3AwdG9XZFE?oc=5",
-     "summary": "Musk Speaks Out Twice in 24 Hours: Most of China's New Power Comes From Solar, Which Will Surpass Coal Within 3-4 Years &nbsp;&nbsp; BigGo Finance",
-     "date": "16 Dec 2026 05:55",
-     "publisher": "BigGo Finance"
     },
     {
      "title": "New analysis reveals UAE healthcare ecosystem projected to surpass US$50 billion by 2029 - IndyStar",
@@ -6014,6 +5999,13 @@
      "summary": "Tokyo keeps second place as Seoul surpasses Singapore in global city ranking &nbsp;&nbsp; The Japan Times",
      "date": "14 Dec 2026 14:05",
      "publisher": "The Japan Times"
+    },
+    {
+     "title": "Musk Speaks Out Twice in 24 Hours: Most of China's New Power Comes From Solar, Which Will Surpass Coal Within 3-4 Years - BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ycmtuT0JmMFJPSGpzWnE3eGFUOFcwc3BuVGVWb0l6UlZNVkg0RzhZRGtJQzhrWEl3cnpKcG9SRlpqcC1qZmF0UGhwU3ZYcV9leFRUZFhHM0I0QndmYWpmRkZZOXJoNU5JRnI3c3cyV3AwdG9XZFE?oc=5",
+     "summary": "Musk Speaks Out Twice in 24 Hours: Most of China's New Power Comes From Solar, Which Will Surpass Coal Within 3-4 Years &nbsp;&nbsp; BigGo Finance",
+     "date": "16 Dec 2026 05:55",
+     "publisher": "BigGo Finance"
     },
     {
      "title": "Latest Trending News - The Sun Malaysia",
@@ -6037,20 +6029,6 @@
      "publisher": "Latin Times"
     },
     {
-     "title": "The 'Castillejos' Division of Spain surpasses NATO’s evaluation in Norway to assume allied land command in 2027 - Confidencial Digital",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb3hYSlB4LXF6OGNKcXA1SlYwaUloNng3UTI2OFRzczROaV92UEhLLW11WUJCeDVBWndqTDFaWTFIeEZPMWpLRmstRXd0eGZfajd2bXNrSUpSeUVuSGxwWlB4bkxjTE1kcGV0MGZCLTY3UE12a3JhNWQzTTZQdGdvbGZoTEZYSnJxOFlWbU1lNFVSdElZZks5eG02eXc1ekMxZm42RFBXWDNiem05UXlTcDB5aHJINjlVMDJXN004YUVNWEVSdFcteFdId19GZ9IB0wFBVV95cUxONjc4aVM5bnp0RGpWc19XM1NHa182VWFkOEFsbnFYdjNaVFdFX3R5TERJZWlNU3pIVWpYalZkR1ozQTRpS1l4YXMteWFXUVBQdmxEbk5lWjR1OUlFb0l1OFRFaVdiWHhORkZhaEhna3ZxUXJ6ZUpNM3RmS2lwbmNCbmhfbUVwU2FrMFV2VUxoY0ZfNGZCNnpxNjc2MWtZcUtrQ2Z0cW1CZEtoWk9wbTk2YkNwT0w1VFJvU0FSMHp1NWNXZUhtSFJCSGRrYWRrUjNuMmM0?oc=5",
-     "summary": "The 'Castillejos' Division of Spain surpasses NATO’s evaluation in Norway to assume allied land command in 2027 &nbsp;&nbsp; Confidencial Digital",
-     "date": "14 Dec 2026 22:02",
-     "publisher": "Confidencial Digital"
-    },
-    {
-     "title": "Belize's murder toll surpasses 2025 total - Caribbean National Weekly",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2NQVjd5a1pCN0FfYzBlbGlkQ1BLdU9CTE9QUml0VnlBbi11alZyakFkaFVSV3hHbGNsa3lQWUpIUV9VZS1sYkRzQ21uZGt2bDU5U1pwMXlwdkNaUVhkUG05YUxBZjVFY3hVNjR0d18wS0ZSVFhfbWJpN2lOSlVETjJjcjZDUkItdTJKa2JaVQ?oc=5",
-     "summary": "Belize's murder toll surpasses 2025 total &nbsp;&nbsp; Caribbean National Weekly",
-     "date": "15 Dec 2026 23:31",
-     "publisher": "Caribbean National Weekly"
-    },
-    {
      "title": "Results - Catholic Schools in the Archdiocese of New York",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zOVF4UlVreHc5Tm93c1RwbWFScjhGbHJGdVp3aHhsWFptZkVlQXJtV1UwZklJNTZUNXlWZUlOekpXMzlqR2N6aDA2VUtUS1g2SDBRN1VmdnJxQUk?oc=5",
      "summary": "Results &nbsp;&nbsp; Catholic Schools in the Archdiocese of New York",
@@ -6058,11 +6036,25 @@
      "publisher": "Catholic Schools in the Archdiocese of New York"
     },
     {
+     "title": "The 'Castillejos' Division of Spain surpasses NATO’s evaluation in Norway to assume allied land command in 2027 - Confidencial Digital",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb3hYSlB4LXF6OGNKcXA1SlYwaUloNng3UTI2OFRzczROaV92UEhLLW11WUJCeDVBWndqTDFaWTFIeEZPMWpLRmstRXd0eGZfajd2bXNrSUpSeUVuSGxwWlB4bkxjTE1kcGV0MGZCLTY3UE12a3JhNWQzTTZQdGdvbGZoTEZYSnJxOFlWbU1lNFVSdElZZks5eG02eXc1ekMxZm42RFBXWDNiem05UXlTcDB5aHJINjlVMDJXN004YUVNWEVSdFcteFdId19GZ9IB0wFBVV95cUxONjc4aVM5bnp0RGpWc19XM1NHa182VWFkOEFsbnFYdjNaVFdFX3R5TERJZWlNU3pIVWpYalZkR1ozQTRpS1l4YXMteWFXUVBQdmxEbk5lWjR1OUlFb0l1OFRFaVdiWHhORkZhaEhna3ZxUXJ6ZUpNM3RmS2lwbmNCbmhfbUVwU2FrMFV2VUxoY0ZfNGZCNnpxNjc2MWtZcUtrQ2Z0cW1CZEtoWk9wbTk2YkNwT0w1VFJvU0FSMHp1NWNXZUhtSFJCSGRrYWRrUjNuMmM0?oc=5",
+     "summary": "The 'Castillejos' Division of Spain surpasses NATO’s evaluation in Norway to assume allied land command in 2027 &nbsp;&nbsp; Confidencial Digital",
+     "date": "14 Dec 2026 22:02",
+     "publisher": "Confidencial Digital"
+    },
+    {
      "title": "B.C. finance minister says it will take ‘many, many years’ to fix $14-billion deficit - paNOW",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1hZbWZCSjNjSjFWYnpybkUwcEVtRllGX2xMREpKSjk4OTU4QjBBSFRTYk4taG1DUV9TQ040QTVCWG9jRkFmakVyUFdVNEtjLWRZdFNidmp0SlRMOU5kbHYxX3NVVlNoQk80ZkYwSUVHM2o5RVNiYUZrbkY5M0E3VEsySEdkdExXUzJwNHA0TUF5R1JNYTZDeDNTR2xvaTNjenc?oc=5",
      "summary": "B.C. finance minister says it will take ‘many, many years’ to fix $14-billion deficit &nbsp;&nbsp; paNOW",
      "date": "17 Dec 2026 07:43",
      "publisher": "paNOW"
+    },
+    {
+     "title": "Anthropic Surpasses 2 Trillion Dollars After 12 Percent Rally - Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vLVlVRUs0MXExYk9SODh1N052elU4bVFYT0FndnRIZUxOSjBUQndFT1hKRXc0ellDLS1lNEZ0YVBSRmhLclg0ZkxkU3FEOGFnOVJ6VnQ3aXZZU0hvRkVXeUpBZDllUXYwcHd5SlNZaThuM3c?oc=5",
+     "summary": "Anthropic Surpasses 2 Trillion Dollars After 12 Percent Rally &nbsp;&nbsp; Limapagi",
+     "date": "19 Dec 2026 05:53",
+     "publisher": "Limapagi"
     }
    ]
   },
@@ -6301,13 +6293,6 @@
      "publisher": "Bar and Bench"
     },
     {
-     "title": "NEET paper leak: Will ensure NTA Exam reforms don’t remain on paper, says SC - The Tribune",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR3FYVTJqNTF1Y1pfRGZZNmdUNUlkVjNTR2dDMHpLWXFvRDZEaWxDdVRxT1l6RTlkLUF5dHVLcmtOSVVXN1MtSHdFNEVBdlZwM2o0TjR3QzdLaFk2SFpfNjNDSV9kOVVyd3hXbjZad0UxWVJYbTBhNW1Ubko2YzhfdnB6ekJhakstU3NHRmlPdTF5ZjRyaFBkbkVzOW1FUjU1Y0ZfcUpzM3hfVTFkVlhKdExXa3LSAbgBQVVfeXFMTUozMW5pdnJBaGZkbGlNOTJJSGRrUm84MDJiLXAwRlhSc2REWC1iRHdJSWs5UXo5emk1MDNHd0tzTXd3YmZFZE56NHcxUWl1c0tSa055eVRNTmdYbEFWc29SVDhKdHZTXzFyNUtrWmtWN3VRX2tjNGJTTHo1MFJjLVhveW1qY2dYMkhoWWp5R0l1MVFRZUV6OGx2bG5CeDRNZWZ4ZWFyUlZrbFV2UGRnUGU1ZVVNWTRiNQ?oc=5",
-     "summary": "NEET paper leak: Will ensure NTA Exam reforms don’t remain on paper, says SC &nbsp;&nbsp; The Tribune",
-     "date": "14 Dec 2026 20:38",
-     "publisher": "The Tribune"
-    },
-    {
      "title": "5 big news stories of 2026 that demand follow-up: From NEET paper leak to Ram Mandir donation theft - NewsGram",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPck1MZ3RyZllBMEFyODRaVjdTUklaSC0wZFU0NjZzekhKaTFKYWxybGNqbjgzUENIdW5aOEhLZ3g0LTNQZkNhRWJSQlBOSEo3T1RQekc4Yk1FUm5QS3B1MEtkUFhVbnk3dzl1N0J0RUZia0haMzFBQlJCWkYzcXRvQ1R2R1VnZGF6M3fSAZcBQVVfeXFMTldFZm5aMUJSbEJfcTI4ZE94RmFYWHZQeHhablNqYVVrY292dENmNjZoLWtDS2ZjSDhpblBWaldDM2hRTTFScGptZHBOYmVoXzFmNERrRmZraURPbjdaNHUzSDRoTG5NN3hnaDlNSGlnRncwLWVPXzA0TWUtdkFQVnBfZjI1MmJlZl9xZ0VnMVhMajRMZmhiUQ?oc=5",
      "summary": "5 big news stories of 2026 that demand follow-up: From NEET paper leak to Ram Mandir donation theft &nbsp;&nbsp; NewsGram",
@@ -6320,13 +6305,6 @@
      "summary": "Pen & paper or digital NEET? NTA ready for both, Centre to take call &nbsp;&nbsp; The Times of India",
      "date": "15 Dec 2026 05:06",
      "publisher": "The Times of India"
-    },
-    {
-     "title": "NEET-UG Reforms: Supreme Court Calls NTA Steps Heartening, Presses Centre On Implementation - LawChakra",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFSTVuU3RZR2Qzalh6WUx6MzhMQ0pzQ3AtQkdfSF9HNlNvTjFEdXAzcnN1eDBCcUhzOFN0dm5QMVh5YmhXVlZRMEs2bDRBaEw3YUU0dXF1UVJDaVJjNTR4THFWVk1rQQ?oc=5",
-     "summary": "NEET-UG Reforms: Supreme Court Calls NTA Steps Heartening, Presses Centre On Implementation &nbsp;&nbsp; LawChakra",
-     "date": "14 Dec 2026 18:24",
-     "publisher": "LawChakra"
     },
     {
      "title": "NEET 2027 in hybrid mode, Nilekani-led panel likely to recommend - Careers360",
@@ -6353,7 +6331,7 @@
      "title": "NEET 2027 Exam Mode: Will NEET UG 2027 Be Conducted Online? - Careers360",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMGZsNDdBT3dyR1RTWERvbF96dXU2QVVfNFZGQlVDeExfeUZhZ0FGY3JiLW5KNUNEY1hGWDR2aEpSb2NxMWRDWS1aTXNuc3R3N0cxaEQwZGs0ZkZSVFlTcHJaOHUyWmk2NnlQZg?oc=5",
      "summary": "NEET 2027 Exam Mode: Will NEET UG 2027 Be Conducted Online? &nbsp;&nbsp; Careers360",
-     "date": "17 Dec 2026 16:41",
+     "date": "17 Dec 2026 10:41",
      "publisher": "Careers360"
     }
    ]
@@ -6391,13 +6369,6 @@
      "summary": "NTA set to conduct NEET UG 2027 exam in both online and offline modes &nbsp;&nbsp; FlipItMoney",
      "date": "14 Dec 2026 21:17",
      "publisher": "FlipItMoney"
-    },
-    {
-     "title": "NEET UG 2027 Online or Offline? Centre's decision on examination mode expected within a week; why the transition is challenging - EdexLive",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRll5bHhUb2wxN1BxcWpIdlVmSFRrRFQ4M0VMNjVQejBvajgtWjRERjNsMmhEeGY5eHMwUGd2SjBwZFVMSmxYRVpJMjUtUUVHUEZjeFBpdXpJclBjWUxpVU4yTkNTX3kzZlp3aVZkc1FpUjlPVTA0QXN5c3kxOEFPWWVWZFlkRmFFakxmWlZvenVTTTQ1VFhlb19rdmcyV091N2pwaHE1RUVCMC1MR1ZrNGQ4TmlxRjdudzNha3ZXMFdaSnQySjY3cF9fNmI0ZDZyREZVMHA1bHlZZU54Y1ZPM3BQZFh0TXVMclE00gH4AUFVX3lxTE5jSGpydWR3bTBNNDZCcjBROE9XazliaGpYdnhHRFFTaGpKVFdYTlVnemtGV2piRFFlSFpTM041alB4VkRNZTNpTURnOTdlVk1lZ0c0cV84Skhscng2czZZLUVFU3hWbzZNeU5ndm1RVXNVaS1OZnBvZnd1RDJuLXR1MjdkeFRSdFdCMklpMzlkaUJUVnlWZVBrOUNEUXRhN2FGQjJ6aUtvQ20wWEFKNFhmek8tWTBjLXg4d0JYYVlTZHJMX1I4dHZDenI1Y2F1QTF6NFRTUnhneU9rbnlEeGszMDV5RVRZUnpOOFlSNmlIYjRUd1pyN2Zq?oc=5",
-     "summary": "NEET UG 2027 Online or Offline? Centre's decision on examination mode expected within a week; why the transition is challenging &nbsp;&nbsp; EdexLive",
-     "date": "14 Dec 2026 12:30",
-     "publisher": "EdexLive"
     },
     {
      "title": "NEET UG 2027 CBT Decision Likely in 7-10 Days, Says Pralhad Joshi; Exam to Be Glitch-Free - The Jan Post",
@@ -6599,6 +6570,13 @@
      "publisher": "Funds Society"
     },
     {
+     "title": "CAD-Integrated Expert System for Manufacturability Assessment of Sheet Metal Parts - GameDev.net",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUWlhaHg1SG9tQk1yTE1WYVR0bDJWeG9kY042ZkdBTGpqcFhHZ0tWaTRobGtPOXlFMkppTllkOTB0SG9hcDU0cVBVUVo5OEI5VlhON2lSaWlsMlAzUUNuMWZ0TXFVVUE2VUJkdGlENlhCNll2Sm5Zak16WWlTX0F6ajFNemVTZ21wRlV4TXFUSlpvZ3V5U3hGak1idDVVd3lBcnozZFNqbDg4VFk?oc=5",
+     "summary": "CAD-Integrated Expert System for Manufacturability Assessment of Sheet Metal Parts &nbsp;&nbsp; GameDev.net",
+     "date": "18 Dec 2026 11:31",
+     "publisher": "GameDev.net"
+    },
+    {
      "title": "NBG: Virtual asset sector subject to strict oversight in line with international supervisory standards - 1TV.GE",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGl1RkhNdHZBSF84TUxOUUNxT1kwelp1Ni1rdkZzZGtmUHFZaERZcFd1eUcwZHZDODlsdi1tY3dmendQZlZsT1V6MFpQYjJJY1VMeDN3dUc1by1lMGp2a2VKenpWcG9VSnk0YmtQeVpUeW1zVDk5RHAxVDV6Y2NvTHd5elJpU09YMVFRZVdhcWZvaHVWemx0UjEtbkFQMmVwNUs3UmgwM0ZRakZpcTJYMTJUdUZHamk5YTFLSnlPN0p1VHM5OF96cDFB?oc=5",
      "summary": "NBG: Virtual asset sector subject to strict oversight in line with international supervisory standards &nbsp;&nbsp; 1TV.GE",
@@ -6674,7 +6652,6 @@
   "Moneycontrol.com": 2,
   "Medical Dialogues": 2,
   "Adda247": 2,
-  "KollegeApply News": 2,
   "LEADERSHIP Newspapers": 2,
   "Tribune Online": 2,
   "Public Services International": 2,
@@ -6682,14 +6659,15 @@
   "Investing.com India": 2,
   "Funds Society": 2,
   "The Trumpet Newspaper": 2,
+  "Hindustan Times": 1,
   "The 420.in": 1,
   "Times Now": 1,
   "INTOSAI Journal": 1,
   "The Economic Times": 1,
+  "KollegeApply News": 1,
   "internationalfinance.com": 1,
   "Business Upturn": 1,
   "ET Education": 1,
-  "The Times Of Central Asia": 1,
   "WhichSchoolAdvisor.com": 1,
   "Tuko News": 1,
   "Femtech Insider": 1,
@@ -6702,7 +6680,7 @@
   "The Boss Newspaper": 1,
   "Techeconomy": 1,
   "PRC Board": 1,
-  "Sahara Reporters": 1,
+  "TVC News": 1,
   "Nature": 1,
   "Deccan Chronicle": 1,
   "explainx.ai": 1,
@@ -6710,19 +6688,19 @@
   "Vartha Bharati": 1,
   "FXStreet": 1,
   "Военное дело": 1,
-  "Anadolu Ajansı": 1,
   "South China Morning Post": 1,
+  "Anadolu Ajansı": 1,
   "ITIJ": 1,
-  "BigGo Finance": 1,
   "IndyStar": 1,
   "The Japan Times": 1,
+  "BigGo Finance": 1,
   "The Sun Malaysia": 1,
   "Головне в Україні": 1,
   "Latin Times": 1,
-  "Confidencial Digital": 1,
-  "Caribbean National Weekly": 1,
   "Catholic Schools in the Archdiocese of New York": 1,
+  "Confidencial Digital": 1,
   "paNOW": 1,
+  "Limapagi": 1,
   "Inc42": 1,
   "FreeJobAlert.Com": 1,
   "Vanguard News": 1,
@@ -6732,12 +6710,10 @@
   "Howl.Link": 1,
   "Free Press Journal": 1,
   "Bar and Bench": 1,
-  "The Tribune": 1,
   "NewsGram": 1,
-  "LawChakra": 1,
   "FlipItMoney": 1,
-  "EdexLive": 1,
   "The Jan Post": 1,
+  "GameDev.net": 1,
   "1TV.GE": 1,
   "DIPR Nagaland": 1
  }
