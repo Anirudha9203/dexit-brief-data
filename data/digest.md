@@ -1,20 +1,20 @@
-# Scrape 26 Dec 2026 08:44 IST
+# Scrape 26 Dec 2026 12:12 IST
  (compact digest; full file: data/latest.md)
 
 ## Fetch status
 - ET Education News: 200 (43 items)
-- ET Government Policies: 200 (36 items)
+- ET Government Policies: 200 (29 items)
 - ET Edutech: 200 (29 items)
 - ET Industry: 200 (35 items)
 - ET Partnerships: 200 (29 items)
-- ET International: 200 (34 items)
+- ET International: 200 (28 items)
 - ET Emerging Tech: 200 (24 items)
 - HT Education: 200 (60 items)
 - HT Competitive Exams: 200 (30 items)
 - HT Employment News: 200 (30 items)
 - HT Board Exams: 200 (28 items)
 - HT Exam Results: 200 (30 items)
-- Indian Express Education: 200 (50 items)
+- Indian Express Education: 403 (0 items)
 - Inshorts Education: 200 (10 items)
 - Careers360 Exam News: 403 (0 items)
 - Free Press Journal Education: 200 (20 items)
@@ -28,19 +28,19 @@
 - Inc42 buzz: 200 (18 items)
 - e-Assessment Association news: 200 (32 items)
 - The South First Keralam: 200 (46 items)
-- The Hans India Mumbai: 200 (17 items)
+- The Hans India Mumbai: 200 (12 items)
 - ThePrint India: 200 (0 items)
-- Patrika Patna news: 200 (21 items)
+- Patrika Patna news: 200 (22 items)
 - World Assessment Council M&A: 200 (25 items)
-- Elets digitalLEARNING: 200 (43 items)
-- Kerala Kaumudi Kerala general: 200 (16 items)
+- Elets digitalLEARNING: 200 (44 items)
+- Kerala Kaumudi Kerala general: 403 (0 items)
 - Inspera press releases: 403 (0 items)
 - Edtech Innovation Hub news: 200 (31 items)
 - IT Brief UK: 406 (0 items)
 - NCVET assessment agencies: 403 (0 items)
 - Eduquity site: 403 (0 items)
-- RSS: Indian Express Education: 200 (60 items)
-- RSS: HT Education RSS: 200 (26 items)
+- RSS: Indian Express Education: 403 (0 items)
+- RSS: HT Education RSS: 200 (19 items)
 - RSS: TOI Education: 200 (20 items)
 - RSS: The Hindu Education: 200 (60 items)
 - News search: CBT exam agency contract India: 200 (9 items)
@@ -73,7 +73,7 @@
 - News search: RM Assessment ITTS collaboration: 200 (0 items)
 - News search: Imarticus IPO: 200 (1 items)
 - News search: Sify Technologies results exam: 200 (0 items)
-- News search: Hiring of technology consultants for CBT exams: 200 (8 items)
+- News search: Hiring of technology consultants for CBT exams: 200 (9 items)
 - News search: SEAB e-Examinations: 200 (0 items)
 - News search: CBSE on-screen marking Coempt penalty: 200 (0 items)
 - News search: Bihar daroga exam leak EOU: 200 (0 items)
@@ -115,25 +115,23 @@
 - News search: Pearson VUE India test centre: 200 (0 items)
 - News search: Prometric India test centre: 200 (0 items)
 - News search: Sify iTest assessment: 200 (0 items)
-- News search: TCS iON Digital Zone exam centre: 429 (0 items)
+- News search: TCS iON Digital Zone exam centre: 200 (0 items)
 - News search: NCVET empanelled assessment agency: 200 (2 items)
 
 
 ## Publishers seen in keyword search (candidates for new sources)
 - The Times of India: 10
-- AglaSem News: 5
-- PW: 5
-- FreeJobAlert.Com: 5
+- AglaSem News: 6
+- PW: 6
+- FreeJobAlert.Com: 6
 - Shiksha.com: 4
 - The Economic Times: 4
 - Press Information Bureau: 4
 - Hindustan Times: 3
 - NDTV: 3
-- Jagran Josh: 3
 - Adda247: 3
 - Sanskriti IAS: 3
 - Digital Boom: 3
-- TradingView: 3
 - The Jan Post: 2
 - ET Education: 2
 - ThePrint: 2
@@ -141,13 +139,14 @@
 - Sakshi Education: 2
 - Careers360: 2
 - FlipItMoney: 2
+- Jagran Josh: 2
 - The Guardian Nigeria News: 2
 - Tribune Online: 2
 - MSME Africa: 2
 - Daily Report Nigeria: 2
+- TradingView: 2
 - The New Indian Express: 2
 - Cryptonews.net: 2
-- Kriptofoni: 2
 - Education Times: 2
 - The Indian Express: 1
 - India Today: 1
@@ -158,7 +157,6 @@
 - News18: 1
 - The Hawk: 1
 - The News Mill: 1
-- Telegraph India: 1
 - Career Power: 1
 - Business Today: 1
 - The Tribune: 1
@@ -180,19 +178,24 @@
 - Investing.com India: 1
 - Rediff.com: 1
 - Transfermarkt: 1
+- HPCwire: 1
+- Yahoo Finance Australia: 1
 
 
 ## Carried over from scrapes of the previous 3 days (no longer on the pages today; covers weekends)
 - [UP govt announces annual exam schedule, weightage for Classes 1st to 8th Uttar Pradesh has announced the 2026-27 annual examination schedule for Parishadiya Vidyalayas. Classes 1 to 8 will take exams from February 19 to 26, 2027, with different written and oral assessment formats and evaluation a
 - [UGC clears 21 foreign university proposals; Exeter, Brunel plan Gurugram campuses The UGC has issued 21 letters of intent to foreign universities seeking to establish campuses in India, up from 14 in February. Two British universities, Brunel and Exeter, have also announced plans to open campuses
+- [NDMC invites corporates to upgrade computer labs across 29 schools NDMC has invited companies and eligible organisations to support computer laboratory upgrades in 29 schools through CSR funding. The proposal includes 609 all-in-one desktops, interactive panels, Wi-Fi connectivity, licensed softw
 - [HC overturns order cancelling 3 UPPSC exams](https://inshorts.com/en/news/hc-overturns-order-cancelling-3-uppsc-exams-1798102355496) (2026-12-25, Inshorts Education)
 - [KEA NEET PG 2026 Seat Resignation Window to Close on December 24, candidates to pay Rs 1.5 Lakh Penalty](https://medicaldialogues.in/news/education/medical-admissions/kea-neet-pg-2026-seat-resignation-window-to-close-on-december-24-candidates-to-pay-rs-15-lakh-penalty-185867) (2026-12-25, Medical
 - [MBBS abroad: FMGs cannot claim local quota status for NEET PG admissions- Andhra Pradesh HC](https://medicaldialogues.in/news/education/mbbs-abroad-fmgs-cannot-claim-local-quota-status-for-neet-pg-admissions-andhra-pradesh-hc-185829) (2026-12-25, Medical Dialogues Admissions)
 - [NEET PG 2026: MCC Extends PwD Portal Deadline for Round 3 Counselling Till December 24](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-2026-mcc-extends-pwd-portal-deadline-for-round-3-counselling-till-december-24-185885) (2026-12-25, Medical Dialogues Admissions)
+- [upGrad Invests INR 38 Cr in Medical AI Startup Lymph Labs](https://india.entrepreneur.com/business-news/upgrad-invests-inr-38-cr-in-medical-ai-startup-lymph-labs) (2026-12-25, Entrepreneur India business news)
 - [NEET छात्रा मौत मामले की फाइल बंद नहीं होगी, क्लोजर रिपोर्ट खारिज](https://www.patrika.com/national-news/patna-neet-student-death-case-pocso-court-rejects-cbi-closure-report-21296873) (2026-12-25, Patrika Patna news)
 - [कठौता झील में मिट्टी खुदाई पर उठे सवाल, अधिकारी मौन](https://www.patrika.com/lucknow-news/lucknow-kathauta-lake-cleaning-no-tender-no-records-nagar-nigam-21309027) (2026-12-25, Patrika Patna news)
 - [Exam Prep Karo Free JEE-NEET Portal Tops 2.29 Lakh Users](https://digitallearning.eletsonline.com/2026/12/exam-prep-karo-portal-registrations/) (2026-12-25, Elets digitalLEARNING)
 - [Foreign Universities: UGC Issues 21 Letters of Intent](https://digitallearning.eletsonline.com/2026/12/ugc-21-foreign-universities-india/) (2026-12-25, Elets digitalLEARNING)
+- [NMC asks medical colleges to submit NEET-SS 2025 admission details by Jan 8](https://www.hindustantimes.com/education/news/nmc-asks-medical-colleges-to-submit-neet-ss-2025-admission-details-by-jan-8-101798084358591.html) (2026-12-25, RSS: HT Education RSS)
 - [Bihar Board exams 2027: BSEB bans shoes and socks at Matric, Intermediate exam centres; check new guidelines](https://timesofindia.indiatimes.com/education/news/bihar-board-exams-2027-bseb-bans-shoes-and-socks-at-matric-intermediate-exam-centres-check-new-guidelines/articleshow/137006264.cms) (20
 - [IBPS Clerk prelims scorecard 2026 released at ibps.in; vacancies increased to 14,353: Check direct link to download](https://timesofindia.indiatimes.com/education/news/ibps-clerk-prelims-scorecard-2026-released-at-ibps-in-vacancies-increased-to-14353-check-direct-link-to-download/articleshow/1370
 - [SSC Stenographer Grade C, D result 2026 released at ssc.gov.in; 24,410 candidates qualify for Skill Test: Check direct link to download](https://timesofindia.indiatimes.com/education/news/ssc-stenographer-grade-c-d-result-2026-released-at-ssc-gov-in-24410-candidates-qualify-for-skill-test-direct-
@@ -242,7 +245,6 @@
 ## ET Government Policies
 - [0 9 Tamil Nadu to integrate JEE, NEET coaching into regular school hours under Vetri Padhai](https://education.economictimes.indiatimes.com/news/government-policies/tamil-nadu-to-integrate-jee-neet-coaching-into-regular-school-hours-under-vetri-padhai/136475950)
 - [AI learning in village schools: Uttar Pradesh plans technology push from primary level Uttar Pradesh is planning AI-enabled learning in village schools, particularly at primary and secondary levels, Minister Ravindra Jaiswal said at UP EduCon 2.0. The state also highlighted plans to upgrade ITIs,
-- [NDMC invites corporates to upgrade computer labs across 29 schools NDMC has invited companies and eligible organisations to support computer laboratory upgrades in 29 schools through CSR funding. The proposal includes 609 all-in-one desktops, interactive panels, Wi-Fi connectivity, licensed softw
 
 ## ET Edutech
 - [Aakash ownership battle ends as Manipal, Byju’s parent and GLAS Trust reach settlement NCLT approves compromise backed by over 99% of Think & Learn's creditors, ending prolonged litigation over the test-preparation company's ownership and governance](https://education.economictimes.indiatimes.com
@@ -314,18 +316,6 @@
 - [SSC GD Constable Result 2026 declared at ssc.gov.in, check roll numbers here](https://www.hindustantimes.com/education/exam-results/ssc-gd-constable-result-2026-declared-at-ssc-gov-in-check-roll-numbers-here-101791864371426.html)
 - [BTE UP Re-evaluation Result 2026 for June exam declared, direct link to check results here](https://www.hindustantimes.com/education/exam-results/bte-up-re-evaluation-result-2026-for-june-exam-declared-at-bteup-ac-in-direct-link-to-check-results-here-101791862820128.html)
 
-## Indian Express Education
-- [UGC leaves to DU the decision on admitting FYUP graduates to 1-year Master’s courses](https://indianexpress.com/article/education/ugc-delhi-university-fyup-one-year-masters-admissions-delhi-hc-11020639/)
-- [‘Why should teachers get more respect than others?’](https://indianexpress.com/article/education/upsc-ias-vikas-divyakirti-guru-shishya-chatgpt-gemini-ai-teaching-guru-shishya-screen-expresso-11019234/)
-- [In a first, JEE Main 2027 aspirants can withdraw from Jan exam; will get 80% fee refunded](https://indianexpress.com/article/education/jee-main-2027-session-1-withdrawal-window-80-percent-application-fee-refund-nta-notice-jeemain-nta-gov-in-11019981/)
-- [CUET PG 2027: UGC drops 43 non language papers](https://indianexpress.com/article/education/cuet-pg-2027-ugc-drops-43-non-language-papers-11019827/)
-- [Delhi Police Result Row: SSC clarifies 9 concerns, from missing ranks to roll numbers](https://indianexpress.com/article/education/ssc-clarifies-delhi-police-constable-2025-result-irregularities-equipercentile-normalisation-11019146/)
-- [NMC seeks NEET SS 2025 admission details from medical colleges by January 8](https://indianexpress.com/article/education/nmc-seeks-neet-ss-2025-admission-details-medical-colleges-last-date-january-8-11019092/)
-- [J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31](https://indianexpress.com/article/education/jammu-and-kashmir-bank-probationary-prelims-2026-jkb-bank-in-exam-pattern-download-link-ibpsreg-ibps-in-11019843/) - J&K Bank PO Admit Card 2026 Out: Candidates can download their admi
-- [KEA UGCET 2027: Exam to be held on April 16-17; apply from January 10](https://indianexpress.com/article/education/kea-ugcet-2027-exam-dates-out-april-16-17-application-form-january-10-cetonline-karnataka-gov-in-11019692/) - The application process will begin on January 10 and continue until Febr
-- [Ministry’s free JEE Main, NEET preparation portal records 2.29 lakh registrations within 18 days of launch; this state tops list](https://indianexpress.com/article/education/centres-jee-main-neet-preparation-portal-records-2-29-lakh-registrations-within-18-days-of-launch-this-state-tops-list-1101
-- [BPSC 72nd CCE preliminary exam to be held on January 17](https://indianexpress.com/article/education/bpsc-72nd-cce-preliminary-exam-to-be-held-on-january-17-11017687/) - The examination will be held from 12 noon to 2 pm across various districts of the state.
-
 ## Inshorts Education
 - [NTA drops 43 papers from CUET-PG 2027 after review](https://inshorts.com/en/news/nta-drops-43-papers-from-cuet-pg-2027-after-review-1798179625445)
 
@@ -336,7 +326,7 @@
 
 ## Medical Dialogues Admissions
 - [Chhattisgarh NEET PG 2026 Counselling Round 3 Seat Allotment Postponed, MCC Schedule awaited](https://medicaldialogues.in/news/education/medical-admissions/chhattisgarh-neet-pg-2026-counselling-round-3-seat-allotment-postponed-mcc-schedule-awaited-186015)
-- [NEET: NTA introduces ‘My NTA Profile’ to simplify registration, application process](https://medicaldialogues.in/news/education/neet-nta-introduces-my-nta-profile-to-simplify-registration-application-process-186002)
+- [NEET: NTA introduces 'My NTA Profile' to simplify registration, application process](https://medicaldialogues.in/news/education/neet-nta-introduces-my-nta-profile-to-simplify-registration-application-process-186002)
 - [NEET PG 2026 counselling: MCC gives final opportunity to resign allotted seats](https://medicaldialogues.in/news/education/medical-admissions/neet-pg-2026-counselling-mcc-gives-final-opportunity-to-resign-allotted-seats-185988)
 - [NEET SS counselling 2025: MCC issues notice for 18 candidates over pending refunds](https://medicaldialogues.in/news/education/medical-admissions/neet-ss-counselling-2025-mcc-issues-notice-for-18-candidates-over-pending-refunds-186008)
 - [Exam prep karo: 48,820 students register for NEET practice tests, says Govt](https://medicaldialogues.in/news/education/exam-prep-karo-48820-students-register-for-neet-practice-tests-says-govt-185959)
@@ -451,9 +441,6 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [Research that resonates: SEABâs sharing at MOE Research Forum 2025 SEAB-link Issue 1/2026 (opens in new tab)](https://www.seab.gov.sg/seab-link-issue-1-2026/research-that-resonates-seab-sharing-at-moe-research-forum-2025/) - SEAB-link Issue 3/2025
 
 
-## Entrepreneur India business news
-- [upGrad Invests INR 38 Cr in Medical AI Startup Lymph Labs](https://india.entrepreneur.com/business-news/upgrad-invests-inr-38-cr-in-medical-ai-startup-lymph-labs)
-
 ## e-Assessment Association news
 - [Digital Assessment in 2026 and What Comes Next](https://www.e-assessment.com/news/digital-assessment-in-2026-and-what-comes-next)
 - [Digital assessment in 2026: five trends shaping the future of assessment](https://www.e-assessment.com/news/press-release-news/digital-assessment-in-2026-five-trends-shaping-the-future-of-assessment)
@@ -517,22 +504,9 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [Naria Santa Lucia leaves Microsoft after seven years leading digital and AI skills initiatives](https://www.edtechinnovationhub.com/news/naria-santa-lucia-leaves-microsoft-after-seven-years-leading-digital-and-ai-skills-initiatives)
 - [Google appoints Anne Claire Grammer to senior Gemini mental health safety role](https://www.edtechinnovationhub.com/news/google-appoints-anne-claire-grammer-to-senior-gemini-mental-health-safety-role)
 
-## RSS: Indian Express Education
-- [To avoid clash with JEE Main, CGBSE revises Class 12th board exam 2027 timetable](https://indianexpress.com/article/education/to-avoid-clash-with-jee-main-cgbse-revises-class-12th-board-exam-2027-timetable-11016261/) (22 Dec 2026 14:15)
-- [CUET PG 2027 exam from March 2: Apply through ‘My NTA Profile’ one-time portal](https://indianexpress.com/article/education/cuet-pg-2027-application-out-nta-gov-in-steps-register-eligibility-criteria-registration-fee-exam-date-11015901/) (22 Dec 2026 10:18)
-- [Today News Headlines for School Assembly, December 22, 2026: CUET PG registration begins, Iran hits US base in Kuwait](https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-22-2026-india-pm-modi-winter-session-lok-sabha-clat-consortium-delhi-high-court-new-
-- [TNPSC Group 1 Result 2026 Out: 1,025 candidates shortlisted for Mains; where to check PDF](https://indianexpress.com/article/education/tnpsc-group-1-result-2026-out-1025-candidates-shortlisted-mains-pdf-download-link-tnpsc-gov-in-11015070/) (21 Dec 2026 16:14)
-- [NTA receives Rs 345 crore in NEET UG 2026 application fees, refunds Rs 294.83 crore after paper leak](https://indianexpress.com/article/education/nta-refunds-rs-294-crore-neet-ug-2026-re-exam-application-fees-paper-leak-cancellation-lok-sabha-winter-session-11014943/) (21 Dec 2026 15:47)
-- [AICTE invites applications for institutional development schemes; last date January 15](https://indianexpress.com/article/education/aicte-applications-institutional-development-schemes-idea-lab-margdarshan-modrobs-grant-organising-conference-aicte-gov-in-11014622/) (21 Dec 2026 12:28)
-- [JEE Main 2027: From NCERT to advanced math; step-by-step expert preparation guide](https://indianexpress.com/article/education/jee-main-mathematics-preparation-strategy-chapter-weightage-important-topics-11014581/) (21 Dec 2026 12:05)
-- [IBPS Clerk Main Admit Card 2026 Out: Check how to download](https://indianexpress.com/article/education/ibps-clerk-main-admit-card-2026-out-check-direct-link-steps-download-pdf-exam-december-27-11013701/) (20 Dec 2026 15:03)
-- [UGC NET December 2026: NTA issues subject-wise schedule for Dec 21, Rajasthani re-exam](https://indianexpress.com/article/education/ugc-net-december-2026-exam-schedule-december-21-subject-wise-timetable-shift-1-shift-2-rajasthani-re-examination-nta-11012068/) (19 Dec 2026 11:05)
-- [IIT Bombay aims to reduce placement pressure, encourage alternative career paths](https://indianexpress.com/article/education/hostel-designs-and-disciplinary-rules-to-placements-iit-bombay-rethinks-campus-policies-with-student-centric-reforms-suicide-jee-main-11011130/) (18 Dec 2026 12:30)
-
 ## RSS: HT Education RSS
 - [43 non-language question papers dropped from CUET-PG 2027 after NTA review](https://www.hindustantimes.com/india-news/43-papers-dropped-from-cuet-pg-2027-after-ntareview-101798138654216.html) (25 Dec 2026 07:47) - NTA has discontinued 43 non-language question papers from the CUET-PG 2027 exam.
 - [Inspired by 12th fail, Gourab Karmakar secures AIR 2 in UPSC ESE- shares his success mantra](https://www.hindustantimes.com/education/success-stories/inspired-by-12th-fail-gourab-karmakar-secures-air-2-in-upsc-ese-shares-his-success-mantra-101798099798117.html) (24 Dec 2026 13:46) - A year of stu
-- [NMC asks medical colleges to submit NEET-SS 2025 admission details by Jan 8](https://www.hindustantimes.com/education/news/nmc-asks-medical-colleges-to-submit-neet-ss-2025-admission-details-by-jan-8-101798084358591.html) (24 Dec 2026 09:25) - The National Medical Commission (NMC) said admissions 
 
 ## RSS: TOI Education
 - [JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on January 13](https://timesofindia.indiatimes.com/education/news/jee-main-2027-admit-card-date-announced-nta-to-release-session-1-hall-tickets-at-jeemain-nta-nic-in-on-january-13/articleshow/1370
@@ -581,15 +555,14 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 
 ## News search: SSC exam agency CBT
 - [UGC NET 2026 Exam Day Guidelines: Check Reporting Time, Dress Code & List of Prohibited Items - Shiksha.com] (21 Dec 2026 13:30, Shiksha.com) - UGC NET 2026 Exam Day Guidelines: Check Reporting Time, Dress Code & List of Prohibited Items &nbsp;&nbsp; Shiksha.com
-- [UGC NET Dec 2026: NTA Announces Rajasthani Subject Re-Exam After Technical Glitch; Check Revised Schedule - Telegraph India] (19 Dec 2026 11:22, Telegraph India) - UGC NET Dec 2026: NTA Announces Rajasthani Subject Re-Exam After Technical Glitch; Check Revised Schedule &nbsp;&nbsp; Telegraph Indi
 - [CUET PG 2027 CBT Guidelines: How to Attempt the Online Exam - PW] (24 Dec 2026 19:18, PW) - CUET PG 2027 CBT Guidelines: How to Attempt the Online Exam &nbsp;&nbsp; PW
-- [NTA to Use Signal Jammers and CCTV Cameras to Prevent AI Cheating in NEET UG, JEE Main and CUET - Jagran Josh] (24 Dec 2026 12:30, Jagran Josh) - NTA to Use Signal Jammers and CCTV Cameras to Prevent AI Cheating in NEET UG, JEE Main and CUET &nbsp;&nbsp; Jagran Josh
-- [NTA Removes 43 CUET PG Test Papers, Introduces New 3-Year LLB Paper for 2027 - Adda247] (24 Dec 2026 15:35, Adda247) - NTA Removes 43 CUET PG Test Papers, Introduces New 3-Year LLB Paper for 2027 &nbsp;&nbsp; Adda247
 - [SSC tightens data security after claim of 25 million candidates' personal information being held by unide - The Times of India] (20 Dec 2026 14:14, The Times of India) - SSC tightens data security after claim of 25 million candidates' personal information being held by unide &nbsp;&nbsp; The Time
 - [CUET PG Syllabus 2027 and Exam Pattern, Check Paper Codes and Subject Wise Syllabus PDF - Career Power] (22 Dec 2026 13:30, Career Power) - CUET PG Syllabus 2027 and Exam Pattern, Check Paper Codes and Subject Wise Syllabus PDF &nbsp;&nbsp; Career Power
 - [RRB Group D New Vacancy 2026 Approved By Ministry of Railway For 35,600 Various Posts, Check Notice - Adda247] (22 Dec 2026 13:30, Adda247) - RRB Group D New Vacancy 2026 Approved By Ministry of Railway For 35,600 Various Posts, Check Notice &nbsp;&nbsp; Adda247
 - [RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2 - AglaSem News] (25 Dec 2026 13:30, AglaSem News) - RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2 &nbsp;&nbsp; AglaSem News
+- [NTA Removes 43 CUET PG Test Papers, Introduces New 3-Year LLB Paper for 2027 - Adda247] (24 Dec 2026 15:35, Adda247) - NTA Removes 43 CUET PG Test Papers, Introduces New 3-Year LLB Paper for 2027 &nbsp;&nbsp; Adda247
 - [RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked - AglaSem News] (24 Dec 2026 18:13, AglaSem News) - RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked &nbsp;&nbsp; AglaSem News
+- [My NTA Profile: How to Register at exams.nta.gov.in - AglaSem News] (25 Dec 2026 14:05, AglaSem News) - My NTA Profile: How to Register at exams.nta.gov.in &nbsp;&nbsp; AglaSem News
 
 ## News search: TCS iON exam
 - [Relief for NEET-PG 2026 candidates? Qualifying percentile cut likely as nearly 20,000 medical seats stay vacant: Report - Business Today] (25 Dec 2026 14:27, Business Today) - Relief for NEET-PG 2026 candidates? Qualifying percentile cut likely as nearly 20,000 medical seats stay vacant: Report &
