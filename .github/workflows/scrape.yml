@@ -1,8 +1,9 @@
 name: Daily scrape
 on:
   schedule:
-    - cron: "30 23 * * *"  # 05:00 IST (GitHub often runs scheduled jobs late)
-    - cron: "45 0 * * *"   # 06:15 IST backup run
+    # GitHub runs scheduled jobs 3 to 7 hours late, so these start early to be ready for the 08:25 IST brief
+    - cron: "17 19 * * *"  # 00:47 IST
+    - cron: "37 20 * * *"  # 02:07 IST backup run
   workflow_dispatch:
   push:
     paths: ["scrape.py", "digest.py", "sources.txt", "feeds.txt", "keywords.txt", ".github/workflows/scrape.yml"]
