@@ -1,4 +1,4 @@
-# Scrape 02 Jan 2027 06:18 IST
+# Scrape 02 Jan 2027 07:05 IST
  (compact digest; full file: data/latest.md)
 
 ## Fetch status
@@ -28,16 +28,16 @@
 - Inc42 buzz: 200 (18 items)
 - e-Assessment Association news: 200 (32 items)
 - The South First Keralam: 200 (46 items)
-- The Hans India Mumbai: 200 (12 items)
+- The Hans India Mumbai: 200 (17 items)
 - ThePrint India: 200 (0 items)
 - Patrika Patna news: 200 (17 items)
 - World Assessment Council M&A: 200 (25 items)
 - Elets digitalLEARNING: 200 (47 items)
 - Kerala Kaumudi Kerala general: 200 (16 items)
-- Inspera press releases: 200 (9 items)
+- Inspera press releases: 403 (0 items)
 - Edtech Innovation Hub news: 200 (31 items)
 - IT Brief UK: 406 (0 items)
-- NCVET assessment agencies: HTTPSConnectionPool(host='ncvet.gov.in', port=443): Max retries exceeded with url: /assessment-agencies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncvet.gov.in', port=443) at 0x7f8be3f32b7 (0 items)
+- NCVET assessment agencies: HTTPSConnectionPool(host='ncvet.gov.in', port=443): Max retries exceeded with url: /assessment-agencies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncvet.gov.in', port=443) at 0x7f4a5507f08 (0 items)
 - Eduquity site: 403 (0 items)
 - RSS: Indian Express Education: 200 (60 items)
 - RSS: HT Education RSS: 200 (3 items)
@@ -47,7 +47,7 @@
 - News search: computer based test vendor tender India: 200 (0 items)
 - News search: on-screen marking tender: 200 (2 items)
 - News search: digital evaluation answer sheets university India: 200 (4 items)
-- News search: remote proctoring exam India: 200 (2 items)
+- News search: remote proctoring exam India: 200 (3 items)
 - News search: exam agency blacklisted paper leak: 200 (2 items)
 - News search: NTA CBT NEET 2027: 200 (15 items)
 - News search: SSC exam agency CBT: 200 (15 items)
@@ -87,7 +87,7 @@
 - News search: RM plc digital assessment Eduviva TTS: 200 (0 items)
 - News search: Nilekani task force extension: 200 (9 items)
 - News search: National CBT centre network NEET: 200 (9 items)
-- News search: Kerala PSC onscreen marking SIT: 200 (6 items)
+- News search: Kerala PSC onscreen marking SIT: 200 (0 items)
 - News search: NBEMS answer key disclosure Supreme Court: 200 (0 items)
 - News search: Jharkhand pre-examination IT services tender: 200 (0 items)
 - News search: QverLabs Qdemy exam evaluation: 200 (0 items)
@@ -120,18 +120,18 @@
 
 
 ## Publishers seen in keyword search (candidates for new sources)
-- FreeJobAlert.Com: 11
-- Shiksha.com: 10
+- Shiksha.com: 11
+- FreeJobAlert.Com: 10
 - Jagran Josh: 9
 - TradingView: 9
-- Adda247: 8
 - Arageek: 7
 - Careers360: 6
 - Education Times: 5
-- The New Indian Express: 4
 - The Times of India: 4
 - The Indian Express: 4
+- Adda247: 4
 - PW: 4
+- The New Indian Express: 3
 - EdexLive: 3
 - Sanskriti IAS: 3
 - Press Information Bureau: 3
@@ -471,17 +471,6 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [Congress rift widens: V D Satheesan camp targets spokespersons, K C camp seeks panel meeting THIRUVANANTHAPURAM: The infighting within the Congress is intensifying as Chief Minister V D Satheesan remains firm on his positions. December 31, 2026](https://www.keralakaumudi.com/en/kerala/general/coo
 - [YouTuber Neeta Rajeev commits suicide in Kochi; husband, son critical](https://www.keralakaumudi.com/en/kerala/general/neeta-rajeev-youtuber-death-maradu-ernakulam-1841866)
 
-## Inspera press releases
-- [Inspera Appoints Richard Petti as Chief Executive Officer to Lead Next Phase of Global Growth](https://inspera.com/press-releases/inspera-appoints-richard-petti-as-chief-executive-officer-to-lead-next-phase-of-global-growth/)
-- [Inspera Announces the Acquisition of Graide, the Sector-leading Classification AI-assisted Marking and Feedback Platform](https://inspera.com/press-releases/graide-acquisition/)
-- [Graide and Inspera Announce Strategic Partnership to Enhance Assessment Integrity and Efficiency](https://inspera.com/press-releases/graide-and-inspera-announce-strategic-partnership/)
-- [Inspera and Pangram in Partnership – Bringing accuracy and transparency to educators](https://inspera.com/press-releases/partnership-with-pangram/)
-- [Inspera Wins Prestigious SIKT and SUNET Procurement Awards for Academic Integrity](https://inspera.com/press-releases/inspera-wins-sikt-and-sunet-procurement-awards-for-academic-integrity/)
-- [Inspera Secures Five-Year Contract Renewal with the University of Auckland](https://inspera.com/press-releases/inspera-five-year-contract-renewal-with-university-of-auckland/)
-- [Inspera Takes First Place in APUC Framework Agreement](https://inspera.com/press-releases/inspera-takes-first-place-in-apuc-framework-agreement/)
-- [Inspera and Civica Partner to Deliver End-to-End Digital Assessment Solutions Worldwide](https://inspera.com/press-releases/inspera-and-civica-partnership/)
-- [Two EdTech Leaders Collaborate to Accelerate Digital Revolution](https://inspera.com/press-releases/inspera-and-instructure-agree-partnership/)
-
 ## Edtech Innovation Hub news
 - [ETIH Innovation Awards 2027: spotlight on Best AI Innovation in Education](https://www.edtechinnovationhub.com/news/etih-innovation-awards-2027-spotlight-on-best-ai-innovation-in-education)
 - [ETIH Innovation Awards 2027: spotlight on Best Careers and Employability Solution](https://www.edtechinnovationhub.com/news/etih-innovation-awards-2027-spotlight-on-best-careers-and-employability-solution)
@@ -575,13 +564,14 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 ## News search: SSC exam agency CBT
 - [CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in - Adda247] (26 Dec 2026 12:50, Adda247) - CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in &nbsp;&nbsp; Adda247
 - [NEET UG 2027 Mode Not Decided Yet: NTA Tells Supreme Court It Is Ready for Pen-and-Paper or CBT - AglaSem News] (30 Dec 2026 13:26, AglaSem News) - NEET UG 2027 Mode Not Decided Yet: NTA Tells Supreme Court It Is Ready for Pen-and-Paper or CBT &nbsp;&nbsp; AglaSem News
-- [CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions - PW] (01 Jan 2027 21:27, PW) - CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions &nbsp;&nbsp; PW
+- [Is JEE Main 2027 Online or Offline? Check Exam Mode, CBT Pattern and Paper-Wise Details - PW] (02 Jan 2027 06:58, PW) - Is JEE Main 2027 Online or Offline? Check Exam Mode, CBT Pattern and Paper-Wise Details &nbsp;&nbsp; PW
 - [SSC Recruitment 2027 - Exam Calendar (Out), Dates, Vacancies, Eligibility, Syllabus - Careers360] (27 Dec 2026 13:30, Careers360) - SSC Recruitment 2027 - Exam Calendar (Out), Dates, Vacancies, Eligibility, Syllabus &nbsp;&nbsp; Careers360
 - [JEE Main 2027 Last Month Revision Strategy: Important Chapters, Formulas, and Study Plan - Jagran Josh] (31 Dec 2026 17:13, Jagran Josh) - JEE Main 2027 Last Month Revision Strategy: Important Chapters, Formulas, and Study Plan &nbsp;&nbsp; Jagran Josh
 - [AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online - Adda247] (30 Dec 2026 20:56, Adda247) - AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online &nbsp;&nbsp; Adda247
-- [Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here - PW] (31 Dec 2026 15:59, PW) - Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here &nbsp;&nbsp; PW
+- [CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions - PW] (01 Jan 2027 21:27, PW) - CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions &nbsp;&nbsp; PW
 - [NTA Proposes Single GRE-Style Common Aptitude Test After Class 12 to Simplify UG and PG Admissions - Jagran Josh] (29 Dec 2026 13:05, Jagran Josh) - NTA Proposes Single GRE-Style Common Aptitude Test After Class 12 to Simplify UG and PG Admissions &nbsp;&nbsp; Jagran Josh
 - [RRB Group D New Vacancy 2027 Notification Out, Check Apply Online Dates For 35600 Posts - Adda247] (29 Dec 2026 13:30, Adda247) - RRB Group D New Vacancy 2027 Notification Out, Check Apply Online Dates For 35600 Posts &nbsp;&nbsp; Adda247
+- [Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here - PW] (31 Dec 2026 15:59, PW) - Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here &nbsp;&nbsp; PW
 
 ## News search: TCS iON exam
 - [No paper leak in Andhra AEE exam: Power utilities - The New Indian Express] (29 Dec 2026 09:06, The New Indian Express) - No paper leak in Andhra AEE exam: Power utilities &nbsp;&nbsp; The New Indian Express
@@ -628,14 +618,6 @@ https://www.seab.gov.sg/seab-link-issue-2-2026/sharing-knowledge-shaping-assessm
 - [NEET-UG paper leak: NTA outlines AI, paperless reforms in SC - NewsBytes] (30 Dec 2026 21:53, NewsBytes) - NEET-UG paper leak: NTA outlines AI, paperless reforms in SC &nbsp;&nbsp; NewsBytes
 - [NTA details NEET-UG reforms before Supreme Court; introduces 13 functional divisions - Education Times] (30 Dec 2026 17:56, Education Times) - NTA details NEET-UG reforms before Supreme Court; introduces 13 functional divisions &nbsp;&nbsp; Education Times
 - [NEET UG 2027: 800 CBT Centres Plan Put on Hold, Exam Mode Decision Now Awaits Nilekani Panel Report - theopenpress.in] (30 Dec 2026 04:37, theopenpress.in) - NEET UG 2027: 800 CBT Centres Plan Put on Hold, Exam Mode Decision Now Awaits Nilekani Panel Report &nbsp;&nbsp; theopenpress.in
-
-## News search: Kerala PSC onscreen marking SIT
-- [KPSC may get major revamp to ensure transparent, time-bound recruitments - The New Indian Express] (30 Dec 2026 07:34, The New Indian Express) - KPSC may get major revamp to ensure transparent, time-bound recruitments &nbsp;&nbsp; The New Indian Express
-- [WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF - Adda247] (29 Dec 2026 13:30, Adda247) - WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF &nbsp;&nbsp; Adda247
-- [WBP School SI Notification 2027 Out 296 Sub Inspector Posts, Eligibility, Online Form - Adda247] (31 Dec 2026 18:04, Adda247) - WBP School SI Notification 2027 Out 296 Sub Inspector Posts, Eligibility, Online Form &nbsp;&nbsp; Adda247
-- [CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan - Adda247] (29 Dec 2026 15:45, Adda247) - CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan &nbsp;&nbsp; Adda247
-- [WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy - Adda247] (02 Jan 2027 00:53, Adda247) - WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy &nbsp;&nbsp; Adda247
-- [Kerala PSC Assistant Director of National Savings Admit Card 2026 Out - Download OMR Admission Ticket - FreeJobAlert.Com] (29 Dec 2026 14:01, FreeJobAlert.Com) - Kerala PSC Assistant Director of National Savings Admit Card 2026 Out - Download OMR Admission Ticket &nbsp;&nbsp; FreeJobAlert.Com
 
 ## News search: TCS iON Digital Zone exam centre
 - [JEE Mains 2027 Exam Centre List (OUT): Check Revised State-Wise Cities Here - Shiksha.com] (29 Dec 2026 13:30, Shiksha.com) - JEE Mains 2027 Exam Centre List (OUT): Check Revised State-Wise Cities Here &nbsp;&nbsp; Shiksha.com

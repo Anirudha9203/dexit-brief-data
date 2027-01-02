@@ -1,4 +1,4 @@
-# Scrape 02 Jan 2027 06:18 IST
+# Scrape 02 Jan 2027 07:05 IST
 
 ## Fetch status
 - ET Education News: 200 (44 items)
@@ -27,16 +27,16 @@
 - Inc42 buzz: 200 (18 items)
 - e-Assessment Association news: 200 (32 items)
 - The South First Keralam: 200 (46 items)
-- The Hans India Mumbai: 200 (12 items)
+- The Hans India Mumbai: 200 (17 items)
 - ThePrint India: 200 (0 items)
 - Patrika Patna news: 200 (17 items)
 - World Assessment Council M&A: 200 (25 items)
 - Elets digitalLEARNING: 200 (47 items)
 - Kerala Kaumudi Kerala general: 200 (16 items)
-- Inspera press releases: 200 (9 items)
+- Inspera press releases: 403 (0 items)
 - Edtech Innovation Hub news: 200 (31 items)
 - IT Brief UK: 406 (0 items)
-- NCVET assessment agencies: HTTPSConnectionPool(host='ncvet.gov.in', port=443): Max retries exceeded with url: /assessment-agencies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncvet.gov.in', port=443) at 0x7f8be3f32b7 (0 items)
+- NCVET assessment agencies: HTTPSConnectionPool(host='ncvet.gov.in', port=443): Max retries exceeded with url: /assessment-agencies/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncvet.gov.in', port=443) at 0x7f4a5507f08 (0 items)
 - Eduquity site: 403 (0 items)
 - RSS: Indian Express Education: 200 (60 items)
 - RSS: HT Education RSS: 200 (3 items)
@@ -46,7 +46,7 @@
 - News search: computer based test vendor tender India: 200 (0 items)
 - News search: on-screen marking tender: 200 (2 items)
 - News search: digital evaluation answer sheets university India: 200 (4 items)
-- News search: remote proctoring exam India: 200 (2 items)
+- News search: remote proctoring exam India: 200 (3 items)
 - News search: exam agency blacklisted paper leak: 200 (2 items)
 - News search: NTA CBT NEET 2027: 200 (15 items)
 - News search: SSC exam agency CBT: 200 (15 items)
@@ -86,7 +86,7 @@
 - News search: RM plc digital assessment Eduviva TTS: 200 (0 items)
 - News search: Nilekani task force extension: 200 (9 items)
 - News search: National CBT centre network NEET: 200 (9 items)
-- News search: Kerala PSC onscreen marking SIT: 200 (6 items)
+- News search: Kerala PSC onscreen marking SIT: 200 (0 items)
 - News search: NBEMS answer key disclosure Supreme Court: 200 (0 items)
 - News search: Jharkhand pre-examination IT services tender: 200 (0 items)
 - News search: QverLabs Qdemy exam evaluation: 200 (0 items)
@@ -118,18 +118,18 @@
 - News search: NCVET empanelled assessment agency: 200 (1 items)
 
 ## Publishers seen in keyword search (candidates for new sources)
-- FreeJobAlert.Com: 11
-- Shiksha.com: 10
+- Shiksha.com: 11
+- FreeJobAlert.Com: 10
 - Jagran Josh: 9
 - TradingView: 9
-- Adda247: 8
 - Arageek: 7
 - Careers360: 6
 - Education Times: 5
-- The New Indian Express: 4
 - The Times of India: 4
 - The Indian Express: 4
+- Adda247: 4
 - PW: 4
+- The New Indian Express: 3
 - EdexLive: 3
 - Sanskriti IAS: 3
 - Press Information Bureau: 3
@@ -225,6 +225,8 @@
 - [Historian, sociologist and women’s rights activist Meera Velayudhan dies at 78](https://thesouthfirst.com/keralam/historian-sociologist-and-womens-rights-activist-meera-velayudhan-dies-at-78/) (2027-01-01, The South First Keralam)
 - [18 regional airports developed under UDAN have no scheduled flights; 191 routes discontinued after VGF support ended](https://thesouthfirst.com/topright/18-regional-airports-developed-under-udan-have-no-scheduled-flights-191-routes-discontinued-after-vgf-support-ended/) (2027-01-01, The South First Keralam)
 - [Keralam’s controversial IPS officer Ajithkumar gets a PSC posting](https://thesouthfirst.com/keralam/keralams-controversial-ips-officer-ajithkumar-gets-a-psc-posting/) (2027-01-01, The South First Keralam)
+- [Divya Spandana seeks fresh probe into wild tusker Pencil Kore’s death, alleges Forest Department cover-up](https://thesouthfirst.com/karnataka/divya-spandana-seeks-fresh-probe-into-wild-tusker-pencil-kores-death-alleges-forest-department-cover-up/) (2027-01-01, The South First Keralam)
+- [2026: When young India made themselves heard on the streets](https://thesouthfirst.com/topstory/2026-in-review-when-young-india-made-themselves-heard-on-the-streets/) (2027-01-01, The South First Keralam)
 - [Weather update: Forecast for southern cities on 1 January](https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-1-january-2/) (2027-01-01, The South First Keralam)
 - [Medical breakthroughs and mounting health burdens: How India navigated healthcare in 2026](https://thesouthfirst.com/health/medical-breakthroughs-and-mounting-health-burdens-how-india-navigated-healthcare-in-2026/) (2027-01-01, The South First Keralam)
 - [From SIR to Thiruparankundram: Judiciary’s key interventions in 2026](https://thesouthfirst.com/beyond-south/from-sir-to-thiruparankundram-judiciarys-key-interventions-in-2026/) (2027-01-01, The South First Keralam)
@@ -1026,7 +1028,7 @@ https://indianexpress.com/section/education/
 - [Only 200 of 1.41 lakh medical seats vacant; must balance expansion, quality: Nadda](https://indianexpress.com/article/education/health-ministry-jp-nadda-mbbs-seats-medical-admission-one-lakh-vacant-seats-hpv-vaccination-rajya-sabha-11025455/) - Medical seats nearly tripled in 12 years, quality remains key focus: Nadda in RS; says 14-year-old HPV drive to conclude by February-end.
 - [How this tutor from Paris cracked CAT 2026: ‘This is an amazing gift for the end of the year’](https://indianexpress.com/article/education/cat-2026-topper-vladislav-galeev-100-percentile-kalyan-mumbai-centre-paris-france-sciences-dilr-quants-iimcat-11025193/) - After flying in from Paris on four hours of sleep and forgetting his login password, Vladislav Galeev joined CAT’s 100-percentile club—and shared sharp critiques on exam-day pressure and flawed questions.
 - [IIIT Surat, AICTE invite applications for free AI certificate course for engineering faculty](https://indianexpress.com/article/education/iiit-surat-aicte-pg-certificate-emerging-ai-agentic-ai-january-2027-qippg-aicte-gov-in-11025232/) - Faculty members from core engineering disciplines, including Mechanical, Civil, Materials and Metallurgical, Electrical and Electronics, and Chemical Engineering, are eligible to apply.
-- [India: Committed to boosting friendly, longstanding ties with the Maldives India 1 hr ago India said it remains committed to friendly, longstanding ties with the Maldives, seeking to ease tensions after President Mohamed Muizzu accused an unnamed neighbour of trying to control and interfere in his c](https://indianexpress.com/shorts/india/india-committed-to-boosting-friendly-longstanding-ties-with-the-maldives-11030033/?ref=education) - India said it remains committed to friendly, longstanding ties with the Maldives, seeking to ease tensions after President Mohamed Muizzu accused an unnamed neighbour of trying to control and interfere in his country. Opposition figures criticised Muizzu’s remarks.
+- [Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human Explained 53 min ago Predictions for 2027 include AI agents becoming mainstream, handling online tasks and serving as gateways to apps, potentially disrupting internet traffic and business models. AI-native phones ](https://indianexpress.com/shorts/explained/explained-sci-tech/tech-in-2027-prediction-ai-agents-price-smartphones-11029760/?ref=education) - Predictions for 2027 include AI agents becoming mainstream, handling online tasks and serving as gateways to apps, potentially disrupting internet traffic and business models. AI-native phones and wearables may make interaction more conversational. Rising demand for chips could drive up device price
 - [After complaints from two ECs against officer, Cabinet Secretariat noted action may be ‘inappropriate’, seen as ‘interference’](https://indianexpress.com/article/india/cabinet-secretariat-provides-file-notings-in-rti-reply-10932944/)
 - [‘Our only hope is he stays alive’: Drugs are hurting Bihar, one family at a time](https://indianexpress.com/article/express-exclusive/bihar-prohibition-drug-crisis-ndps-cases-opioid-abuse-rehab-shortage-express-exclusive-10932938/)
 - [Udta Teer movie review: Ayushmann Khurrana film is a tedious mix of spoof and sentiment](https://indianexpress.com/article/entertainment/movie-review/udta-teer-movie-review-ayushmann-khurrana-film-tedious-mix-spoof-and-sentiment-10933188/)
@@ -1321,6 +1323,8 @@ https://thesouthfirst.com/keralam/
 - [Bird flu confirmed in Kochi and Kozhikode, containment measures intensified](https://thesouthfirst.com/keralam/bird-flu-confirmed-in-kochi-and-kozhikode-containment-measures-intensified/)
 - [Food waste gets a fuel value: Keralam eyes compressed biogas as the next big fuel](https://thesouthfirst.com/keralam/food-waste-gets-a-fuel-value-keralam-eyes-compressed-biogas-as-the-next-big-fuel/)
 - [Mallikarjun Kharge, Rahul Gandhi to hold quarterly reviews of Congress governments](https://thesouthfirst.com/karnataka/mallikarjun-kharge-rahul-gandhi-to-hold-quarterly-reviews-of-congress-governments/)
+- [Could hypertension make women reach menopause earlier? Study points to possible link](https://thesouthfirst.com/health/could-hypertension-make-women-reach-menopause-earlier-study-points-to-possible-link/)
+- [Weather update: Forecast for southern cities on 2 January](https://thesouthfirst.com/news/weather-update-forecast-for-southern-cities-on-2-january-2/)
 - [Karnataka CM threatens to move SC over Centre’s ‘inadequate’ drought relief](https://thesouthfirst.com/karnataka/karnataka-cm-threatens-to-move-sc-over-centres-inadequate-drought-relief/)
 - [Liquor sales in Andhra hits Rs 33,984 crore in 2026; New Year’s eve alone nets Rs 272 crore](https://thesouthfirst.com/andhrapradesh/liquor-sales-in-andhra-hits-rs-33984-crore-in-2026-new-years-eve-alone-nets-rs-272-crore/)
 - [El Niño: Telangana government issues orders for implementation of ₹30,000-crore ‘Praja Balam’ programme](https://thesouthfirst.com/telangana/el-nino-telangana-government-issues-orders-for-implementation-of-%e2%82%b930000-crore-praja-balam-programme/)
@@ -1335,8 +1339,6 @@ https://thesouthfirst.com/keralam/
 - [Agatti shuts down in protest against Lakshadweep administration as discontent over cargo restrictions spreads](https://thesouthfirst.com/topright/agatti-shuts-down-in-protest-against-lakshadweep-administration-as-discontent-over-cargo-restrictions-spreads/)
 - [Caste in the age of Artificial Intelligence: Can technology escape social hierarchies?](https://thesouthfirst.com/opinion/caste-in-the-age-of-artificial-intelligence-can-technology-escape-social-hierarchies/)
 - [Telangana oocyte racket: Malkajgiri police issue lookout circular against Kalvakuntla Shailima, two others](https://thesouthfirst.com/telangana/telangana-oocyte-racket-malkajgiri-police-issue-lookout-circular-against-kalvakuntla-shailima-two-others/)
-- [Divya Spandana seeks fresh probe into wild tusker Pencil Kore’s death, alleges Forest Department cover-up](https://thesouthfirst.com/karnataka/divya-spandana-seeks-fresh-probe-into-wild-tusker-pencil-kores-death-alleges-forest-department-cover-up/)
-- [2026: When young India made themselves heard on the streets](https://thesouthfirst.com/topstory/2026-in-review-when-young-india-made-themselves-heard-on-the-streets/)
 
 ## The Hans India Mumbai
 https://www.thehansindia.com/mumbai
@@ -1352,6 +1354,11 @@ https://www.thehansindia.com/mumbai
 - [Maha: Raj Thackeray slams shifting of Shivaji Maharaj statue at Dadar school](https://www.thehansindia.com/mumbai/maha-raj-thackeray-slams-shifting-of-shivaji-maharaj-statue-at-dadar-school-1156892)
 - [BJP accuses Sanjay Raut of calling Chhatrapati Sambhaji Maharaj traitor; he denies allegation](https://www.thehansindia.com/mumbai/bjp-accuses-sanjay-raut-of-calling-chhatrapati-sambhaji-maharaj-traitor-he-denies-allegation-1156870)
 - [BJP accuses Raut of calling Chhatrapati Sambhaji traitor; he denies allegation](https://www.thehansindia.com/mumbai/bjp-accuses-raut-of-calling-chhatrapati-sambhaji-traitor-he-denies-allegation-1156853)
+- [‘Spirit’ pre-teaser showcases the chemistry of lead actors](https://www.thehansindia.com/cinema/tollywood/spirit-pre-teaser-showcases-the-chemistry-of-lead-actors-1158602)
+- [‘VoyVoy’ song from ‘January 12 Vidudhala’ is a new year treat](https://www.thehansindia.com/cinema/tollywood/voyvoy-song-from-january-12-vidudhala-is-a-new-year-treat-1158600)
+- [Meghalaya mine blast death toll rises to 13](https://www.thehansindia.com/news/national/meghalaya-mine-blast-death-toll-rises-to-13-1158599)
+- [Only 60% of MPLADS Rs 4,344 crore spent](https://www.thehansindia.com/news/national/only-60-of-mplads-rs-4344-crore-spent-1158598)
+- [Inspector dies by suicide; SP accued of harassment](https://www.thehansindia.com/news/national/inspector-dies-by-suicide-sp-accued-of-harassment-1158597)
 
 ## Patrika Patna news
 https://www.patrika.com/patna-news
@@ -1359,11 +1366,11 @@ https://www.patrika.com/patna-news
 - [बिहार के स्कूलों में गूंजेगा ‘वंदे मातरम’: कक्षा 3 से 12 तक के लिए आ रही हैं खास पाठ्यपुस्तकें](https://www.patrika.com/national-news/bihar-vande-mataram-textbooks-class-3-to-12-scert-2027-28-21391900) - राष्ट्रीय
 - [पटना में प्रशांत किशोर के लापता होने के पोस्टर, BJP नेता ने खोजने वाले के लिए किया बंपर इनाम का ऐलान](https://www.patrika.com/national-news/prashant-kishor-missing-posters-patna-bjp-leader-krishna-kumar-singh-21391245) - राष्ट्रीय
 - [Samrat Choudhary Assets: 6 लाख के हथियार और 7 लाख की बोलेरो, CM सम्राट चौधरी की संपत्ति का सामने आया पूरा ब्योरा](https://www.patrika.com/national-news/bihar-cm-samrat-choudhary-property-details-assets-21382475) - राष्ट्रीय
-- [IEPFA ने दो महीने में निवेशकों को लौटाए 188 करोड़ रुपये, 79,500 डिविडेंड क्लेम का बैकलॉग खत्म](https://www.patrika.com/national-news/iepfa-dividend-payment-188-crore-79500-claims-21393233) - राष्ट्रीय
-- [Raipur: रायपुर में नाले में कार गिरने से नए साल की खुशियां मातम में बदली](https://www.patrika.com/raipur-news/new-year-celebrations-turn-to-mourning-in-raipur-after-car-falls-into-chhokra-nala-21393374) - रायपुर
-- [पंजाब में 2027 की तैयारी में जुटी बीजेपी, मोदी-शाह के दौरे से किन वोटरों पर नजर?](https://www.patrika.com/national-news/bjp-punjab-strategy-modi-amit-shah-visit-2027-21393168) - राष्ट्रीय
-- [नए साल की पार्टी के बाद जल गए बर्तन? बिना ज्यादा रगड़े ऐसे करें कड़ाही, तवा और कुकर की सफाई](https://www.patrika.com/lifestyle-news/easy-ways-to-clean-burnt-utensils-after-new-year-party-21392157) - लाइफस्टाइल
-- [जयपुर के SMS अस्पताल में देश की सबसे बड़ी सर्जरी, महिला की छाती से पेट तक बदल दी महाधमनी, मुफ्त में हुआ इलाज](https://www.patrika.com/jaipur-news/jaipur-sms-hospital-rare-aorta-surgery-32-year-old-woman-21393329) - जयपुर
+- [Gwalior News: एक साल बाद भी कच्ची सागरताल रोड, विभागों की खींचतान में अटका निर्माण](https://www.patrika.com/gwalior-news/gwalior-unfinished-sagartal-road-construction-delay-21396050) - ग्वालियर
+- [Alwar News: जलभराव से पहले नहीं बनेगी सड़क, मार्च बाद शुरू होगा 5.60 करोड़ का काम](https://www.patrika.com/alwar-news/alwar-road-construction-after-waterlogging-work-21396039) - अलवर
+- [Dhar News: 8 जनवरी को मांगलिक कार्यक्रम की तैयारियों को लेकर बैठक](https://www.patrika.com/dhar-news/dhar-meeting-for-manglik-event-preparations-21396011) - धार
+- [Alwar News: ऑनलाइन धोखाधड़ी से बचने के बताए उपाय](https://www.patrika.com/alwar-news/alwar-tips-prevent-online-fraud-21395915) - अलवर
+- [Guna News: पार्किंग से रोज 5500 की कमाई, फिर भी वाहन खुले आसमान के नीचे](https://www.patrika.com/guna-news/guna-parking-earnings-vehicles-left-outside-21395903) - गुना
 - [Rajasthan Happy New Year 2027 Celebration Live: बाघों की नगरी रणथम्भौर में नए साल पर पर्यटकों की बहार, होटल संचालकों की चांदी](https://www.patrika.com/live-blog/jaipur-news/rajasthan-new-year-2027-celebration-live-updates-21387235)
 - [PM Vidyalaxmi Yojana : कर्ज से पढ़ाई …. राजस्थान, यूपी, एमपी व दिल्ली के युवा आगे](https://www.patrika.com/patrika-special/pm-vidya-lakshmi-scheme-education-loan-benefits-21381448)
 - [Rajasthan UCC: 1 जनवरी से लागू होगा समान नागरिक संहिता? अफवाह के बीच शादियों की मची जल्दबाजी, 2029 की शादी दिसंबर में](https://www.patrika.com/patrika-special/rajasthan-uniform-civil-code-ucc-implementation-bill-and-key-provisions-21370456)
@@ -1469,18 +1476,6 @@ https://www.keralakaumudi.com/en/kerala/general
 - [‘Suspension period has a limit, no need to discuss Ajith Kumar row in cabinet or party’](https://www.keralakaumudi.com/en/kerala/general/suspension-period-has-a-limit-no-need-to-discuss-ajith-kumar-row-in-cabinet-or-party-1841454)
 - [Couple swapping case: Members added to WhatsApp group via chain model, brought kids to avoid suspicion](https://www.keralakaumudi.com/en/kerala/crime/couple-swapping-case-members-added-to-whatsapp-group-via-chain-model-brought-kids-to-avoid-suspicion-1841780)
 - [YouTuber Neeta Rajeev commits suicide in Kochi; husband, son critical](https://www.keralakaumudi.com/en/kerala/general/neeta-rajeev-youtuber-death-maradu-ernakulam-1841866)
-
-## Inspera press releases
-https://inspera.com/press-releases/
-- [Inspera Appoints Richard Petti as Chief Executive Officer to Lead Next Phase of Global Growth](https://inspera.com/press-releases/inspera-appoints-richard-petti-as-chief-executive-officer-to-lead-next-phase-of-global-growth/)
-- [Inspera Announces the Acquisition of Graide, the Sector-leading Classification AI-assisted Marking and Feedback Platform](https://inspera.com/press-releases/graide-acquisition/)
-- [Graide and Inspera Announce Strategic Partnership to Enhance Assessment Integrity and Efficiency](https://inspera.com/press-releases/graide-and-inspera-announce-strategic-partnership/)
-- [Inspera and Pangram in Partnership – Bringing accuracy and transparency to educators](https://inspera.com/press-releases/partnership-with-pangram/)
-- [Inspera Wins Prestigious SIKT and SUNET Procurement Awards for Academic Integrity](https://inspera.com/press-releases/inspera-wins-sikt-and-sunet-procurement-awards-for-academic-integrity/)
-- [Inspera Secures Five-Year Contract Renewal with the University of Auckland](https://inspera.com/press-releases/inspera-five-year-contract-renewal-with-university-of-auckland/)
-- [Inspera Takes First Place in APUC Framework Agreement](https://inspera.com/press-releases/inspera-takes-first-place-in-apuc-framework-agreement/)
-- [Inspera and Civica Partner to Deliver End-to-End Digital Assessment Solutions Worldwide](https://inspera.com/press-releases/inspera-and-civica-partnership/)
-- [Two EdTech Leaders Collaborate to Accelerate Digital Revolution](https://inspera.com/press-releases/inspera-and-instructure-agree-partnership/)
 
 ## Edtech Innovation Hub news
 https://www.edtechinnovationhub.com/news
@@ -1691,6 +1686,7 @@ https://news.google.com/rss/search?q=digital%20evaluation%20answer%20sheets%20un
 https://news.google.com/rss/search?q=remote%20proctoring%20exam%20India%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en
 - [SRMJEEE 2027 Returns to Centre-Based Test: Know Changes, Benefits & Impact on Students - Shiksha.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxPalZmc0p0ZkJIMDh1OTVodTl1QzZXcGtzY0pQLWtfeE81dS14NGkyWm16azg2UGxqWS03MEE1cmYzeXZIcUd5eFFyb3RnUllBQXBVNzEzT0VTaXplUkJMNWpsTGljM0NNZEM1T0RNNTItOUJXWjgtRU0zUzRwTzVYX1RvT3E1eEVoazFEZ0ZLS0dVbVJFVVpRVVFmM3FfZktWWGRGb1h3?oc=5) (27 Dec 2026 13:30, Shiksha.com) - SRMJEEE 2027 Returns to Centre-Based Test: Know Changes, Benefits & Impact on Students &nbsp;&nbsp; Shiksha.com
 - [DPU AIDAT 2027: What Design Aspirants and Parents Need to Know - Daily Excelsior](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckR0RzFqRjM4RTFVOWJNMVBLSm1mLUE0NXdjX3VUTE1ha0FTYjlLcGFLbkNQQkZ3cUhYMmxFcnlOcnJobndxeGFLQUhZU2VfNU5BUVRrVEJjLXRhUW04eE5BcUtnWFZOVzM1XzBOZmNQVFhIdG9zRmJST2NLcjduNE9Da3hXeWIxVm1sNk55M1VycEdzOERtTNIBnAFBVV95cUxOcjFNSUJRTDdEWjRiSkwxS3ZsbmkwVS1UVzB0aGRFcGk0NksxVGJGcWR2bUtnZkJEa0tRQWt6enY5NGplNGJjT3I3R3hRdUhqSUJiVEx2MjVKUW5VUHNqeWtpX3VmM3hfb0IxWGJKM2tTZDlZRk9Ed1VuUFBrZUZlSUV3TGpPZWF0ZGxPWGpFOFROaENSTDFGN2dqNkk?oc=5) (28 Dec 2026 16:18, Daily Excelsior) - DPU AIDAT 2027: What Design Aspirants and Parents Need to Know &nbsp;&nbsp; Daily Excelsior
+- [IBSAT Exam Analysis 2025: Get Detailed Paper Analysis & Review - Shiksha.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNWszQWdMQmVIRlo2OUZFM0VLTG4xNkFWd3l0Zk5UbWdFelZFeTMxRTFGU1FNXzZTQWF2eDVUUndibVdMbnNnS1h3TGs0bGlEU1ZkUzJEdkJXMFk?oc=5) (27 Dec 2026 13:30, Shiksha.com) - IBSAT Exam Analysis 2025: Get Detailed Paper Analysis & Review &nbsp;&nbsp; Shiksha.com
 
 ## News search: exam agency blacklisted paper leak
 https://news.google.com/rss/search?q=exam%20agency%20blacklisted%20paper%20leak%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en
@@ -1721,17 +1717,17 @@ https://news.google.com/rss/search?q=SSC%20exam%20agency%20CBT%20when%3A7d&hl=en
 - [NEET UG 2027: Government to Ask NTA to Hold CBT Centre Plan Till Nandan Nilekani Panel Report - Jagran Josh](https://news.google.com/rss/articles/CBMiywFBVV95cUxNakZlbGV0a2VqZDV0bjZfVU5zeFVnbFJkMm0yQkk3TlVtR2lhNk9pM1k0SHFrOVhmd3N0NWxyeW1IWVNtMTVDbVhIU3VHc3lXWm4xQS1hOU9pMDFEMlB3WTlKdDZqQkhEc2l3LW5DZUdRMXZHYXdRNzFSUXFXZXJ1WEczMVNGSGhCMm5ELW1PVzVGSTBrSHl3RnFVMUhFckVGX1kzN3dJc3FTS1BzMmF3REJrZUhGZWp0ZWM2d05rS0t4NnNHcS1PbnNNZ9IB0gFBVV95cUxNeHhGeUJST0EzeGJVRmkyVHA3QXVzQkl1TUNmMVlUWkdwM2FNX1c0YTlqWUgzMDZ5RlY1X0NBeFc3YVdscWo5MTBvSklaRV9MYllTRm9yTGpzUzNkUWx0bmI1TVY4LXhkZE9kTGxZeTJOdTlzaE85YTVIS1BoMFRxMUt0dTVpM2R0WUdHUENuVzhqRXhhcHhkZlR6bm84ZGFYMDhEWjc4NFBfRHJud1NjS2JtQWYwS0tJRmEyU0xwTm9kSTlsTGhndnBlck5HdFVKdmc?oc=5) (29 Dec 2026 15:41, Jagran Josh) - NEET UG 2027: Government to Ask NTA to Hold CBT Centre Plan Till Nandan Nilekani Panel Report &nbsp;&nbsp; Jagran Josh
 - [CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in - Adda247](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pNlpwN1dQeGRJM0ZyeWEtSVN6ODBpWV9ZMy0yOTROd25qZnFjNDhDOG9hcGREbFBvNUluU3Z3UEE2eWdHSWstS0xuT3R1eXVCSElTRw?oc=5) (26 Dec 2026 12:50, Adda247) - CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in &nbsp;&nbsp; Adda247
 - [NEET UG 2027 Mode Not Decided Yet: NTA Tells Supreme Court It Is Ready for Pen-and-Paper or CBT - AglaSem News](https://news.google.com/rss/articles/CBMieEFVX3lxTFBJVTdIWXBmN3I0VnVhdGlnN3JjOFV6N2hBUEN2amNEcGlBVlNRaDEyaVE5Zm91czhpczNGYXYzTFFGVnh1Z1FhVWNKaVRaWnRSTEhscjEzVlBuNlJPMmlvZ28tdTlqUkpFb0hYbFlvTkRfS1R2bEU5VA?oc=5) (30 Dec 2026 13:26, AglaSem News) - NEET UG 2027 Mode Not Decided Yet: NTA Tells Supreme Court It Is Ready for Pen-and-Paper or CBT &nbsp;&nbsp; AglaSem News
-- [CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions - PW](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mTXd1Ylk2UFNxUnFTa3NHUHpDS1YxMXVoNjhHQ3I4SklYbWZ1N2tyUm5Wbkl5NXNOU2pQc3N6WXJ2aXdlbzBfd0YtTTQ3RGNURlU1TWVLaHVRZ0l6Zk02Zmdn?oc=5) (01 Jan 2027 21:27, PW) - CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions &nbsp;&nbsp; PW
+- [Is JEE Main 2027 Online or Offline? Check Exam Mode, CBT Pattern and Paper-Wise Details - PW](https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZGNiZjRXbDliV2FfZklGUElUT2R6WWMtZy1MdnNOWl83TUNoYW9KcXprellCcUlmSzVoV0tSMjRTQng1cmtsR0hnNkpJTm9OZmd3SEVrSXBzRHo5ZkJqSFR4anNMcnRORVhiSE1FTkxZQi1pVVJr?oc=5) (02 Jan 2027 06:58, PW) - Is JEE Main 2027 Online or Offline? Check Exam Mode, CBT Pattern and Paper-Wise Details &nbsp;&nbsp; PW
 - [NEET 2027 Exam Mode: Online or Offline? - Shiksha.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVhMZmhXZGRCamk1OHlrUkdXZVpMcVJDRzc5X2JrMzlfOG5wYjdRTFhEVTRBU3dXWHNNY1pVRUtsSkpCSGNiSjhYVlFTSFpQUUx6UnY0WWp1al95YVR1S3Q5aVZxaG50cVh5cjFnVnd3WU5XUTB3akQ3am9jNWJpc3VHcmxZcDU5d1QtSWs0bU52bUNhT2dTRzM1TGdtOUJIQ0ZyZ1JBX1lLUXdiX2c?oc=5) (30 Dec 2026 13:30, Shiksha.com) - NEET 2027 Exam Mode: Online or Offline? &nbsp;&nbsp; Shiksha.com
 - [SSC Recruitment 2027 - Exam Calendar (Out), Dates, Vacancies, Eligibility, Syllabus - Careers360](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jYUhjMVp2UE1DRjRKSi1maGUtLWhpeDBNVTJMR3JabU1oNVhlV3p1X3kzS0hPSWJDdWR3bTY4Sy11cUFxRnVUdjhkSzdDNm9xRnNINWJ6NWp2cENPTUJYNmNma3pKbmR0aVJJ?oc=5) (27 Dec 2026 13:30, Careers360) - SSC Recruitment 2027 - Exam Calendar (Out), Dates, Vacancies, Eligibility, Syllabus &nbsp;&nbsp; Careers360
 - [JEE Main 2027 Last Month Revision Strategy: Important Chapters, Formulas, and Study Plan - Jagran Josh](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFN5X1YwbnhKdm9YaDlrZzVJa042Y0lzWmRwNld4cVp6WV9xd1lsZUVneUMyejZFWGVCYks2MUoxMTBYR0hHdUJnd2ROdzZwS29DYVJ2b3hmM2s2SWRLY1FHUk9wVDlVZ3k1bVZOOUdHTjVYQlA1QkFVczEwTE14SnpYM2V2amYwRjU2NEl1akRMbmctV0ZaVHp5eElDb0R0OXlCYUVCS1NFMmYwR0xqY3ozWDl1N3pHVVVCVEhWWlhmWnhKT0FSTFQyMjhKYUXSAdYBQVVfeXFMTUNTdGpodzJ5LUhnT3o2MU11Ym1kWDJDMWJ4UmRkOXRjazAxWlBaLWkxSC1tV3AtaTl1UzQxbnpOZUc4TlFVZFRzY19USEtaZEpocEozdFRXbUFBOEpzU2k0Y0I2STdsSjlidjJQU3VPNXV6RGN1b1NPc1hGT01HSTJMTld4Y1Z5MUpmZzVnLUVpVDB3bDBiSHBtRTc4MmMwVXBPbTJ3cDJYa2NxQjJZMTV3ZjIyd3paNkl0NGtmNVZVYWdwczhCVE04cEVDcmVlUW5sQXRFZw?oc=5) (31 Dec 2026 17:13, Jagran Josh) - JEE Main 2027 Last Month Revision Strategy: Important Chapters, Formulas, and Study Plan &nbsp;&nbsp; Jagran Josh
 - [AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online - Adda247](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMmlYLUVGcVNVdVl5VDBGZjBlOGs3SXNwZG5CZUV1X2Ytd29CemlBV1JmUDJMZy1sdXZ3U0RHcmkxUnk5Qkk2NWlBc2VNTDdVZ2Z5dXNCTGN1djhETkpXRVhGQ19UUVllTXQ5S2JxX2VtWHI2c3hSeENaYlZ6bUJ0ZWQxRlR4dlVs?oc=5) (30 Dec 2026 20:56, Adda247) - AP District Court Notification 2027 Out For 2060 Office Subordinate, Typist & More Posts, Apply Online &nbsp;&nbsp; Adda247
-- [Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here - PW](https://news.google.com/rss/articles/CBMidkFVX3lxTFByNGkxWDBUeTdvNldnTW9FaVNrY3g5Z1g2M3JUWWU4dDU2STVZWkRRbGh0bVJkVk1KVUZHbkw0UFdiSDhvZEk0VUc0VnBBM1lBMW1EOXlrcE1UZldTeV9fQWVFdlp6NlJldlB3TDdQMk1iUVVvQUE?oc=5) (31 Dec 2026 15:59, PW) - Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here &nbsp;&nbsp; PW
+- [CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions - PW](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mTXd1Ylk2UFNxUnFTa3NHUHpDS1YxMXVoNjhHQ3I4SklYbWZ1N2tyUm5Wbkl5NXNOU2pQc3N6WXJ2aXdlbzBfd0YtTTQ3RGNURlU1TWVLaHVRZ0l6Zk02Zmdn?oc=5) (01 Jan 2027 21:27, PW) - CUET PG 2027 Admit Card: Download Process and Exam-Day Instructions &nbsp;&nbsp; PW
 - [CSIR NET 2026: City Slip (OUT), Notification, Application, Exam Date, Syllabus & Cutoff - Shiksha.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EZzh6Tk5OQUdCa2xYMXAxckhDdVJxcExDN2lrREo1SXlUQTVIamlJdUVscUtVbEgyVDI1dnFaVVBWcnpuY1Z4VW5tVTZET1FOaUVZMGJ3?oc=5) (30 Dec 2026 13:30, Shiksha.com) - CSIR NET 2026: City Slip (OUT), Notification, Application, Exam Date, Syllabus & Cutoff &nbsp;&nbsp; Shiksha.com
 - [India Post Office Recruitment 2027 - Notification, Application Exam Dates, Merit List - Careers360](https://news.google.com/rss/articles/CBMidEFVX3lxTE43TXg0UXFiWXo0RGI1Z0xnT05lUEVRRlptUWdrV2dLdlI3UWRWbmpGU0ttY1RrX2VWU1cxMjdHa0FQVEEwX3dYdnBnT003TVQzRXdLaUZ0X21nY1NCTU5zRUlWbXNRUjZtdExtS2RpUWRQa0Rx?oc=5) (28 Dec 2026 13:30, Careers360) - India Post Office Recruitment 2027 - Notification, Application Exam Dates, Merit List &nbsp;&nbsp; Careers360
 - [NTA Proposes Single GRE-Style Common Aptitude Test After Class 12 to Simplify UG and PG Admissions - Jagran Josh](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTNGajFTcFNSV1hsNlVnalBZTTdSSy0yanp6SVhjMkpyLWQ1UE0wdW9xY3FZLW5ZeFUza25TcWJOV1FCYjJYdWlYemJQbTVZLXlUdEFxUFZ4Ql9fVE5nQVFpUnowUWhiNk5ncVNEM0I1RWF3RVc5eHIyOWtndWlGcUY4bE5BMjZ4NmcxVGRjcW16bXQzaXdUUGdsOU5SdWNGdVJibTJQMUZRUmpjTVVSZHh3dFQ4SFRReHVEQXgwNXhMbFpLYXE0VFNLRjlMTEpoS1HSAdgBQVVfeXFMTXloMXJOa0tRNk1NSnhRU284VUZnaFJ4UUo5ZFI2YVdFYWQxdWVEaTlsU0xfNDlGQ29hZlhkZ2x6Nng4MmFWeThFMnRJdXZxU2x3bTV0U2JZU3d2ME5qQXQ2TThSd0RGZHI5WERUbEU4NDBvUFk4Wl8zX2hHVDdnY3QzM0xYVUlJR1Nwd05FSjh5bHJuYk50ZkFlbXNhSkpFZmdlQ2ZsVHVfMnNNTXp0SXFHTlBzNnE1NFhLWmp0QmZOMm5DS0JqaHRBS1NHOEJiay1aWENtSTFW?oc=5) (29 Dec 2026 13:05, Jagran Josh) - NTA Proposes Single GRE-Style Common Aptitude Test After Class 12 to Simplify UG and PG Admissions &nbsp;&nbsp; Jagran Josh
 - [RRB Group D New Vacancy 2027 Notification Out, Check Apply Online Dates For 35600 Posts - Adda247](https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFFlbGV4MndQSUxoVXZfZFpUY2pIeVU0enBTSHR1SmhoLUh1SlJjY0RnMm5PRkdrNHdUNjJSTFpnbE90bUlrY3lpalBtTlljQ0RpUDM4QzFsVlRLd3ZiWENUaE9seTBfVlE2Tm1RMHo?oc=5) (29 Dec 2026 13:30, Adda247) - RRB Group D New Vacancy 2027 Notification Out, Check Apply Online Dates For 35600 Posts &nbsp;&nbsp; Adda247
-- [CMAT 2027 Late Registration: Last Date, Fee & Exam Date - PW](https://news.google.com/rss/articles/CBMickFVX3lxTE9mRzRnWDJqbTZtMFpGdWVxN0FCUkNaZU9jLWp6d0VBSmlZZERHa1hzZmQ2WHM0OENNa3ZfNlZicE90S3dhMFVMQ0ZZbXpycGExaldrQ2NHdVlGTGlkYW0yb1ZhRFlzQ2taMzFMbUtHZnM3QQ?oc=5) (26 Dec 2026 17:16, PW) - CMAT 2027 Late Registration: Last Date, Fee & Exam Date &nbsp;&nbsp; PW
+- [Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here - PW](https://news.google.com/rss/articles/CBMidkFVX3lxTFByNGkxWDBUeTdvNldnTW9FaVNrY3g5Z1g2M3JUWWU4dDU2STVZWkRRbGh0bVJkVk1KVUZHbkw0UFdiSDhvZEk0VUc0VnBBM1lBMW1EOXlrcE1UZldTeV9fQWVFdlp6NlJldlB3TDdQMk1iUVVvQUE?oc=5) (31 Dec 2026 15:59, PW) - Is JEE Main 2027 a Fully Computer-Based Exam? Complete Details Here &nbsp;&nbsp; PW
 
 ## News search: TCS iON exam
 https://news.google.com/rss/search?q=TCS%20iON%20exam%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en
@@ -1878,15 +1874,6 @@ https://news.google.com/rss/search?q=National%20CBT%20centre%20network%20NEET%20
 - [Centre puts NTA's plan for 800 NEET CBT centres on hold, awaits Nandan Nilekani panel report - EdexLive](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmY4eU9MRHFLdVdyVVdBb21kV3VfLUUtLURvSVpOZHZJY1N5dEwwNnJFQXpWSjlJeWgwNjJLbUM5LVZlNXMwcGVPU1hpV2plNG9lTF9xZmMwNGQ2SGh2bTR5R2pjRzZvWFVBZkpMcGsxRlZCc1hCRHpjNjNHVXFTOGlyY2MyMkEyR2VpTG1wY1ptbkg5Vm53OFZReG5UeDNhNlNhOWdMbHZlVG1JUmFwN0x2aEwteWdhaVZKS9IBygFBVV95cUxOdFpvOG8xT3I2RmEyZ1dBWHhqU3lvSnNmNU1UUG1PZ3RxVWtta3RLVjRwNnN6c1plT2R4ZEQ1bHc4NXR3VTZBR3hyZ3dlNjM5czNjQ3I2Rmh2V19JTTRfMnpxT1NMUnhSdDZncDljOFJlTlROWjZLNmRfMG4zMHd0Z040clU2MmE5WF85RVBaeHhCcjdnYTFvNWktUXF3dnlKVjVGaVpIamd3Mm50NVVVdXk4ajRXdk93YzBWYkJ2NnpXUlI0QTJxSldR?oc=5) (29 Dec 2026 17:00, EdexLive) - Centre puts NTA's plan for 800 NEET CBT centres on hold, awaits Nandan Nilekani panel report &nbsp;&nbsp; EdexLive
 - [NTA details NEET-UG reforms before Supreme Court; introduces 13 functional divisions - Education Times](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVTJJVVpLVzN1cDl1a25LaXlpRkVQYWQyQ1VlQXVjNk5uX1ZiY1A1dFpULTB1S0xQNHU0dDJPZ2pWV1pqUXU4NDRTWWJBMVJHT2h3dU9QM1BMNXlFOHNDWGtaelRPS2FjeXpRbHRyZmRneWR5cHYza1BPT0RILTNZTU14UUwtVng5WWlpRkZxejJLMk1adFRSSjZWZU9TWG9ydXBzVHpNcTZkZG1SVlpWdlNPeFZNTThYaXE3TkxsaTRWR0dsdEx1Rmtkc1c4M2VRZDJRTHhVcFRqY0d2VnfSAeMBQVVfeXFMTW5XYlVKRnJEcGgxMzdCbzFDc05DZHlwMk92dDZOQnV5TktoajlSdWR0RTVhYmkzSjNTNVlLNHRDZU1NamtveDZIWW1oeXcxWUNIMHNCOHh5V3F0SEk0MzBONl9BT2pvNkRkbTMzeER6VlRrS3pyVmdwY3ZQdWIyWGFmdDhZRDRiNkZXTTNKUGx0Ujl2QVBBRDVRRzJod3ZQTEhxQ2hTYTMtV1oyT1hsektHYUI4TGppdW9JUXk2OXhyUFdOSnRFUk9oVmYzeDhDb1BrbGJ4dzFSZ2NlYVlTVkFleVU?oc=5) (30 Dec 2026 17:56, Education Times) - NTA details NEET-UG reforms before Supreme Court; introduces 13 functional divisions &nbsp;&nbsp; Education Times
 - [NEET UG 2027: 800 CBT Centres Plan Put on Hold, Exam Mode Decision Now Awaits Nilekani Panel Report - theopenpress.in](https://news.google.com/rss/articles/CBMibkFVX3lxTE83azBpbFhSQWl0WEQ0djJhSVJoMmlOVVI3MGxJb2NsV0ZGaHFyTkVpc2NIZXZpcW1aZTBmZ1BOMjRiWFBqclJtcmZXcXdETjF0NmJja245bUNlemhQX2l1ekRPQ0hCanpianBaMXdB?oc=5) (30 Dec 2026 04:37, theopenpress.in) - NEET UG 2027: 800 CBT Centres Plan Put on Hold, Exam Mode Decision Now Awaits Nilekani Panel Report &nbsp;&nbsp; theopenpress.in
-
-## News search: Kerala PSC onscreen marking SIT
-https://news.google.com/rss/search?q=Kerala%20PSC%20onscreen%20marking%20SIT%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en
-- [KPSC may get major revamp to ensure transparent, time-bound recruitments - The New Indian Express](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlJnRGM3WmstRi1BS3pzZ2lQZE5NMkxybmhybVdMSE1JeDJEMWRXaVVWblU4REJSOFJMZWxLU0piUGVwdGF4cjVXYURaWE1PLUc0MDJOaFAyV2NQNmJfVlZuY0VNSGVGTEJZTkVoWWtHTjYxbENnSzJOY3lQTlIzSWk5N19Zc2NWM3o0S2dWNFZSRC1waW1OaHQ5N3JCel9rY2RxVXpXNVpVZUI0TnhtWVJWVElpWlE4cWQxSVg0WXBtNDVkaGN0a19IVExCQdIB2wFBVV95cUxPcEgzSk1mMkh6aVk4bGQzYXZrbndPTW5ucmpOaHN3cXdtZ1VMRHZCVUQxclZNVndUZTJiSmNTR3dMT29oc2QtZV9rMm5oMnBsQ0dWR3pldkVLMUpZUjhBbURlYmZFbjQ2TlFacDZadW02ZmV5bDNQcWpLWU85QWlOR0c0MTM1V0dNX3RUeXFkNlRvOWtzdzA2VkVGN1pCRHk5a3ZvUUVja0xpV0RrSFdic2RZbUF1ckpieHRLRGl0WDBDZXdWaVJPMFhuejlBcV8tVHFJWElrcmdsajg?oc=5) (30 Dec 2026 07:34, The New Indian Express) - KPSC may get major revamp to ensure transparent, time-bound recruitments &nbsp;&nbsp; The New Indian Express
-- [WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF - Adda247](https://news.google.com/rss/articles/CBMif0FVX3lxTE01NjVPQnFEd25GNl8zQzR1ajVwUlZtWjNwNml0Y3lFM2plbWZCRnJsUWVTcmRlcDdUeDBvWk1remx4UXhzcldKVHd0dUMxOHNtdWFhbWNIejllVjNYYV9tUUppamwwQkVMUXdPdEpucHJqUnQzdnBHelA3R3B6ZXc?oc=5) (29 Dec 2026 13:30, Adda247) - WBPSC Clerkship Answer Key 2026 Out at psc.wb.gov.in, Download Part 1, 2 & 3 Official Key PDF &nbsp;&nbsp; Adda247
-- [WBP School SI Notification 2027 Out 296 Sub Inspector Posts, Eligibility, Online Form - Adda247](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSnZkV1k1enNpRkZYUF9LOWxCS0FucVpRSktKRFhjTGZ4VFpKbVpWeHVCVmp2QmRWMVMzYkxDaUxyY0xEM1dCMTRTMWFaRmd5QUVTYjdZZXh5WHZPTndfU01JQ0J5OXM1ZVlhY1BqT081WmRKVTVSWGttaU1MMU0?oc=5) (31 Dec 2026 18:04, Adda247) - WBP School SI Notification 2027 Out 296 Sub Inspector Posts, Eligibility, Online Form &nbsp;&nbsp; Adda247
-- [CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan - Adda247](https://news.google.com/rss/articles/CBMidEFVX3lxTE85RGRoYTBwb1drR3k3T1Q0ZERwS3lHQVFRWDhPYmVuUFZjcjExaXhIdEEtWXJzdEgxMWxlUEpicVVIUlpnbnYtcHgzcmx6dXI0R0FHalRjaVRBelFLMVJ4dFRCWUlQQ2ZYQ1pPbFVmWW5HUmxw?oc=5) (29 Dec 2026 15:45, Adda247) - CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan &nbsp;&nbsp; Adda247
-- [WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy - Adda247](https://news.google.com/rss/articles/CBMifkFVX3lxTFB4MjBFbG5qR19sa3NudmNiSFk1a19taXV6WF9IWF94cktDZDd5OEppQlVORk0xU1lNWFVDeHFCa2JPTVdvSVdFMUxoakYwcVhiY2FHbnFhSl9GTWo2NEY4UWVzQkVtQk9RSVVfbDlJS3k2eG41UnBmaDA5UEp4dw?oc=5) (02 Jan 2027 00:53, Adda247) - WBP Constable Notification 2027 Out For 11056 Posts at psc.wb.gov.in, Online Form, Male & Female Vacancy &nbsp;&nbsp; Adda247
-- [Kerala PSC Assistant Director of National Savings Admit Card 2026 Out - Download OMR Admission Ticket - FreeJobAlert.Com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUC1EUmRkUEJPc3pfT1BkTlE1ZEs4dzRKYXVYZlBCeWRmT3B1TGVjc1ZVQnRhald0amNXYklLX2cwZm91Tm1uMXNqSUluZk1kS3ZDd0hkMHZ2YnpzRkxiQ2s4bHA5Zy1ndWVjQlU0NktxVHBKN01ZU1lNMDVIaHhBYnFUQ1V3QXIwQ3Z5R2tPQkVJa1JUUWxyZkZNR0F2V1RnWUhqQmw3dXl5TEwxejNmMA?oc=5) (29 Dec 2026 14:01, FreeJobAlert.Com) - Kerala PSC Assistant Director of National Savings Admit Card 2026 Out - Download OMR Admission Ticket &nbsp;&nbsp; FreeJobAlert.Com
 
 ## News search: Asset Authors assessment
 https://news.google.com/rss/search?q=Asset%20Authors%20assessment%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en
